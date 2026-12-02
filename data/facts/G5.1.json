@@ -1,0 +1,18 @@
+{
+  "id": "G5.1",
+  "points": ["A", "B", "C"],
+  "facts": [
+    { "type": "angle", "at": "B", "between": ["A", "C"], "degrees": 90 },
+    {
+      "type": "length_ratio",
+      "seg1": ["A", "B"],
+      "seg2": ["B", "C"],
+      "ratio": 0.75
+    }
+  ],
+  "labels": [
+    { "kind": "segment", "text": "6", "on": ["A", "B"] },
+    { "kind": "segment", "text": "8", "on": ["B", "C"] }
+  ],
+  "must_not_show": ["10", "0.8"]
+}
