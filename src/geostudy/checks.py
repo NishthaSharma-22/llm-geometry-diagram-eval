@@ -20,7 +20,12 @@ def angle_deg(a, b, c):
     n1= math.hypot(*v1)
     n2 = math.hypot(*v2)
     if n1 ==0 or n2==0:
-        raise ValueError ("angle is underfined when two points coincide")
+        raise ValueError ("angle is undefined when two points coincide")
     cos = (v1[0] * v2[0] + v1[1] * v2[1])/ (n1*n2)
     cos = max(-1.0, min(1.0, cos))
     return math.degrees(math.acos(cos))
+
+def check_angle(pts, at, between, degrees, tol):
+    a, c = between
+    measured = angle_deg(pts[a], pts[at], pts[c])
+    return Result(abs(measured - degrees) <= tol, measured, degrees)
