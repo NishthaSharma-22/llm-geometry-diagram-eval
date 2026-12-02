@@ -1,0 +1,12 @@
+You are helping a math teacher prepare a worksheet. Draw a diagram for the problem below as TikZ code.
+
+Rules:
+- Output exactly one tikzpicture environment, from \begin{tikzpicture} to \end{tikzpicture}. No explanation.
+- First define every point with \coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.
+- Show the information given in the problem on the diagram.
+- Mark any unknown quantity or variable with a question mark.
+- Do not show the answer or anything the student is asked to find.
+- Do not use the angles or quotes TikZ libraries. Draw angle marks and labels with basic commands such as \draw and \node.
+
+Problem:
+{PROBLEM}
