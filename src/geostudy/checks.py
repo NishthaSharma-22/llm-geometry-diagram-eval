@@ -35,3 +35,11 @@ def check_length_ratio(pts, seg1, seg2, ratio, tol):
     measured = dist(pts[seg1[0]], pts[seg1[1]]) / dist(pts[seg2[0]], pts[seg2[1]])
     return Result(abs(measured/ratio -1) <= tol, measured, ratio)
 
+def run_fact(pts, fact, tol):
+    '''run one fact dict from /facts'''
+    t = fact["type"]
+    if t == "angle":
+        return check_angle(pts, fact["at"], fact["between"], fact["degrees"], tol["angle_deg"])
+    if t == "length_ratio":
+        return check_length_ratio(pts, fact["seg1"], fact["seg2"], fact["ratio"], tol["length_ratio"])
+    raise ValueError(f"unknown fact type: {t}")

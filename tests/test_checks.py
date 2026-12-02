@@ -1,5 +1,6 @@
 import pytest
-from geostudy import checks
+import json
+from geostudy import checks, config
 
 def test_angle_deg_right_angle():
     # for g5.1 - 90 deg at angle B
@@ -38,3 +39,26 @@ def test_length_ratio_catches_wrong_proportions():
     result = checks.check_length_ratio(pts, ["A", "B"], ["B", "C"], 0.75, 0.03)
     assert not result.passed
     assert result.measured == pytest.approx(1.0)
+
+def test_run_fact_angle():
+    pts = {"A": (0,6), "B": (0,0), "C": (8,0)}
+    fact = {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 90}
+    assert checks.run_fact(pts, fact, config.TOLERANCES).passed
+
+def test_run_fact_unknown_type_raises():
+    pts = {"A": (0,6), "B": (0,0), "C": (8,0)}
+    with pytest.raises(ValueError):
+        checks.run_fact(pts, {"type": "nope"}, config.TOLERANCES)
+
+def test_g51_good_diagram_passes_every_fact():
+    data = json.loads((config.FACTS_DIR / "G5.1.json").read_text())
+    pts = {"A": (0,3), "B": (0,0), "C": (4,0)}
+    results = [checks.run_fact(pts, f, config.TOLERANCES) for f in data["facts"]]
+    assert all(r.passed for r in results)
+
+def test_g51_bad_diagram_fails_a_fact():
+    data = json.loads((config.FACTS_DIR / "G5.1.json").read_text())
+    pts = {"A": (1,3), "B": (0,0), "C": (4,0)}
+    results = [checks.run_fact(pts, f, config.TOLERANCES) for f in data["facts"]]
+    assert not all(r.passed for r in results)
+
