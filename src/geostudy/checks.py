@@ -29,3 +29,9 @@ def check_angle(pts, at, between, degrees, tol):
     a, c = between
     measured = angle_deg(pts[a], pts[at], pts[c])
     return Result(abs(measured - degrees) <= tol, measured, degrees)
+
+def check_length_ratio(pts, seg1, seg2, ratio, tol):
+    '''len(seg1)/len(seg2) should be within rel tolerance'''
+    measured = dist(pts[seg1[0]], pts[seg1[1]]) / dist(pts[seg2[0]], pts[seg2[1]])
+    return Result(abs(measured/ratio -1) <= tol, measured, ratio)
+
