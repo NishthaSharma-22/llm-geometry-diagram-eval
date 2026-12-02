@@ -24,4 +24,4 @@ def test_check_angle_fail():
     result = checks.check_angle(pts, "B", ["A", "C"], 90, 1.5)
     assert not result.passed
     assert result.measured == pytest.approx(80.5, abs = 0.1)
- 
+
