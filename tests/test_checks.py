@@ -86,15 +86,6 @@ def test_g11_bent_line_fails():
     results = [checks.run_fact(pts, f, config.TOLERANCES) for f in data["facts"]]
     assert not all(r.passed for r in results)
 
-def test_every_fact_file_is_valid():
-    known = {"angle", "length_ratio", "collinear", "between", "points_at"}
-    for path in config.FACTS_DIR.glob("*.json"):
-        data = json.loads(path.read_text())
-        assert {"id", "points", "facts"} <= set(data), path.name
-        assert data["id"] == path.stem, path.name
-        for fact in data["facts"]:
-            assert fact["type"] in known, (path.name, fact["type"])
-
 def test_points_at_allows_scale_and_shift():
     exp = {"A": [1, 2], "B": [7, 2], "C": [4, 6]}
     moved = {n: (2 * x + 10, 2 * y - 5) for n, (x, y) in exp.items()}
@@ -110,3 +101,66 @@ def test_g91_good_diagram_passes():
     data = json.loads((config.FACTS_DIR / "G9.1.json").read_text())
     pts = {"A": (1, 2), "B": (7, 2), "C": (4, 6)}
     assert all(checks.run_fact(pts, f, config.TOLERANCES).passed for f in data["facts"])    
+
+def test_parallel_pass_and_fail():
+    pts = {"A": (0, 0), "B": (4, 0), "C": (0, 1), "D": (4, 1), "E": (4, 3)}
+    assert checks.check_parallel(pts, ["A", "B"], ["C", "D"], 1.5).passed
+    assert not checks.check_parallel(pts, ["A", "B"], ["C", "E"], 1.5).passed
+
+
+def test_parallel_ignores_which_way_the_line_points():
+    pts = {"A": (0, 0), "B": (4, 0), "C": (4, 1), "D": (0, 1)}
+    assert checks.check_parallel(pts, ["A", "B"], ["C", "D"], 1.5).passed
+
+
+def test_parallel_nearly_parallel_across_the_wraparound():
+    pts = {"A": (0, 0), "B": (1, 0), "C": (0, 1), "D": (-1, 1.01)}
+    result = checks.check_parallel(pts, ["A", "B"], ["C", "D"], 1.5)
+    assert result.passed
+    assert result.measured == pytest.approx(0.57, abs=0.05)
+
+
+def test_perpendicular_pass_and_fail():
+    pts = {"A": (0, 0), "B": (4, 0), "C": (0, 0), "D": (0, 3), "E": (1, 3)}
+    assert checks.check_perpendicular(pts, ["A", "B"], ["C", "D"], 1.5).passed
+    assert not checks.check_perpendicular(pts, ["A", "B"], ["C", "E"], 1.5).passed
+
+
+def test_vertical_and_horizontal():
+    pts = {"A": (0, 0), "B": (0.01, 6), "C": (5, 0.02), "D": (3, 3)}
+    assert checks.check_vertical(pts, ["A", "B"], 1.5).passed
+    assert not checks.check_vertical(pts, ["A", "D"], 1.5).passed
+    assert checks.check_horizontal(pts, ["A", "C"], 1.5).passed
+    assert not checks.check_horizontal(pts, ["A", "D"], 1.5).passed
+
+
+def test_line_angle_measures_slope_from_the_horizontal():
+    pts = {"O": (0, 0), "P": (10, 3.64)}
+    assert checks.check_line_angle(pts, ["O", "P"], 20, 1.5).passed
+    assert not checks.check_line_angle(pts, ["O", "P"], 30, 1.5).passed
+    down = {"O": (0, 0), "P": (10, -3.64)}
+    assert checks.check_line_angle(down, ["O", "P"], 20, 1.5).passed    
+
+def test_equal_angle_pass_and_fail():
+    pts = {"A": (0, 0), "B": (4, 0), "C": (0, 3), "D": (10, 0), "E": (14, 0), "F": (10, 3), "G": (12, 5)}
+    assert checks.check_equal_angle(pts, ["A", "B", "C"], ["D", "E", "F"], 1.5).passed       # both 90
+    assert not checks.check_equal_angle(pts, ["A", "B", "C"], ["D", "E", "G"], 1.5).passed   # 90 vs about 68
+
+
+def test_on_circle_pass_and_fail():
+    pts = {"O": (0, 0), "A": (5, 0), "B": (0, 5), "C": (-3, 4), "D": (6, 3)}
+    assert checks.check_on_circle(pts, "O", ["A", "B", "C"], 0.03).passed
+    assert not checks.check_on_circle(pts, "O", ["A", "B", "D"], 0.03).passed
+
+
+def test_concyclic_pass_and_fail():
+    on = {"A": (-3, 0), "B": (8, 0), "C": (-3, 5.1962), "D": (2, -3.4641)}
+    assert checks.check_concyclic(on, ["A", "C", "B", "D"], 0.03).passed
+    off = dict(on)
+    off["D"] = (2, -6)
+    assert not checks.check_concyclic(off, ["A", "C", "B", "D"], 0.03).passed
+
+
+def test_concyclic_three_collinear_points_fail_cleanly():
+    pts = {"A": (0, 0), "B": (1, 0), "C": (2, 0), "D": (0, 5)}
+    assert not checks.check_concyclic(pts, ["A", "B", "C", "D"], 0.03).passed

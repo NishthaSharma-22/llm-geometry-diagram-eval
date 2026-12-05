@@ -16,7 +16,12 @@ OUTPUT_DIR = ROOT / "outputs"
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 # todo later:
-MODELS = []
+MODELS = {
+    "opus":   "anthropic/claude-opus-5.5",
+    "sonnet": "anthropic/claude-sonnet-5.5",
+    "gpt":    "openai/gpt-6.2-sol",
+    "gemini": "google/gemini-4-neon",
+}
 TEMPERATURE = 0
 CONDITIONS = ["plain", "library", "library_verify"]
 
