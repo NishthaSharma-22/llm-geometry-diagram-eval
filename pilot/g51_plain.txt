@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.5]
+\coordinate (A) at (0,6);
+\coordinate (B) at (0,0);
+\coordinate (C) at (8,0);
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw (0,0.8) -- (0.8,0.8) -- (0.8,0);
+\node[left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[left] at (0,3) {$6$};
+\node[below] at (4,0) {$8$};
+\node[above right] at (4,3) {$?$};
+\end{tikzpicture}
