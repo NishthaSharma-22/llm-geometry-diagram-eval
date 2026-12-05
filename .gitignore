@@ -4,3 +4,5 @@ venv/
 *.log
 *.aux
 __pycache__/
+
+outputs/pilot
