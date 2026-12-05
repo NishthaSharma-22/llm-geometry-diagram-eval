@@ -47,7 +47,9 @@ def run_fact(pts, fact, tol):
         return check_collinear(pts, a, b, c, tol["collinear"])
     if t == "between":
         a, b, c = fact["points"]
-        return check_between(pts, a, b, c, tol["collinear"])    
+        return check_between(pts, a, b, c, tol["collinear"])  
+    if t== "points_at":
+        return check_points_at(pts, fact["coords"], tol["point_units"])
     raise ValueError(f"unknown fact type: {t}")
 
 def check_collinear(pts, a, b, c, tol):
@@ -69,3 +71,17 @@ def check_between(pts, a, b, c, tol):
     opposite = (ba[0] * bc[0] + ba[1] * bc[1]) <0
     return Result(col.passed and opposite, col.measured, 0.0)
 
+def check_points_at(pts, expected, tol_units):
+    '''pts are at given coordinates i.e. uniform scale'''
+    names = list(expected)
+    n0, n1 = names[0], names[1]
+    scale = dist(pts[n0], pts[n1]) / dist(expected[n0], expected[n1])
+    if scale == 0:
+        return Result(False, float("nan"), 0.0)
+    off = (pts[n0][0] - scale * expected[n0][0], pts[n0][1] - scale * expected[n0][1])
+    worst = 0.0
+    for n in names:
+        target = (scale * expected[n][0] + off[0], scale * expected[n][1] + off[1])
+        worst = max(worst, dist(pts[n], target)/scale)
+
+    return Result(worst <= tol_units, worst, 0.0)

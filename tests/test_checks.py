@@ -87,10 +87,26 @@ def test_g11_bent_line_fails():
     assert not all(r.passed for r in results)
 
 def test_every_fact_file_is_valid():
-    known = {"angle", "length_ratio", "collinear", "between"}
+    known = {"angle", "length_ratio", "collinear", "between", "points_at"}
     for path in config.FACTS_DIR.glob("*.json"):
         data = json.loads(path.read_text())
         assert {"id", "points", "facts"} <= set(data), path.name
         assert data["id"] == path.stem, path.name
         for fact in data["facts"]:
             assert fact["type"] in known, (path.name, fact["type"])
+
+def test_points_at_allows_scale_and_shift():
+    exp = {"A": [1, 2], "B": [7, 2], "C": [4, 6]}
+    moved = {n: (2 * x + 10, 2 * y - 5) for n, (x, y) in exp.items()}
+    assert checks.check_points_at(moved, exp, 0.1).passed
+
+def test_points_at_catches_a_misplaced_point():
+    exp = {"A": [1, 2], "B": [7, 2], "C": [4, 6]}
+    moved = {n: (2 * x + 10, 2 * y - 5) for n, (x, y) in exp.items()}
+    moved["C"] = (moved["C"][0] + 3, moved["C"][1])
+    assert not checks.check_points_at(moved, exp, 0.1).passed
+
+def test_g91_good_diagram_passes():
+    data = json.loads((config.FACTS_DIR / "G9.1.json").read_text())
+    pts = {"A": (1, 2), "B": (7, 2), "C": (4, 6)}
+    assert all(checks.run_fact(pts, f, config.TOLERANCES).passed for f in data["facts"])    
