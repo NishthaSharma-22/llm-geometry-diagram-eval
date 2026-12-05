@@ -42,4 +42,30 @@ def run_fact(pts, fact, tol):
         return check_angle(pts, fact["at"], fact["between"], fact["degrees"], tol["angle_deg"])
     if t == "length_ratio":
         return check_length_ratio(pts, fact["seg1"], fact["seg2"], fact["ratio"], tol["length_ratio"])
+    if t == "collinear":
+        a, b, c = fact["points"]
+        return check_collinear(pts, a, b, c, tol["collinear"])
+    if t == "between":
+        a, b, c = fact["points"]
+        return check_between(pts, a, b, c, tol["collinear"])    
     raise ValueError(f"unknown fact type: {t}")
+
+def check_collinear(pts, a, b, c, tol):
+    '''three pts lie on a straight line - measured sine of angle between rays'''
+    ab = (pts[b][0] - pts[a][0], pts[b][1] - pts[a][1])
+    ac = (pts[c][0] - pts[a][0], pts[c][1] - pts[a][1])
+    n = math.hypot(*ab) * math.hypot(*ac)
+    if n ==0:
+        return Result(False, float("nan"), 0.0)
+    cross = abs(ab[0] * ac[1] - ab[1] * ac[0])
+    measured = cross/n
+    return Result(measured <= tol, measured, 0.0)
+
+def check_between(pts, a, b, c, tol):
+    '''b lies on segment from a to c - collinear and is in the middle'''
+    col = check_collinear(pts, a, b, c, tol)
+    ba = (pts[a][0] - pts[b][0], pts[a][1] - pts[b][1])
+    bc = (pts[c][0] - pts[b][0], pts[c][1] - pts[b][1])
+    opposite = (ba[0] * bc[0] + ba[1] * bc[1]) <0
+    return Result(col.passed and opposite, col.measured, 0.0)
+

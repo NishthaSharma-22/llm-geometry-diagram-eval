@@ -62,3 +62,35 @@ def test_g51_bad_diagram_fails_a_fact():
     results = [checks.run_fact(pts, f, config.TOLERANCES) for f in data["facts"]]
     assert not all(r.passed for r in results)
 
+def test_collinear_pass_and_fail():
+    on = {"A": (0,0), "B": (1,1), "C": (2,2)}
+    off = {"A": (0,0), "B": (1,1.3), "C": (2,2)}
+    assert checks.check_collinear(on, "A", "B", "C", 0.01).passed
+    assert not checks.check_between(off, "A", "B", "C", 0.01).passed
+
+def test_between_rejects_point_outside_segment():
+    inside = {"A": (0,0), "B": (1,1), "C": (2,2)}
+    outside = {"A": (0,0), "B": (3, 3), "C": (2,2)}
+    assert checks.check_collinear(inside, "A", "B", "C", 0.01).passed
+    assert not checks.check_between(outside, "A", "B", "C", 0.01).passed
+
+def test_g11_good_diagram_passes_every_fact():
+    data = json.loads((config.FACTS_DIR / "G1.1.json").read_text())
+    pts = {"A": (-1, 0), "O": (0, 0), "C": (1, 0), "B": (0.4226, 0.9063)}
+    results = [checks.run_fact(pts, f, config.TOLERANCES) for f in data["facts"]]
+    assert all(r.passed for r in results)
+
+def test_g11_bent_line_fails():
+    data = json.loads((config.FACTS_DIR / "G1.1.json").read_text())
+    pts = {"A": (-1, 0.3), "O": (0, 0), "C": (1, 0), "B": (0.4226, 0.9063)}
+    results = [checks.run_fact(pts, f, config.TOLERANCES) for f in data["facts"]]
+    assert not all(r.passed for r in results)
+
+def test_every_fact_file_is_valid():
+    known = {"angle", "length_ratio", "collinear", "between"}
+    for path in config.FACTS_DIR.glob("*.json"):
+        data = json.loads(path.read_text())
+        assert {"id", "points", "facts"} <= set(data), path.name
+        assert data["id"] == path.stem, path.name
+        for fact in data["facts"]:
+            assert fact["type"] in known, (path.name, fact["type"])
