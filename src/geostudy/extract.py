@@ -12,3 +12,7 @@ def extract_pts(tikz):
         points[name] = (float(x), float(y))
     return points
 
+def get_tikz(reply):
+    '''to cut tikzpictuer out of a model reply'''
+    m = re.search(r"\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}", reply, re.DOTALL)
+    return m.group(0) if m else None
