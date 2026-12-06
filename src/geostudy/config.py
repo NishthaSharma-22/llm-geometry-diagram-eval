@@ -12,6 +12,7 @@ DATA_DIR = ROOT / "data"
 FACTS_DIR = DATA_DIR / "facts"
 PROMPTS_DIR = ROOT / "prompts"
 OUTPUT_DIR = ROOT / "outputs"
+RAW_DIR = OUTPUT_DIR / "raw"
 
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
