@@ -1,0 +1,13 @@
+{
+  "id": "G9.2",
+  "points": ["P", "Q"],
+  "facts": [
+    {
+      "type": "points_at",
+      "coords": {"P": [-3, 1], "Q": [5, 7]}
+    }
+  ],
+  "labels": [],
+  "must_not_show": ["10", "PQ=10", "d=10"],
+  "notes": "Axis tick labels are not leaks; only these distance labels are."
+}

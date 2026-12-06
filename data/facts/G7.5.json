@@ -1,0 +1,19 @@
+{
+  "id": "G7.5",
+  "points": ["A", "B", "C", "D", "P"],
+  "facts": [
+    {"type": "concyclic", "points": ["A", "C", "B", "D"]},
+    {"type": "between", "points": ["A", "P", "B"]},
+    {"type": "between", "points": ["C", "P", "D"]},
+    {"type": "length_ratio", "seg1": ["A", "P"], "seg2": ["P", "B"], "ratio": 0.375},
+    {"type": "length_ratio", "seg1": ["C", "P"], "seg2": ["P", "D"], "ratio": 1.5}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "x", "on": ["A", "P"]},
+    {"kind": "segment", "text": "x+5", "on": ["P", "B"]},
+    {"kind": "segment", "text": "6", "on": ["C", "P"]},
+    {"kind": "segment", "text": "4", "on": ["P", "D"]}
+  ],
+  "must_not_show": ["x=3", "11", "AB=11", "3", "8"],
+  "notes": ""
+}

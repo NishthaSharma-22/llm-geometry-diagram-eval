@@ -1,0 +1,14 @@
+{
+  "id": "G8.1",
+  "points": ["A", "B", "O"],
+  "facts": [
+    {"type": "angle", "at": "O", "between": ["A", "B"], "degrees": 60},
+    {"type": "length_ratio", "seg1": ["O", "A"], "seg2": ["O", "B"], "ratio": 1}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "6", "on": ["O", "A"]},
+    {"kind": "angle", "text": "60", "at": "O", "between": ["A", "B"]}
+  ],
+  "must_not_show": ["2π", "6π", "2pi", "6pi"],
+  "notes": "Shading and the arc cannot be verified from \\coordinate lines."
+}

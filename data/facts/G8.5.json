@@ -1,0 +1,20 @@
+{
+  "id": "G8.5",
+  "points": ["A", "B", "C", "D", "E", "F", "G", "H", "O"],
+  "facts": [
+    {"type": "on_circle", "center": "O", "points": ["A", "B", "C", "D", "E", "F", "G", "H"]},
+    {"type": "angle", "at": "O", "between": ["A", "B"], "degrees": 45},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["B", "C"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["C", "D"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["D", "E"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["E", "F"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["F", "G"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["G", "H"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["H", "A"], "ratio": 1}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "5", "on": ["O", "A"]}
+  ],
+  "must_not_show": ["70.7", "50√2", "50sqrt(2)"],
+  "notes": ""
+}

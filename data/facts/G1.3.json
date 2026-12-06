@@ -1,0 +1,15 @@
+{
+  "id": "G1.3",
+  "points": ["A", "B", "C", "P"],
+  "facts": [
+    {"type": "angle", "at": "P", "between": ["A", "B"], "degrees": 120},
+    {"type": "angle", "at": "P", "between": ["B", "C"], "degrees": 100},
+    {"type": "angle", "at": "P", "between": ["C", "A"], "degrees": 140}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "120", "at": "P", "between": ["A", "B"]},
+    {"kind": "angle", "text": "100", "at": "P", "between": ["B", "C"]}
+  ],
+  "must_not_show": ["140"],
+  "notes": ""
+}

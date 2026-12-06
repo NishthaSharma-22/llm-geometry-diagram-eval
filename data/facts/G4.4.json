@@ -1,0 +1,16 @@
+{
+  "id": "G4.4",
+  "points": ["A", "B", "C", "D"],
+  "facts": [
+    {"type": "angle", "at": "C", "between": ["A", "B"], "degrees": 90},
+    {"type": "between", "points": ["A", "D", "B"]},
+    {"type": "angle", "at": "D", "between": ["C", "A"], "degrees": 90},
+    {"type": "length_ratio", "seg1": ["A", "D"], "seg2": ["D", "B"], "ratio": 0.4444444444444444}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "4", "on": ["A", "D"]},
+    {"kind": "segment", "text": "9", "on": ["D", "B"]}
+  ],
+  "must_not_show": ["6", "13", "2√13", "3√13"],
+  "notes": ""
+}

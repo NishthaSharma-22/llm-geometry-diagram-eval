@@ -1,0 +1,21 @@
+{
+  "id": "G6.4",
+  "points": ["A", "B", "C", "D", "E"],
+  "facts": [
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["B", "C"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["B", "C"], "seg2": ["C", "D"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["C", "D"], "seg2": ["D", "A"], "ratio": 1},
+    {"type": "between", "points": ["A", "E", "C"]},
+    {"type": "between", "points": ["B", "E", "D"]},
+    {"type": "length_ratio", "seg1": ["A", "E"], "seg2": ["E", "C"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["B", "E"], "seg2": ["E", "D"], "ratio": 1},
+    {"type": "angle", "at": "E", "between": ["A", "B"], "degrees": 90},
+    {"type": "length_ratio", "seg1": ["A", "C"], "seg2": ["B", "D"], "ratio": 1.3333333333333333}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "16", "on": ["A", "C"]},
+    {"kind": "segment", "text": "12", "on": ["B", "D"]}
+  ],
+  "must_not_show": ["10", "96", "8", "6"],
+  "notes": ""
+}

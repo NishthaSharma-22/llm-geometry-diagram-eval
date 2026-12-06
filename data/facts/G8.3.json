@@ -1,0 +1,23 @@
+{
+  "id": "G8.3",
+  "points": ["A", "B", "C", "D", "M", "O"],
+  "facts": [
+    {"type": "angle", "at": "A", "between": ["B", "D"], "degrees": 90},
+    {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 90},
+    {"type": "angle", "at": "C", "between": ["B", "D"], "degrees": 90},
+    {"type": "angle", "at": "D", "between": ["A", "C"], "degrees": 90},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["B", "C"], "ratio": 1},
+    {"type": "between", "points": ["A", "O", "C"]},
+    {"type": "between", "points": ["B", "O", "D"]},
+    {"type": "length_ratio", "seg1": ["A", "O"], "seg2": ["O", "C"], "ratio": 1},
+    {"type": "between", "points": ["A", "M", "B"]},
+    {"type": "length_ratio", "seg1": ["A", "M"], "seg2": ["M", "B"], "ratio": 1},
+    {"type": "angle", "at": "O", "between": ["M", "A"], "degrees": 45},
+    {"type": "length_ratio", "seg1": ["O", "M"], "seg2": ["A", "B"], "ratio": 0.5}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "4", "on": ["O", "M"]}
+  ],
+  "must_not_show": ["8", "64-16π", "16π"],
+  "notes": "The circle itself cannot be verified from \\coordinate lines."
+}

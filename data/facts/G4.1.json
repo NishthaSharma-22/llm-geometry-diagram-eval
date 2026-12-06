@@ -1,0 +1,18 @@
+{
+  "id": "G4.1",
+  "points": ["A", "B", "C", "D", "E"],
+  "facts": [
+    {"type": "between", "points": ["A", "D", "B"]},
+    {"type": "between", "points": ["A", "E", "C"]},
+    {"type": "parallel", "line1": ["D", "E"], "line2": ["B", "C"]},
+    {"type": "length_ratio", "seg1": ["A", "D"], "seg2": ["D", "B"], "ratio": 2},
+    {"type": "length_ratio", "seg1": ["D", "E"], "seg2": ["B", "C"], "ratio": 0.6666666666666666}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "4", "on": ["A", "D"]},
+    {"kind": "segment", "text": "2", "on": ["D", "B"]},
+    {"kind": "segment", "text": "5", "on": ["D", "E"]}
+  ],
+  "must_not_show": ["7.5", "15/2"],
+  "notes": ""
+}

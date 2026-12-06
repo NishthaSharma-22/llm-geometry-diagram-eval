@@ -1,0 +1,18 @@
+{
+  "id": "G5.6",
+  "points": ["A", "B", "C", "W"],
+  "facts": [
+    {"type": "vertical", "line": ["C", "W"]},
+    {"type": "horizontal", "line": ["C", "A"]},
+    {"type": "between", "points": ["C", "B", "A"]},
+    {"type": "angle", "at": "A", "between": ["W", "C"], "degrees": 20},
+    {"type": "angle", "at": "B", "between": ["W", "C"], "degrees": 35}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "60", "on": ["C", "W"]},
+    {"kind": "angle", "text": "20", "at": "W", "between": ["horizontal", "A"]},
+    {"kind": "angle", "text": "35", "at": "W", "between": ["horizontal", "B"]}
+  ],
+  "must_not_show": ["79.2", "79.17", "79.16", "164.8", "85.7"],
+  "notes": ""
+}

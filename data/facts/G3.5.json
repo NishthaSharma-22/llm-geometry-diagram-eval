@@ -1,0 +1,19 @@
+{
+  "id": "G3.5",
+  "points": ["A", "B", "C", "D"],
+  "facts": [
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["A", "C"], "ratio": 1},
+    {"type": "between", "points": ["B", "D", "C"]},
+    {"type": "length_ratio", "seg1": ["B", "D"], "seg2": ["D", "C"], "ratio": 1},
+    {"type": "angle", "at": "A", "between": ["B", "D"], "degrees": 28},
+    {"type": "angle", "at": "A", "between": ["C", "D"], "degrees": 28},
+    {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 62},
+    {"type": "angle", "at": "D", "between": ["A", "B"], "degrees": 90}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "3x+4", "at": "A", "between": ["B", "D"]},
+    {"kind": "angle", "text": "5x-12", "at": "A", "between": ["C", "D"]}
+  ],
+  "must_not_show": ["x=8", "28", "56", "62"],
+  "notes": "A right-angle mark at D is a leak (answer)."
+}

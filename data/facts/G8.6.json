@@ -1,0 +1,18 @@
+{
+  "id": "G8.6",
+  "points": ["A", "B", "C", "D", "E", "F", "O"],
+  "facts": [
+    {"type": "on_circle", "center": "O", "points": ["A", "B", "C", "D", "E", "F"]},
+    {"type": "angle", "at": "O", "between": ["A", "B"], "degrees": 60},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["B", "C"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["C", "D"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["D", "E"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["E", "F"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["F", "A"], "ratio": 1}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "6", "on": ["O", "A"]}
+  ],
+  "must_not_show": ["19.57", "54√3", "36π-54√3"],
+  "notes": ""
+}

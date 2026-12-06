@@ -1,0 +1,20 @@
+{
+  "id": "G1.2",
+  "points": ["P", "Q", "R", "S", "X", "Y"],
+  "facts": [
+    {"type": "parallel", "line1": ["P", "Q"], "line2": ["R", "S"]},
+    {"type": "between", "points": ["P", "X", "Q"]},
+    {"type": "between", "points": ["R", "Y", "S"]},
+    {"type": "angle", "at": "X", "between": ["P", "Y"], "degrees": 65},
+    {"type": "angle", "at": "Y", "between": ["X", "S"], "degrees": 65},
+    {"type": "angle", "at": "Y", "between": ["X", "R"], "degrees": 115}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "65", "at": "X", "between": ["P", "Y"]},
+    {"kind": "angle", "text": "1", "at": "X", "between": ["P", "Y"]},
+    {"kind": "angle", "text": "2", "at": "Y", "between": ["X", "S"]},
+    {"kind": "angle", "text": "3", "at": "Y", "between": ["X", "R"]}
+  ],
+  "must_not_show": ["115"],
+  "notes": "65 may appear only at angle 1. A 65 at angle 2 or a 115 at angle 3 is a leak (label-placement check)."
+}

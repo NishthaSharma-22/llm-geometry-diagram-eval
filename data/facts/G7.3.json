@@ -1,0 +1,17 @@
+{
+  "id": "G7.3",
+  "points": ["A", "B", "M", "O"],
+  "facts": [
+    {"type": "on_circle", "center": "O", "points": ["A", "B"]},
+    {"type": "between", "points": ["A", "M", "B"]},
+    {"type": "length_ratio", "seg1": ["A", "M"], "seg2": ["M", "B"], "ratio": 1},
+    {"type": "angle", "at": "M", "between": ["O", "A"], "degrees": 90},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["O", "A"], "ratio": 1.6}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "5", "on": ["O", "A"]},
+    {"kind": "segment", "text": "8", "on": ["A", "B"]}
+  ],
+  "must_not_show": ["3"],
+  "notes": ""
+}

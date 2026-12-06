@@ -1,0 +1,14 @@
+{
+  "id": "G7.1",
+  "points": ["A", "B", "C", "O"],
+  "facts": [
+    {"type": "on_circle", "center": "O", "points": ["A", "B", "C"]},
+    {"type": "angle", "at": "O", "between": ["A", "C"], "degrees": 84},
+    {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 42}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "84", "at": "O", "between": ["A", "C"]}
+  ],
+  "must_not_show": ["42"],
+  "notes": "Angle AOC equals the given arc (84); only 42 is the hidden answer."
+}

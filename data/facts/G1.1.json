@@ -1,13 +1,14 @@
 {
   "id": "G1.1",
-  "points": ["A", "O", "C", "B"],
+  "points": ["A", "B", "C", "O"],
   "facts": [
-    { "type": "between", "points": ["A", "O", "C"] },
-    { "type": "angle", "at": "O", "between": ["A", "B"], "degrees": 115 },
-    { "type": "angle", "at": "O", "between": ["B", "C"], "degrees": 65 }
+    {"type": "between", "points": ["A", "O", "C"]},
+    {"type": "angle", "at": "O", "between": ["A", "B"], "degrees": 115},
+    {"type": "angle", "at": "O", "between": ["B", "C"], "degrees": 65}
   ],
   "labels": [
-    { "kind": "angle", "text": "115", "at": "O", "between": ["A", "B"] }
+    {"kind": "angle", "text": "115", "at": "O", "between": ["A", "B"]}
   ],
-  "must_not_show": ["65"]
+  "must_not_show": ["65"],
+  "notes": ""
 }

@@ -1,0 +1,14 @@
+{
+  "id": "G9.4",
+  "points": ["A", "B", "C"],
+  "facts": [
+    {
+      "type": "points_at",
+      "coords": {"A": [-2, -1], "B": [4, -1], "C": [1, 5]}
+    },
+    {"type": "length_ratio", "seg1": ["A", "C"], "seg2": ["B", "C"], "ratio": 1}
+  ],
+  "labels": [],
+  "must_not_show": ["3√5", "18", "(1,1)"],
+  "notes": ""
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G5.3",
+  "points": ["B", "C", "T"],
+  "facts": [
+    {"type": "vertical", "line": ["C", "T"]},
+    {"type": "horizontal", "line": ["C", "B"]},
+    {"type": "angle", "at": "B", "between": ["T", "C"], "degrees": 25}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "40", "on": ["C", "T"]},
+    {"kind": "angle", "text": "25", "at": "T", "between": ["horizontal", "B"]}
+  ],
+  "must_not_show": ["85.8", "85.79", "85.78"],
+  "notes": "Depression is checked as the equal angle at the boat. The 25 may be labeled at T (from the horizontal) or at B."
+}

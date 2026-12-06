@@ -1,0 +1,15 @@
+{
+  "id": "G5.2",
+  "points": ["A", "B", "C"],
+  "facts": [
+    {"type": "vertical", "line": ["C", "A"]},
+    {"type": "horizontal", "line": ["C", "B"]},
+    {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 60}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "10", "on": ["A", "B"]},
+    {"kind": "angle", "text": "60", "at": "B", "between": ["A", "C"]}
+  ],
+  "must_not_show": ["8.66", "5√3", "5sqrt(3)"],
+  "notes": ""
+}

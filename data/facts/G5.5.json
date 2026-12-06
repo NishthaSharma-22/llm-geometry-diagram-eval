@@ -1,0 +1,18 @@
+{
+  "id": "G5.5",
+  "points": ["O", "P", "T"],
+  "facts": [
+    {"type": "line_angle", "line": ["O", "P"], "degrees": 20},
+    {"type": "vertical", "line": ["P", "T"]},
+    {"type": "angle", "at": "O", "between": ["P", "T"], "degrees": 25},
+    {"type": "angle", "at": "P", "between": ["O", "T"], "degrees": 110},
+    {"type": "angle", "at": "T", "between": ["O", "P"], "degrees": 45}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "30", "on": ["O", "P"]},
+    {"kind": "angle", "text": "20", "at": "O", "between": ["horizontal", "P"]},
+    {"kind": "angle", "text": "45", "at": "O", "between": ["horizontal", "T"]}
+  ],
+  "must_not_show": ["17.9", "17.93"],
+  "notes": "The 20 degree slope is checked against the horizontal axis; angle POT = 25 follows from 45 - 20."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "G2.5",
+  "points": ["A", "B", "C", "D"],
+  "facts": [
+    {"type": "between", "points": ["B", "C", "D"]},
+    {"type": "angle", "at": "A", "between": ["B", "C"], "degrees": 75},
+    {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 65},
+    {"type": "angle", "at": "C", "between": ["A", "D"], "degrees": 140},
+    {"type": "angle", "at": "C", "between": ["A", "B"], "degrees": 40}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "5x-10", "at": "C", "between": ["A", "D"]},
+    {"kind": "angle", "text": "2x+15", "at": "A", "between": ["B", "C"]},
+    {"kind": "angle", "text": "x+35", "at": "B", "between": ["A", "C"]}
+  ],
+  "must_not_show": ["x=30", "40", "75", "65", "140"],
+  "notes": "Numeric angle values are leaks; only the expressions are given."
+}

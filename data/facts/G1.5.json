@@ -1,0 +1,20 @@
+{
+  "id": "G1.5",
+  "points": ["A", "B", "C", "D", "E", "F", "G"],
+  "facts": [
+    {"type": "parallel", "line1": ["A", "B"], "line2": ["C", "D"]},
+    {"type": "between", "points": ["A", "E", "B"]},
+    {"type": "between", "points": ["C", "F", "D"]},
+    {"type": "angle", "at": "E", "between": ["B", "F"], "degrees": 70},
+    {"type": "angle", "at": "F", "between": ["E", "D"], "degrees": 110},
+    {"type": "angle", "at": "E", "between": ["B", "G"], "degrees": 35},
+    {"type": "angle", "at": "E", "between": ["G", "F"], "degrees": 35},
+    {"type": "angle", "at": "F", "between": ["E", "G"], "degrees": 55},
+    {"type": "angle", "at": "G", "between": ["E", "F"], "degrees": 90}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "70", "at": "E", "between": ["B", "F"]}
+  ],
+  "must_not_show": ["110", "35", "55", "90"],
+  "notes": "A right-angle mark at G is a leak (answer). G must lie strictly between the two lines."
+}

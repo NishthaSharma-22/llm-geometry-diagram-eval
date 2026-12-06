@@ -1,0 +1,13 @@
+{
+  "id": "G9.3",
+  "points": ["P", "Q"],
+  "facts": [
+    {
+      "type": "points_at",
+      "coords": {"P": [1, 2], "Q": [5, 10]}
+    }
+  ],
+  "labels": [],
+  "must_not_show": ["slope=2", "m=2", "-1/2", "rise=8", "run=4"],
+  "notes": ""
+}

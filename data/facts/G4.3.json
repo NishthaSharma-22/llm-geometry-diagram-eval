@@ -1,0 +1,20 @@
+{
+  "id": "G4.3",
+  "points": ["P", "Q", "R", "S", "T", "U"],
+  "facts": [
+    {"type": "vertical", "line": ["Q", "P"]},
+    {"type": "vertical", "line": ["T", "S"]},
+    {"type": "horizontal", "line": ["Q", "R"]},
+    {"type": "horizontal", "line": ["T", "U"]},
+    {"type": "length_ratio", "seg1": ["P", "Q"], "seg2": ["Q", "R"], "ratio": 1.5},
+    {"type": "length_ratio", "seg1": ["S", "T"], "seg2": ["T", "U"], "ratio": 1.5},
+    {"type": "parallel", "line1": ["P", "R"], "line2": ["S", "U"]}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "6", "on": ["P", "Q"]},
+    {"kind": "segment", "text": "4", "on": ["Q", "R"]},
+    {"kind": "segment", "text": "20", "on": ["T", "U"]}
+  ],
+  "must_not_show": ["30"],
+  "notes": "Cross-object scale is not required."
+}

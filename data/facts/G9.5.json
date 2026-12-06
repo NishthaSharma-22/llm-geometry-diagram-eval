@@ -1,0 +1,14 @@
+{
+  "id": "G9.5",
+  "points": ["O", "P", "Q"],
+  "facts": [
+    {
+      "type": "points_at",
+      "coords": {"O": [2, -1], "P": [5, 3], "Q": [-1, 3]}
+    },
+    {"type": "on_circle", "center": "O", "points": ["P", "Q"]}
+  ],
+  "labels": [],
+  "must_not_show": ["r=5", "radius=5", "(x-2)^2+(y+1)^2=25"],
+  "notes": "The circle itself cannot be verified from \\coordinate lines."
+}

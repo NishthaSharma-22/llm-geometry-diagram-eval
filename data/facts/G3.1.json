@@ -1,0 +1,18 @@
+{
+  "id": "G3.1",
+  "points": ["A", "B", "C", "D", "E", "F"],
+  "facts": [
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["D", "E"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["B", "C"], "seg2": ["E", "F"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["B", "C"], "ratio": 0.7142857142857143},
+    {"type": "angle", "at": "B", "between": ["A", "C"], "degrees": 40},
+    {"type": "angle", "at": "E", "between": ["D", "F"], "degrees": 40}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "5", "on": ["A", "B"]},
+    {"kind": "segment", "text": "7", "on": ["B", "C"]},
+    {"kind": "angle", "text": "40", "at": "B", "between": ["A", "C"]}
+  ],
+  "must_not_show": ["SAS", "ABC≅DEF", "△ABC≅△DEF"],
+  "notes": "Congruence statement and criterion name are leaks."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "G7.4",
+  "points": ["A", "B", "C", "D", "O", "P"],
+  "facts": [
+    {"type": "on_circle", "center": "O", "points": ["A", "B", "C", "D"]},
+    {"type": "between", "points": ["A", "P", "C"]},
+    {"type": "between", "points": ["B", "P", "D"]},
+    {"type": "angle", "at": "P", "between": ["A", "B"], "degrees": 90},
+    {"type": "angle", "at": "D", "between": ["A", "B"], "degrees": 35}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "70", "on": ["A", "B"]},
+    {"kind": "segment", "text": "110", "on": ["C", "D"]}
+  ],
+  "must_not_show": ["90", "35"],
+  "notes": "A right-angle mark at P is a leak (answer). Arcs BC and DA are unspecified."
+}

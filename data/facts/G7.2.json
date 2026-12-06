@@ -1,0 +1,14 @@
+{
+  "id": "G7.2",
+  "points": ["A", "O", "P"],
+  "facts": [
+    {"type": "angle", "at": "A", "between": ["O", "P"], "degrees": 90},
+    {"type": "length_ratio", "seg1": ["O", "A"], "seg2": ["O", "P"], "ratio": 0.6}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "3", "on": ["O", "A"]},
+    {"kind": "segment", "text": "5", "on": ["O", "P"]}
+  ],
+  "must_not_show": ["4"],
+  "notes": "The circle itself cannot be verified from \\coordinate lines."
+}

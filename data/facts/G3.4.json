@@ -1,0 +1,20 @@
+{
+  "id": "G3.4",
+  "points": ["A", "B", "C", "D", "E"],
+  "facts": [
+    {"type": "parallel", "line1": ["A", "B"], "line2": ["D", "C"]},
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["C", "D"], "ratio": 1},
+    {"type": "between", "points": ["A", "E", "C"]},
+    {"type": "between", "points": ["B", "E", "D"]},
+    {"type": "length_ratio", "seg1": ["A", "E"], "seg2": ["E", "C"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["B", "E"], "seg2": ["E", "D"], "ratio": 1},
+    {"type": "length_ratio", "seg1": ["A", "E"], "seg2": ["B", "E"], "ratio": 0.6363636363636364}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "7", "on": ["A", "E"]},
+    {"kind": "segment", "text": "4x-1", "on": ["B", "E"]},
+    {"kind": "segment", "text": "3x+2", "on": ["D", "E"]}
+  ],
+  "must_not_show": ["x=3", "22", "11", "CE=7"],
+  "notes": "Numeric BE, DE, BD values are leaks; only the expressions are given."
+}

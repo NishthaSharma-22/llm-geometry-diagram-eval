@@ -1,0 +1,14 @@
+{
+  "id": "G6.1",
+  "points": ["A", "B", "C", "D"],
+  "facts": [
+    {"type": "parallel", "line1": ["A", "B"], "line2": ["D", "C"]},
+    {"type": "parallel", "line1": ["A", "D"], "line2": ["B", "C"]},
+    {"type": "angle", "at": "A", "between": ["B", "D"], "degrees": 70}
+  ],
+  "labels": [
+    {"kind": "angle", "text": "70", "at": "A", "between": ["B", "D"]}
+  ],
+  "must_not_show": ["110"],
+  "notes": "A 110 anywhere, or a 70 at C, is a leak."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "G2.3",
+  "points": ["A", "B", "C", "D", "E", "F", "G"],
+  "facts": [
+    {"type": "between", "points": ["B", "D", "C"]},
+    {"type": "length_ratio", "seg1": ["B", "D"], "seg2": ["D", "C"], "ratio": 1},
+    {"type": "between", "points": ["C", "E", "A"]},
+    {"type": "length_ratio", "seg1": ["C", "E"], "seg2": ["E", "A"], "ratio": 1},
+    {"type": "between", "points": ["A", "F", "B"]},
+    {"type": "length_ratio", "seg1": ["A", "F"], "seg2": ["F", "B"], "ratio": 1},
+    {"type": "between", "points": ["A", "G", "D"]},
+    {"type": "length_ratio", "seg1": ["A", "G"], "seg2": ["G", "D"], "ratio": 2},
+    {"type": "between", "points": ["B", "G", "E"]},
+    {"type": "length_ratio", "seg1": ["B", "G"], "seg2": ["G", "E"], "ratio": 2},
+    {"type": "between", "points": ["C", "G", "F"]},
+    {"type": "length_ratio", "seg1": ["C", "G"], "seg2": ["G", "F"], "ratio": 2}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "12", "on": ["A", "G"]}
+  ],
+  "must_not_show": ["6", "18"],
+  "notes": "Absolute length 12 is scale-free; only the 2:1 structure is checked."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "G9.6",
+  "points": ["A", "B", "C", "D"],
+  "facts": [
+    {
+      "type": "points_at",
+      "coords": {"A": [0, 0], "B": [6, 2], "C": [8, 6], "D": [2, 4]}
+    },
+    {"type": "parallel", "line1": ["A", "B"], "line2": ["D", "C"]},
+    {"type": "parallel", "line1": ["A", "D"], "line2": ["B", "C"]}
+  ],
+  "labels": [],
+  "must_not_show": ["(2,4)", "D(2,4)", "20"],
+  "notes": "D must be plotted at (2,4) but must not be labeled with its coordinates."
+}

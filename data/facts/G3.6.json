@@ -1,0 +1,19 @@
+{
+  "id": "G3.6",
+  "points": ["A", "B", "C", "D", "E", "P"],
+  "facts": [
+    {"type": "length_ratio", "seg1": ["A", "B"], "seg2": ["A", "C"], "ratio": 1},
+    {"type": "between", "points": ["A", "D", "B"]},
+    {"type": "between", "points": ["A", "E", "C"]},
+    {"type": "length_ratio", "seg1": ["A", "D"], "seg2": ["A", "E"], "ratio": 1},
+    {"type": "between", "points": ["B", "P", "E"]},
+    {"type": "between", "points": ["C", "P", "D"]},
+    {"type": "length_ratio", "seg1": ["B", "E"], "seg2": ["C", "D"], "ratio": 1}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "2x+3", "on": ["B", "E"]},
+    {"kind": "segment", "text": "4x-5", "on": ["C", "D"]}
+  ],
+  "must_not_show": ["x=4", "11"],
+  "notes": "Numeric BE, CD values are leaks; only the expressions are given."
+}

@@ -2,8 +2,12 @@
   "id": "G9.1",
   "points": ["A", "B", "C"],
   "facts": [
-    { "type": "points_at", "coords": { "A": [1, 2], "B": [7, 2], "C": [4, 6] } }
+    {
+      "type": "points_at",
+      "coords": {"A": [1, 2], "B": [7, 2], "C": [4, 6]}
+    }
   ],
   "labels": [],
-  "must_not_show": ["(4, 2)", "5"]
+  "must_not_show": ["(4,2)", "AC=5"],
+  "notes": ""
 }

@@ -1,0 +1,20 @@
+{
+  "id": "G3.2",
+  "points": ["P", "Q", "R", "X", "Y", "Z"],
+  "facts": [
+    {"type": "angle", "at": "P", "between": ["Q", "R"], "degrees": 50},
+    {"type": "angle", "at": "Q", "between": ["P", "R"], "degrees": 60},
+    {"type": "angle", "at": "R", "between": ["P", "Q"], "degrees": 70},
+    {"type": "angle", "at": "X", "between": ["Y", "Z"], "degrees": 50},
+    {"type": "angle", "at": "Y", "between": ["X", "Z"], "degrees": 60},
+    {"type": "angle", "at": "Z", "between": ["X", "Y"], "degrees": 70},
+    {"type": "length_ratio", "seg1": ["P", "Q"], "seg2": ["X", "Y"], "ratio": 1}
+  ],
+  "labels": [
+    {"kind": "segment", "text": "8", "on": ["P", "Q"]},
+    {"kind": "angle", "text": "50", "at": "P", "between": ["Q", "R"]},
+    {"kind": "angle", "text": "60", "at": "Q", "between": ["P", "R"]}
+  ],
+  "must_not_show": ["ASA", "70"],
+  "notes": "A 70 at Z or R is a leak (answer)."
+}
