@@ -1,0 +1,17 @@
+{
+  "problem": "G7.3",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  % Points\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (-4,3);\n  \\coordinate (B) at (4,3);\n  \\coordinate (M) at (0,3);\n\n  % Circle and chord\n  \\draw (O) circle (5);\n  \\draw (A) -- (B);\n  \\draw (O) -- (M);\n  \\draw (O) -- (A);\n\n  % Midpoint tick marks on the chord\n  \\draw (-2,2.8) -- (-2,3.2);\n  \\draw (2,2.8) -- (2,3.2);\n\n  % Dots\n  \\fill (O) circle (2pt);\n  \\fill (A) circle (2pt);\n  \\fill (B) circle (2pt);\n  \\fill (M) circle (2pt);\n\n  % Labels\n  \\node[below left] at (O) {$O$};\n  \\node[left] at (A) {$A$};\n  \\node[right] at (B) {$B$};\n  \\node[above right] at (M) {$M$};\n  \\node[above] at (-2,3) {$8$};\n  \\node[above left] at (-2,1.5) {$5$};\n  \\node[right] at (0.1,1.5) {$?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

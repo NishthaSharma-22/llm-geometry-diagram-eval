@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,5);
+  \coordinate (B) at (-2.65854716,0);
+  \coordinate (C) at (2.65854716,0);
+  \coordinate (D) at (0,0);
+  \coordinate (E) at (-1.46,2.57);
+  \coordinate (F) at (-1.19854716,2.43);
+  \coordinate (G) at (1.19854716,2.43);
+  \coordinate (H) at (1.46,2.57);
+  \coordinate (I) at (-1.40927358,-0.12);
+  \coordinate (J) at (-1.40927358,0.12);
+  \coordinate (K) at (-1.24927358,-0.12);
+  \coordinate (L) at (-1.24927358,0.12);
+  \coordinate (M) at (1.24927358,-0.12);
+  \coordinate (N) at (1.24927358,0.12);
+  \coordinate (P) at (1.40927358,-0.12);
+  \coordinate (Q) at (1.40927358,0.12);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D);
+  \draw (E) -- (F) (G) -- (H);
+  \draw (I) -- (J) (K) -- (L) (M) -- (N) (P) -- (Q);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.9,
+       pic text options={anchor=east}, "$(3x+4)^\circ$"] {angle=B--A--D};
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.9,
+       pic text options={anchor=west}, "$(5x-12)^\circ$"] {angle=D--A--C};
+  \pic[draw, angle radius=0.5cm, angle eccentricity=1.55,
+       "$?$"] {angle=C--B--A};
+\end{tikzpicture}

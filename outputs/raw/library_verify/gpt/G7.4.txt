@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (-3,0);
+\coordinate (B) at (-1.02606,2.81908);
+\coordinate (C) at (3,0);
+\coordinate (D) at (-1.02606,-2.81908);
+\coordinate (P) at (-1.02606,0);
+\draw (O) circle[radius=3];
+\draw[blue,thick] (B) arc[start angle=110,end angle=180,radius=3]
+  node[midway,above left] {$70^\circ$};
+\draw[blue,thick] (D) arc[start angle=-110,end angle=0,radius=3]
+  node[midway,below right] {$110^\circ$};
+\draw (A)--(C) (B)--(D)--(A);
+\pic[draw,"$x$",angle radius=0.45cm,angle eccentricity=1.5]
+  {angle=B--P--A};
+\pic[draw,"$y$",angle radius=0.65cm,angle eccentricity=1.45]
+  {angle=B--D--A};
+\fill (P) circle[radius=1.3pt];
+\node[left] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[below right] at (P) {$P$};
+\end{tikzpicture}

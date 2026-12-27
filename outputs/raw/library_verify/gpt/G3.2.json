@@ -1,0 +1,17 @@
+{
+  "problem": "G3.2",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (P) at (0,0);\n  \\coordinate (Q) at (4,0);\n  \\coordinate (R) at (2.37,2.82);\n  \\coordinate (X) at (6,0);\n  \\coordinate (Y) at (10,0);\n  \\coordinate (Z) at (8.37,2.82);\n\n  \\draw (P) -- node[below] {$8$} (Q) -- (R) -- cycle;\n  \\draw (X) -- node[below] {$8$} (Y) -- (Z) -- cycle;\n\n  \\node[below left] at (P) {$P$};\n  \\node[below right] at (Q) {$Q$};\n  \\node[above] at (R) {$R$};\n  \\node[below left] at (X) {$X$};\n  \\node[below right] at (Y) {$Y$};\n  \\node[above] at (Z) {$Z$};\n\n  \\pic[draw, \"$50^\\circ$\", angle radius=7mm, angle eccentricity=1.6] {angle=Q--P--R};\n  \\pic[draw, \"$60^\\circ$\", angle radius=7mm, angle eccentricity=1.6] {angle=R--Q--P};\n  \\pic[draw, \"$50^\\circ$\", angle radius=7mm, angle eccentricity=1.6] {angle=Y--X--Z};\n  \\pic[draw, \"$60^\\circ$\", angle radius=7mm, angle eccentricity=1.6] {angle=Z--Y--X};\n  \\pic[draw, \"$?$\", angle radius=6mm, angle eccentricity=1.55] {angle=X--Z--Y};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G9.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (-2,-1);\n  \\coordinate (B) at (4,-1);\n  \\coordinate (C) at (1,5);\n  \\coordinate (Xleft) at (-3.4,0);\n  \\coordinate (Xright) at (5.3,0);\n  \\coordinate (Ybottom) at (0,-1.8);\n  \\coordinate (Ytop) at (0,5.8);\n  \\coordinate (Questions) at (1,-2.5);\n\n  \\draw[->,gray] (Xleft) -- (Xright) node[right] {$x$};\n  \\draw[->,gray] (Ybottom) -- (Ytop) node[above] {$y$};\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n\n  \\fill (A) circle (1.5pt) node[below left] {$A(-2,-1)$};\n  \\fill (B) circle (1.5pt) node[below right] {$B(4,-1)$};\n  \\fill (C) circle (1.5pt) node[above right] {$C(1,5)$};\n\n  \\node at (Questions) {Area: \\(?\\)\\qquad Centroid: \\((?,\\,?)\\)};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

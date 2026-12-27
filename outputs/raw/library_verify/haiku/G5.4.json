@@ -1,0 +1,17 @@
+{
+  "problem": "G5.4",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (C) at (0,0);\n  \\coordinate (B) at (5.7,0);\n  \\coordinate (A) at (9.7,0);\n  \\coordinate (T) at (0,6.8);\n\n  % ground\n  \\draw (-1,0) -- (10.5,0);\n  % building\n  \\draw (C) -- (T);\n  % lines of sight\n  \\draw (A) -- (T) -- (B);\n\n  % right angle at base of building\n  \\draw pic[\"\", draw, angle radius=0.4cm] {A--C--T};\n\n  % angles of elevation\n  \\draw pic[\"$35^\\circ$\", draw, angle radius=1cm, angle eccentricity=1.4] {C--A--T};\n  \\draw pic[\"$50^\\circ$\", draw, angle radius=1cm, angle eccentricity=1.4] {C--B--T};\n\n  % distance walked\n  \\draw[<->] (B) -- node[below] {$40$ m} (A);\n\n  % unknown height\n  \\node[left] at (0,3.4) {$h$};\n\n  % labels\n  \\node[below left] at (C) {$C$};\n  \\node[below] at (B) {$B$};\n  \\node[below] at (A) {$A$};\n  \\node[left] at (T) {$T$};\n\n  \\fill (C) circle (1.5pt);\n  \\fill (B) circle (1.5pt);\n  \\fill (A) circle (1.5pt);\n  \\fill (T) circle (1.5pt);\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

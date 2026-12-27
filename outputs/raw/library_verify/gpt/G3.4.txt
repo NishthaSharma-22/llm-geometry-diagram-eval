@@ -1,0 +1,39 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-1.2,-2.529822);
+  \coordinate (B) at (3.6,-2.529822);
+  \coordinate (C) at (1.2,2.529822);
+  \coordinate (D) at (-3.6,2.529822);
+  \coordinate (E) at (0,0);
+  \coordinate (T1) at (1.2,-2.659822);
+  \coordinate (T2) at (1.2,-2.399822);
+  \coordinate (T3) at (-1.2,2.399822);
+  \coordinate (T4) at (-1.2,2.659822);
+  \coordinate (P1) at (2.2,-2.639822);
+  \coordinate (P2) at (2.38,-2.529822);
+  \coordinate (P3) at (2.2,-2.419822);
+  \coordinate (P4) at (-0.2,2.419822);
+  \coordinate (P5) at (-0.02,2.529822);
+  \coordinate (P6) at (-0.2,2.639822);
+  \coordinate (Q) at (1.2,-3.17);
+
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- node[pos=0.25,left] {$7$} (C);
+  \draw (B) -- node[midway,below left] {$4x-1$} (E)
+            -- node[midway,above right] {$3x+2$} (D);
+
+  \draw (T1) -- (T2) (T3) -- (T4);
+  \draw (P1) -- (P2) -- (P3) (P4) -- (P5) -- (P6);
+
+  \pic[draw,"$\theta$",angle radius=8mm,angle eccentricity=1.35]
+    {angle=B--A--E};
+  \pic[draw,"$\theta$",angle radius=8mm,angle eccentricity=1.35]
+    {angle=D--C--E};
+
+  \fill (E) circle[radius=1.3pt];
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[right] at (E) {$E$};
+  \node at (Q) {$BD={?}$};
+\end{tikzpicture}

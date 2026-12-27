@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,6);
+  \coordinate (B) at (-2,0);
+  \coordinate (C) at (8,0);
+  \coordinate (D) at (3,0);
+  \coordinate (E) at (4,3);
+  \coordinate (F) at (-1,3);
+  \coordinate (G) at (2,2);
+  \coordinate (H) at (6.4,4.5);
+
+  \draw[thick] (A) -- (F) -- (B) -- (D) -- (C) -- (E) -- cycle;
+  \draw (B) -- (E);
+  \draw (C) -- (F);
+  \draw[thick] (A) -- node[midway,left] {$12$} (G)
+                   -- node[midway,left] {$x$} (D);
+
+  \path (B) -- node[midway,sloped] {$|$} (D)
+            -- node[midway,sloped] {$|$} (C);
+  \path (A) -- node[midway,sloped] {$|\!|$} (E)
+            -- node[midway,sloped] {$|\!|$} (C);
+  \path (B) -- node[midway,sloped] {$|\!|\!|$} (F)
+            -- node[midway,sloped] {$|\!|\!|$} (A);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+  \node[left] at (F) {$F$};
+  \fill (G) circle[radius=1.5pt];
+  \node[above right] at (G) {$G$};
+  \node at (H) {$AD=y$};
+\end{tikzpicture}

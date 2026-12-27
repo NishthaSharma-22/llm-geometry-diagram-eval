@@ -1,0 +1,17 @@
+{
+  "problem": "G8.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (0,3);\n  \\coordinate (B) at (2.12132,2.12132);\n  \\coordinate (C) at (3,0);\n  \\coordinate (D) at (2.12132,-2.12132);\n  \\coordinate (E) at (0,-3);\n  \\coordinate (F) at (-2.12132,-2.12132);\n  \\coordinate (G) at (-3,0);\n  \\coordinate (H) at (-2.12132,2.12132);\n\n  \\draw[gray] (O) circle[radius=3];\n  \\draw[thick] (A)--(B)--(C)--(D)--(E)--(F)--(G)--(H)--cycle;\n  \\draw (O)--(A) node[midway,right] {$5$};\n  \\fill (O) circle[radius=1.5pt] node[below] {$O$};\n\n  \\node[above]       at (A) {$A$};\n  \\node[above right] at (B) {$B$};\n  \\node[right]       at (C) {$C$};\n  \\node[below right] at (D) {$D$};\n  \\node[below]       at (E) {$E$};\n  \\node[below left]  at (F) {$F$};\n  \\node[left]        at (G) {$G$};\n  \\node[above left]  at (H) {$H$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

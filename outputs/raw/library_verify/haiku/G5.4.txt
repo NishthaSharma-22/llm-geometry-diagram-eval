@@ -1,0 +1,39 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (C) at (0,0);
+  \coordinate (B) at (5.7,0);
+  \coordinate (A) at (9.7,0);
+  \coordinate (T) at (0,6.8);
+
+  % ground
+  \draw (-1,0) -- (10.5,0);
+  % building
+  \draw (C) -- (T);
+  % lines of sight
+  \draw (A) -- (T) -- (B);
+
+  % right angle at base of building
+  \draw pic["", draw, angle radius=0.4cm] {A--C--T};
+
+  % angles of elevation
+  \draw pic["$35^\circ$", draw, angle radius=1cm, angle eccentricity=1.4] {C--A--T};
+  \draw pic["$50^\circ$", draw, angle radius=1cm, angle eccentricity=1.4] {C--B--T};
+
+  % distance walked
+  \draw[<->] (B) -- node[below] {$40$ m} (A);
+
+  % unknown height
+  \node[left] at (0,3.4) {$h$};
+
+  % labels
+  \node[below left] at (C) {$C$};
+  \node[below] at (B) {$B$};
+  \node[below] at (A) {$A$};
+  \node[left] at (T) {$T$};
+
+  \fill (C) circle (1.5pt);
+  \fill (B) circle (1.5pt);
+  \fill (A) circle (1.5pt);
+  \fill (T) circle (1.5pt);
+\end{tikzpicture}
+```

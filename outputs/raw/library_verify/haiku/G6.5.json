@@ -1,0 +1,17 @@
+{
+  "problem": "G6.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[thick, scale=0.5]\n  % Points\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (14,0);\n  \\coordinate (C) at (11,4);\n  \\coordinate (D) at (3,4);\n  \\coordinate (E) at (3,0);\n\n  % Trapezoid\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n\n  % Height (dashed) with foot E\n  \\draw[dashed] (D) -- (E);\n  \\draw pic[draw, angle radius=0.4cm] {right angle=A--E--D};\n\n  % Labels for vertices\n  \\node[below left]  at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left]  at (D) {$D$};\n  \\node[below] at (E) {$E$};\n\n  % Given lengths\n  \\node[below] at (7,0) {$14$};\n  \\node[above] at (7,4) {$8$};\n  \\node[above left, xshift=-2pt] at ($(A)!0.5!(D)$) {$5$};\n  \\node[above right, xshift=2pt] at ($(B)!0.5!(C)$) {$5$};\n\n  % Unknown height\n  \\node[left] at ($(D)!0.5!(E)$) {$h$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

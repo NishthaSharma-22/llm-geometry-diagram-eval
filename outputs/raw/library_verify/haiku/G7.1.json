@@ -1,0 +1,17 @@
+{
+  "problem": "G7.1",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  % Points on the circle (center O at origin, radius 3)\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (-2.60,1.50);\n  \\coordinate (C) at (1.22,2.74);\n  \\coordinate (B) at (1.50,-2.60);\n\n  % Circle\n  \\draw (O) circle (3);\n\n  % Chords and radii\n  \\draw (A) -- (B) -- (C);\n  \\draw (O) -- (A);\n  \\draw (O) -- (C);\n\n  % Arc AC (not containing B) with given measure\n  \\draw[very thick] (A) arc (150:66:3);\n  \\node at (108:3.6) {$84^\\circ$};\n\n  % Unknown angles\n  \\pic [draw, angle radius=0.6cm, \"$?$\"] {angle = A--O--C};\n  \\pic [draw, angle radius=0.6cm, \"$?$\"] {angle = A--B--C};\n\n  % Points\n  \\fill (O) circle (1.2pt) node[above left] {$O$};\n  \\fill (A) circle (1.5pt) node[left] {$A$};\n  \\fill (B) circle (1.5pt) node[below] {$B$};\n  \\fill (C) circle (1.5pt) node[above right] {$C$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G8.1",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.4]\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (6,0);\n  \\coordinate (B) at (3,5.2);\n\n  \\fill[gray!20] (O) -- (A) arc (0:60:6) -- cycle;\n  \\draw (O) circle (6);\n\n  \\draw (O) -- (A) node[midway, below] {$6$};\n  \\draw (O) -- (B) node[midway, above left] {$6$};\n\n  \\pic[draw, angle radius=1.6cm, \"$60^\\circ$\"] {angle=A--O--B};\n\n  \\node at (6.8,3.0) {$\\overset{\\frown}{AB}=\\,?$};\n  \\node at (3.4,1.4) {$?$};\n\n  \\fill (O) circle (0.15) node[below left] {$O$};\n  \\fill (A) circle (0.15) node[below right] {$A$};\n  \\fill (B) circle (0.15) node[above] {$B$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

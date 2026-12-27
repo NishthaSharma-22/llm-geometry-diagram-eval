@@ -1,0 +1,17 @@
+{
+  "problem": "G5.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=1.2, thick]\n  % Points\n  \\coordinate (P) at (0,0);\n  \\coordinate (O) at (-2.82,-1.03);\n  \\coordinate (T) at (0,1.79);\n  \\coordinate (A) at (-4,-1.46);\n  \\coordinate (B) at (3.5,1.27);\n  \\coordinate (HP) at (1.5,0);\n  \\coordinate (HO) at (-1,-1.03);\n\n  % Hill surface\n  \\draw[thick] (A) -- (B);\n\n  % Horizontal reference lines\n  \\draw[dashed] (P) -- (HP);\n  \\draw[dashed] (O) -- (HO);\n\n  % Pole PT (vertical, height unknown)\n  \\draw[very thick] (P) -- (T);\n\n  % Line of sight from O to T\n  \\draw[dashed] (O) -- (T);\n\n  % Distance 30 m along the slope between O and P\n  \\draw[|<->|] (O) -- node[below right=2pt] {$30$ m} (P);\n\n  % Angle of 20 degrees at P between horizontal and hill\n  \\pic[draw, angle radius=0.6cm, \"$20^\\circ$\"] {angle=HP--P--B};\n\n  % Right angle at P between pole and horizontal\n  \\pic[draw, angle radius=0.25cm] {angle=T--P--HP};\n\n  % Angle of elevation 45 degrees at O\n  \\pic[draw, angle radius=0.9cm, \"$45^\\circ$\"] {angle=HO--O--T};\n\n  % Labels\n  \\node[below left] at (P) {$P$};\n  \\node[above right] at (T) {$T$};\n  \\node[below left] at (O) {$O$};\n  \\node[left] at (-0.1,0.9) {$h$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

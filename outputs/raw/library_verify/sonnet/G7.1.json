@@ -1,0 +1,17 @@
+{
+  "problem": "G7.1",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (2.007,2.229);\n\\coordinate (C) at (-2.007,2.229);\n\\coordinate (B) at (0,-3);\n\\coordinate (M) at (0,3.45);\n\n\\draw (O) circle (3);\n\\draw[very thick,blue] (A) arc (48:132:3);\n\\draw (O) -- (A);\n\\draw (O) -- (C);\n\\draw (B) -- (A);\n\\draw (B) -- (C);\n\n\\pic[\"$?$\", draw, angle radius=0.9cm, angle eccentricity=1.5] {angle=A--O--C};\n\\pic[\"$?$\", draw, angle radius=1.2cm, angle eccentricity=1.4] {angle=A--B--C};\n\n\\node[blue] at (M) {$84^\\circ$};\n\n\\fill (O) circle (1.5pt);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill (C) circle (1.5pt);\n\n\\node[right] at (A) {$A$};\n\\node[left] at (C) {$C$};\n\\node[below] at (B) {$B$};\n\\node[below] at (O) {$O$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

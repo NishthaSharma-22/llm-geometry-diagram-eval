@@ -1,0 +1,17 @@
+{
+  "problem": "G3.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=1, thick, >=stealth]\n  % Triangle PQR\n  \\coordinate (P) at (0,0);\n  \\coordinate (Q) at (4,0);\n  \\coordinate (R) at (2.37,2.82);\n\n  % Triangle XYZ\n  \\coordinate (X) at (7,0);\n  \\coordinate (Y) at (11,0);\n  \\coordinate (Z) at (9.37,2.82);\n\n  \\draw (P) -- (Q) -- (R) -- cycle;\n  \\draw (X) -- (Y) -- (Z) -- cycle;\n\n  % Vertex labels\n  \\node[below left] at (P) {$P$};\n  \\node[below right] at (Q) {$Q$};\n  \\node[above] at (R) {$R$};\n  \\node[below left] at (X) {$X$};\n  \\node[below right] at (Y) {$Y$};\n  \\node[above] at (Z) {$Z$};\n\n  % Given angles\n  \\pic [draw, angle radius=0.8cm, \"$50^\\circ$\"] {angle=Q--P--R};\n  \\pic [draw, angle radius=0.8cm, \"$60^\\circ$\"] {angle=R--Q--P};\n  \\pic [draw, angle radius=0.8cm, \"$50^\\circ$\"] {angle=Y--X--Z};\n  \\pic [draw, angle radius=0.8cm, \"$60^\\circ$\"] {angle=Z--Y--X};\n\n  % Unknown angle\n  \\pic [draw, angle radius=0.8cm, \"$?$\"] {angle=X--Z--Y};\n\n  % Given side lengths\n  \\node[below] at (2,0) {$8$};\n  \\node[below] at (9,0) {$8$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

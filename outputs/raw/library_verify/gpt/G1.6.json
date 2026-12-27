@@ -1,0 +1,27 @@
+{
+  "problem": "G1.6",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 674,
+  "completion_tokens": 412,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (3.8,0);\n\\coordinate (B) at (1.3,3.5);\n\\coordinate (C) at (-3.6,0.9);\n\\coordinate (D) at (-1.1,-3.6);\n\n\\draw[->] (O) -- (A) node[right] {$A$};\n\\draw[->] (O) -- (B) node[above] {$B$};\n\\draw[->] (O) -- (C) node[left] {$C$};\n\\draw[->] (O) -- (D) node[below] {$D$};\n\\fill (O) circle (1.2pt) node[below right] {$O$};\n\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$2x^\\circ$\"] {angle=A--O--B};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$(3x+10)^\\circ$\"] {angle=B--O--C};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$(x+50)^\\circ$\"] {angle=C--O--D};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$(4x-20)^\\circ$\"] {angle=D--O--A};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle AOB should be consistent with the other information given in the problem, but in your diagram it is 69.6 degrees",
+        "angle BOC should be consistent with the other information given in the problem, but in your diagram it is 96.3 degrees",
+        "angle COD should be consistent with the other information given in the problem, but in your diagram it is 87.0 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (4,0);\n\\coordinate (B) at (1.753485,3.595176);\n\\coordinate (C) at (-3.939231,0.694593);\n\\coordinate (D) at (-1.236068,-3.804226);\n\n\\draw[->] (O) -- (A) node[right] {$A$};\n\\draw[->] (O) -- (B) node[above] {$B$};\n\\draw[->] (O) -- (C) node[left] {$C$};\n\\draw[->] (O) -- (D) node[below] {$D$};\n\\fill (O) circle (1.2pt) node[below right] {$O$};\n\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$2x^\\circ$\"] {angle=A--O--B};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$(3x+10)^\\circ$\"] {angle=B--O--C};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$(x+50)^\\circ$\"] {angle=C--O--D};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.85, \"$(4x-20)^\\circ$\"] {angle=D--O--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 674,
+      "completion_tokens": 412
+    }
+  ]
+}

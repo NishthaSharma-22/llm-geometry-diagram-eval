@@ -1,0 +1,17 @@
+{
+  "problem": "G7.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.5, thick]\n  \\coordinate (O) at (-2.5,-1);\n  \\coordinate (P) at (0,0);\n  \\coordinate (A) at (3,0);\n  \\coordinate (B) at (-8,0);\n  \\coordinate (C) at (0,-6);\n  \\coordinate (D) at (0,4);\n\n  \\draw (O) circle (5.59);\n  \\draw (A) -- (B);\n  \\draw (C) -- (D);\n\n  \\fill (P) circle (2pt) node[above right] {$P$};\n  \\fill (A) circle (2pt) node[right] {$A$};\n  \\fill (B) circle (2pt) node[left] {$B$};\n  \\fill (C) circle (2pt) node[below] {$C$};\n  \\fill (D) circle (2pt) node[above] {$D$};\n\n  \\node[below] at (1.5,0) {$x$};\n  \\node[below] at (-4,0) {$x+5$};\n  \\node[right] at (0,-3) {$6$};\n  \\node[right] at (0,2) {$4$};\n  \\node[above] at (-6,0) {$AB=\\ ?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

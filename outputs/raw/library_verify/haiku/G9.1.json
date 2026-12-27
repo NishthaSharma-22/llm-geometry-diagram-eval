@@ -1,0 +1,17 @@
+{
+  "problem": "G9.1",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (A) at (1,2);\n  \\coordinate (B) at (7,2);\n  \\coordinate (C) at (4,6);\n\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n\n  \\fill (A) circle (2pt);\n  \\fill (B) circle (2pt);\n  \\fill (C) circle (2pt);\n\n  \\node[below left] at (A) {$A(1,2)$};\n  \\node[below right] at (B) {$B(7,2)$};\n  \\node[above] at (C) {$C(4,6)$};\n\n  \\node[below] at (4,1.7) {$M = ?$};\n  \\node[left] at (2.5,4) {$\\ell_{AC} = ?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

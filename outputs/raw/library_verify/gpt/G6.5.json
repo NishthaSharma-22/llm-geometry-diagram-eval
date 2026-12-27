@@ -1,0 +1,17 @@
+{
+  "problem": "G6.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (7,0);\n  \\coordinate (C) at (5.5,2);\n  \\coordinate (D) at (1.5,2);\n  \\coordinate (H) at (1.5,0);\n  \\coordinate (P) at (3.35,0.10);\n  \\coordinate (Q) at (3.50,0);\n  \\coordinate (R) at (3.35,-0.10);\n  \\coordinate (S) at (3.35,2.10);\n  \\coordinate (T) at (3.50,2);\n  \\coordinate (U) at (3.35,1.90);\n\n  \\draw (A) -- node[below=4pt,midway] {$14$} (B)\n            -- node[right,midway] {$5$} (C)\n            -- node[above=4pt,midway] {$8$} (D)\n            -- node[left,midway] {$5$} (A);\n  \\draw (P) -- (Q) -- (R);\n  \\draw (S) -- (T) -- (U);\n  \\draw[dashed] (D) -- node[right,midway] {$h$} (H);\n  \\pic[draw,angle radius=7pt] {right angle=B--H--D};\n\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n  \\node[below] at (H) {$H$};\n  \\node at (3.8,1) {$\\text{Area}={?}$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

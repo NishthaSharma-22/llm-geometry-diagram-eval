@@ -1,0 +1,17 @@
+{
+  "problem": "G8.6",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (3,0);\n  \\coordinate (B) at (1.5,2.598076);\n  \\coordinate (C) at (-1.5,2.598076);\n  \\coordinate (D) at (-3,0);\n  \\coordinate (E) at (-1.5,-2.598076);\n  \\coordinate (F) at (1.5,-2.598076);\n  \\coordinate (O) at (0,0);\n  \\coordinate (P) at (0,2.8);\n  \\coordinate (Q) at (0,3.5);\n\n  \\fill[gray!25,even odd rule]\n    (O) circle[radius=3] (A)--(B)--(C)--(D)--(E)--(F)--cycle;\n  \\draw (O) circle[radius=3];\n  \\draw (A)--(B)--(C)--(D)--(E)--(F)--cycle;\n  \\draw (O)--node[below] {$6$} (A);\n  \\fill (O) circle[radius=1.2pt] node[below left] {$O$};\n\n  \\node[right] at (A) {$A$};\n  \\node[above right] at (B) {$B$};\n  \\node[above left] at (C) {$C$};\n  \\node[left] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\n  \\draw[->] (Q) node[above] {Shaded area: $?$} -- (P);\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

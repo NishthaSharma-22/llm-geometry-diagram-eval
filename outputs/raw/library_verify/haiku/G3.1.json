@@ -1,0 +1,17 @@
+{
+  "problem": "G3.1",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.8, thick]\n  % Triangle ABC\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (7,0);\n  \\coordinate (A) at (3.83,3.21);\n\n  % Triangle DEF\n  \\coordinate (E) at (9,0);\n  \\coordinate (F) at (16,0);\n  \\coordinate (D) at (12.83,3.21);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (D) -- (E) -- (F) -- cycle;\n\n  % Vertex labels\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\n  % Side labels\n  \\node[left] at ($(A)!0.5!(B)$) {$5$};\n  \\node[below] at ($(B)!0.5!(C)$) {$7$};\n  \\node[right] at ($(A)!0.5!(C)$) {$?$};\n\n  \\node[left] at ($(D)!0.5!(E)$) {$5$};\n  \\node[below] at ($(E)!0.5!(F)$) {$7$};\n  \\node[right] at ($(D)!0.5!(F)$) {$?$};\n\n  % Angle marks\n  \\pic [draw, angle radius=0.6cm, angle eccentricity=1.4, \"$40^\\circ$\"] {angle=C--B--A};\n  \\pic [draw, angle radius=0.6cm, angle eccentricity=1.4, \"$40^\\circ$\"] {angle=F--E--D};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

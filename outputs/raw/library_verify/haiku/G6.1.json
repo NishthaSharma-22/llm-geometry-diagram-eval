@@ -1,0 +1,17 @@
+{
+  "problem": "G6.1",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[thick, scale=1]\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (4,0);\n  \\coordinate (C) at (5.4,3.8);\n  \\coordinate (D) at (1.4,3.8);\n\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$70^\\circ$\"] {angle = B--A--D};\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$?$\"] {angle = A--B--C};\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$?$\"] {angle = B--C--D};\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$?$\"] {angle = C--D--A};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

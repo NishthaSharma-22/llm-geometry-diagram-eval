@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+\coordinate (C) at (0,0);
+\coordinate (T) at (0,3);
+\coordinate (B) at (6.43,0);
+\coordinate (H) at (4,3);
+
+\draw[thick] (T) -- node[left] {$40\,\mathrm{m}$} (C);
+\draw[thick,blue] (C) -- node[below] {$x$} (B);
+\draw (T) -- (B);
+\draw[dashed] (T) -- (H);
+
+\pic[draw, "$25^\circ$", angle radius=14mm, angle eccentricity=1.35]
+  {angle=B--T--H};
+\pic[draw, angle radius=3mm] {right angle=B--C--T};
+
+\node[above left] at (T) {$T$};
+\node[below left] at (C) {$C$};
+\node[right] at (B) {$B$ (boat)};
+\end{tikzpicture}

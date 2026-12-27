@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+\coordinate (A) at (1,2);
+\coordinate (B) at (7,2);
+\coordinate (C) at (4,6);
+
+\draw (A) -- node[below=8pt] {$\text{Midpoint of }AB:\;?$} (B)
+          -- (C)
+          -- node[above left] {$AC=?$} (A);
+
+\fill (A) circle (2pt) node[below left] {$A(1,2)$};
+\fill (B) circle (2pt) node[below right] {$B(7,2)$};
+\fill (C) circle (2pt) node[above] {$C(4,6)$};
+\end{tikzpicture}

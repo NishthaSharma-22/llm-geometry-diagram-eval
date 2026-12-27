@@ -1,0 +1,37 @@
+```latex
+\begin{tikzpicture}[scale=0.8, thick]
+  % Triangle ABC
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (7,0);
+  \coordinate (A) at (3.83,3.21);
+
+  % Triangle DEF
+  \coordinate (E) at (9,0);
+  \coordinate (F) at (16,0);
+  \coordinate (D) at (12.83,3.21);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (D) -- (E) -- (F) -- cycle;
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+
+  % Side labels
+  \node[left] at ($(A)!0.5!(B)$) {$5$};
+  \node[below] at ($(B)!0.5!(C)$) {$7$};
+  \node[right] at ($(A)!0.5!(C)$) {$?$};
+
+  \node[left] at ($(D)!0.5!(E)$) {$5$};
+  \node[below] at ($(E)!0.5!(F)$) {$7$};
+  \node[right] at ($(D)!0.5!(F)$) {$?$};
+
+  % Angle marks
+  \pic [draw, angle radius=0.6cm, angle eccentricity=1.4, "$40^\circ$"] {angle=C--B--A};
+  \pic [draw, angle radius=0.6cm, angle eccentricity=1.4, "$40^\circ$"] {angle=F--E--D};
+\end{tikzpicture}
+```

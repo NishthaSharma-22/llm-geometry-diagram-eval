@@ -1,0 +1,17 @@
+{
+  "problem": "G5.2",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (C) at (0,0);\n\\coordinate (B) at (5,0);\n\\coordinate (A) at (0,8.66);\n\\coordinate (G) at (6.5,0);\n\\coordinate (W) at (0,10);\n\n\\draw[thick] (C) -- (G);\n\\draw[thick] (C) -- (W);\n\\draw[very thick] (A) -- (B);\n\n\\draw (0,0.5) -- (0.5,0.5) -- (0.5,0);\n\n\\pic[draw, \"$60^\\circ$\", angle radius=1cm, angle eccentricity=1.6] {angle = A--B--C};\n\n\\fill (A) circle (2pt) node[left] {$A$};\n\\fill (B) circle (2pt) node[below] {$B$};\n\\fill (C) circle (2pt) node[below left] {$C$};\n\n\\node[above right] at ($(A)!0.5!(B)$) {$10$ ft};\n\n\\draw[<->] (-0.6,0) -- (-0.6,8.66) node[midway,left] {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

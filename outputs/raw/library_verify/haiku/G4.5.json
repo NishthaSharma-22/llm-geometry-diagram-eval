@@ -1,0 +1,17 @@
+{
+  "problem": "G4.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.4, thick]\n  \\coordinate (A) at (9,7.94);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (10,0);\n  \\coordinate (D) at (6,0);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (A) -- (D);\n\n  \\draw pic[\"$\\theta$\", draw, angle radius=0.8cm, angle eccentricity=1.5] {B--A--D};\n  \\draw pic[\"$\\theta$\", draw, angle radius=0.8cm, angle eccentricity=1.5] {D--A--C};\n\n  \\node[above left] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  \\node[left] at (4.5,3.97) {$12$};\n  \\node[right] at (9.5,3.97) {$8$};\n  \\node[below=10pt] at (5,0) {$10$};\n  \\node at (3,-0.6) {$?$};\n  \\node at (8,-0.6) {$?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

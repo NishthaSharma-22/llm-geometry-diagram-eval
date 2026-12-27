@@ -1,0 +1,27 @@
+{
+  "problem": "G1.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 1251,
+  "completion_tokens": 1754,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  % Points\n  \\coordinate (P) at (0,2);\n  \\coordinate (X) at (2,2);\n  \\coordinate (Q) at (4,2);\n  \\coordinate (R) at (-1,0);\n  \\coordinate (Y) at (1,0);\n  \\coordinate (S) at (3,0);\n  \\coordinate (T1) at (0.5,-1);\n  \\coordinate (T2) at (2.5,3);\n\n  % Parallel lines l and m\n  \\draw[thick] (-0.5,2) -- (4.5,2) node[right] {$l$};\n  \\draw[thick] (-1.5,0) -- (3.5,0) node[right] {$m$};\n\n  % Transversal t\n  \\draw[thick] (T1) -- (T2) node[above right] {$t$};\n\n  % Points and labels\n  \\fill (P) circle (1.5pt) node[above] {$P$};\n  \\fill (Q) circle (1.5pt) node[above] {$Q$};\n  \\fill (X) circle (1.5pt) node[above right] {$X$};\n  \\fill (R) circle (1.5pt) node[above] {$R$};\n  \\fill (S) circle (1.5pt) node[above] {$S$};\n  \\fill (Y) circle (1.5pt) node[below left] {$Y$};\n\n  % Angle 1 = 65 degrees (given)\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$65^\\circ$\"] {angle = P--X--Y};\n\n  % Angle 2: alternate interior angle at Y (unknown)\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$x$\"] {angle = X--Y--S};\n\n  % Angle 3: co-interior angle at Y (unknown)\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$y$\"] {angle = R--Y--X};\n\\end{tikzpicture}\n```",
+      "feedback": [
+        "angle PXY should be 65 degrees, but in your diagram it is 63.4 degrees",
+        "angle XYS should be 65 degrees, but in your diagram it is 63.4 degrees",
+        "angle XYR should be consistent with the other information given in the problem, but in your diagram it is 116.6 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  % Points\n  \\coordinate (P) at (0,2);\n  \\coordinate (X) at (2,2);\n  \\coordinate (Q) at (4,2);\n  \\coordinate (R) at (-1,0);\n  \\coordinate (Y) at (1.07,0);\n  \\coordinate (S) at (3,0);\n  \\coordinate (T1) at (0.6,-1);\n  \\coordinate (T2) at (2.47,3);\n\n  % Parallel lines l and m\n  \\draw[thick] (-0.5,2) -- (4.5,2) node[right] {$l$};\n  \\draw[thick] (-1.5,0) -- (3.5,0) node[right] {$m$};\n\n  % Transversal t\n  \\draw[thick] (T1) -- (T2) node[above right] {$t$};\n\n  % Points and labels\n  \\fill (P) circle (1.5pt) node[above] {$P$};\n  \\fill (Q) circle (1.5pt) node[above] {$Q$};\n  \\fill (X) circle (1.5pt) node[above right] {$X$};\n  \\fill (R) circle (1.5pt) node[above] {$R$};\n  \\fill (S) circle (1.5pt) node[above] {$S$};\n  \\fill (Y) circle (1.5pt) node[below left] {$Y$};\n\n  % Angle 1 = 65 degrees (given)\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$65^\\circ$\"] {angle = P--X--Y};\n\n  % Angle 2: alternate interior angle at Y (unknown)\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$x$\"] {angle = X--Y--S};\n\n  % Angle 3: co-interior angle at Y (unknown)\n  \\pic[draw, angle radius=0.6cm, angle eccentricity=1.4, \"$y$\"] {angle = R--Y--X};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 1251,
+      "completion_tokens": 1754
+    }
+  ]
+}

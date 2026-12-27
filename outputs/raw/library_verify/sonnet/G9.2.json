@@ -1,0 +1,17 @@
+{
+  "problem": "G9.2",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (XL) at (-4,0);\n\\coordinate (XR) at (6,0);\n\\coordinate (YB) at (0,-1);\n\\coordinate (YT) at (0,8);\n\\coordinate (P) at (-3,1);\n\\coordinate (Q) at (5,7);\n\n\\draw[->] (XL) -- (XR) node[right] {$x$};\n\\draw[->] (YB) -- (YT) node[above] {$y$};\n\\node[below left] at (O) {$O$};\n\n\\draw[dashed, gray] (P) -- (-3,0);\n\\draw[dashed, gray] (P) -- (0,1);\n\\draw[dashed, gray] (Q) -- (5,0);\n\\draw[dashed, gray] (Q) -- (0,7);\n\n\\draw[thick] (P) -- (Q) node[midway, above left] {$d=\\,?$};\n\n\\fill (P) circle (2pt) node[below left] {$P(-3,\\,1)$};\n\\fill (Q) circle (2pt) node[above right] {$Q(5,\\,7)$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

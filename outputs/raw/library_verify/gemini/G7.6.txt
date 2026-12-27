@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (-4.73, 0);
+  \coordinate (A) at (-0.85, 1.81);
+  \coordinate (B) at (-0.85, -1.81);
+
+  \draw (O) circle [radius=2];
+
+  \draw (P) -- (A) -- (O) -- (B) -- cycle;
+  \draw (A) -- (B);
+
+  \fill (O) circle (1.5pt) node[right] {$O$};
+  \fill (P) circle (1.5pt) node[left] {$P$};
+  \fill (A) circle (1.5pt) node[above] {$A$};
+  \fill (B) circle (1.5pt) node[below] {$B$};
+
+  \pic [draw, angle radius=1.2cm, angle eccentricity=1.3, "$50^\circ$"] {angle=B--P--A};
+  \pic [draw, angle radius=0.6cm, angle eccentricity=1.5, "?"] {angle=A--O--B};
+  \pic [draw, angle radius=0.8cm, angle eccentricity=1.5, "?"] {angle=B--A--O};
+\end{tikzpicture}

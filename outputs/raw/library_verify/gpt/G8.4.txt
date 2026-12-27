@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (4,0);
+  \coordinate (B) at (0,4);
+  \coordinate (S) at (2.45,2.45);
+
+  \fill[gray!30] (A) arc[start angle=0,end angle=90,radius=4] -- cycle;
+  \draw (O) circle[radius=4];
+  \draw (B) -- (O) -- node[below] {$8$} (A) -- (B);
+  \pic[draw,"$90^\circ$",angle radius=9mm,angle eccentricity=1.6]
+    {angle=A--O--B};
+
+  \node[below left] at (O) {$O$};
+  \node[right] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node at (S) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,34 @@
+```latex
+\begin{tikzpicture}
+  % Points
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-4,3);
+  \coordinate (B) at (4,3);
+  \coordinate (M) at (0,3);
+
+  % Circle and chord
+  \draw (O) circle (5);
+  \draw (A) -- (B);
+  \draw (O) -- (M);
+  \draw (O) -- (A);
+
+  % Midpoint tick marks on the chord
+  \draw (-2,2.8) -- (-2,3.2);
+  \draw (2,2.8) -- (2,3.2);
+
+  % Dots
+  \fill (O) circle (2pt);
+  \fill (A) circle (2pt);
+  \fill (B) circle (2pt);
+  \fill (M) circle (2pt);
+
+  % Labels
+  \node[below left] at (O) {$O$};
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node[above right] at (M) {$M$};
+  \node[above] at (-2,3) {$8$};
+  \node[above left] at (-2,1.5) {$5$};
+  \node[right] at (0.1,1.5) {$?$};
+\end{tikzpicture}
+```

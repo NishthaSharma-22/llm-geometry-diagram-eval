@@ -1,0 +1,23 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (A) at (3,5);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (7,0);
+  \coordinate (D) at (1,1.67);
+  \coordinate (E) at (5.67,1.67);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (D) -- (E);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[right] at (E) {$E$};
+
+  \node[left] at ($(A)!0.5!(D)$) {$4$};
+  \node[left] at ($(D)!0.5!(B)$) {$2$};
+  \node[above] at ($(D)!0.5!(E)$) {$5$};
+  \node[below] at ($(B)!0.5!(C)$) {$?$};
+\end{tikzpicture}
+```

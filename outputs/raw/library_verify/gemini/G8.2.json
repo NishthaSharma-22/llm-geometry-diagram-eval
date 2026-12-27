@@ -1,0 +1,17 @@
+{
+  "problem": "G8.2",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (6,0);\n  \\coordinate (C) at (6,4);\n  \\coordinate (D) at (0,4);\n  \\coordinate (M) at (3,4);\n  \\coordinate (L1) at (3,-0.6);\n  \\coordinate (L2) at (6.6,2);\n  \\coordinate (Q) at (3,2.5);\n\n  \\fill[cyan!10] (A) -- (B) -- (C) arc[start angle=0, end angle=180, radius=3] -- cycle;\n\n  \\draw[thick] (A) -- (B) -- (C);\n  \\draw[thick] (C) arc[start angle=0, end angle=180, radius=3];\n  \\draw[thick] (D) -- (A);\n  \\draw[dashed, thick] (D) -- (C);\n\n  \\draw (0,0.4) -- (0.4,0.4) -- (0.4,0);\n  \\draw (6,0.4) -- (5.6,0.4) -- (5.6,0);\n\n  \\draw[|<->|] (0,-0.4) -- (6,-0.4) node[midway, below] {$6$};\n  \\draw[|<->|] (6.4,0) -- (6.4,4) node[midway, right] {$4$};\n\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[left] at (D) {$D$};\n\n  \\node at (Q) {$\\text{Area} = {?}$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

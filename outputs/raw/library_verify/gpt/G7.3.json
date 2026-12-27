@@ -1,0 +1,17 @@
+{
+  "problem": "G7.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (-4,3);\n\\coordinate (B) at (4,3);\n\\coordinate (M) at (0,3);\n\\coordinate (C) at (0,3.6);\n\\coordinate (D) at (-4,3.6);\n\\coordinate (E) at (4,3.6);\n\\coordinate (F) at (-2,2.86);\n\\coordinate (G) at (-2,3.14);\n\\coordinate (H) at (2,2.86);\n\\coordinate (I) at (2,3.14);\n\\draw (O) circle[radius=5];\n\\draw (A) -- (B);\n\\draw (O) -- node[below left] {$5$} (A);\n\\draw[dashed] (O) -- node[right] {$x$} (M);\n\\draw (F) -- (G) (H) -- (I);\n\\draw[thin] (A) -- (D) (B) -- (E);\n\\draw[<->] (D) -- (E);\n\\node[above] at (C) {$8$};\n\\fill (O) circle[radius=1.3pt] node[below] {$O$};\n\\fill (A) circle[radius=1.3pt] node[below left] {$A$};\n\\fill (B) circle[radius=1.3pt] node[below right] {$B$};\n\\fill (M) circle[radius=1.3pt] node[above] {$M$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

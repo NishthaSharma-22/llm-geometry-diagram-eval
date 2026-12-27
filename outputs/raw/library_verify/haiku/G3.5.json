@@ -1,0 +1,27 @@
+{
+  "problem": "G3.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 1121,
+  "completion_tokens": 1582,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[thick, scale=1.2]\n  % Points\n  \\coordinate (A) at (0,3);\n  \\coordinate (B) at (-2,0);\n  \\coordinate (C) at (2,0);\n  \\coordinate (D) at (0,0);\n\n  % Triangle and median\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (A) -- (D);\n\n  % Tick marks: AB = AC\n  \\draw (-1.12,1.58) -- (-0.88,1.42);\n  \\draw (1.12,1.58) -- (0.88,1.42);\n  \\draw (-1.12,1.42) -- (-0.88,1.58) ; % placeholder removed below\n  \\draw[white] (-1.12,1.42) -- (-0.88,1.58);\n\n  % Tick marks: BD = DC\n  \\draw (-1,-0.15) -- (-1,0.15);\n  \\draw (1,-0.15) -- (1,0.15);\n\n  % Vertex labels\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  % Angle BAD\n  \\draw pic[\"$(3x+4)^\\circ$\", draw, angle radius=0.7cm, angle eccentricity=1.4] {angle=B--A--D};\n\n  % Angle CAD\n  \\draw pic[\"$(5x-12)^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=D--A--C};\n\n  % Angle B (unknown)\n  \\draw pic[\"$?$\", draw, angle radius=0.8cm, angle eccentricity=1.5] {angle=C--B--A};\n\\end{tikzpicture}\n```",
+      "feedback": [
+        "angle BAD should be consistent with the other information given in the problem, but in your diagram it is 33.7 degrees",
+        "angle CAD should be consistent with the other information given in the problem, but in your diagram it is 33.7 degrees",
+        "angle ABC should be consistent with the other information given in the problem, but in your diagram it is 56.3 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[thick, scale=1.2]\n  % Points\n  \\coordinate (A) at (0,3.76);\n  \\coordinate (B) at (-2,0);\n  \\coordinate (C) at (2,0);\n  \\coordinate (D) at (0,0);\n\n  % Triangle and median\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (A) -- (D);\n\n  % Tick marks: AB = AC\n  \\draw (-1.088,1.927) -- (-0.912,1.833);\n  \\draw (1.088,1.927) -- (0.912,1.833);\n\n  % Tick marks: BD = DC\n  \\draw (-1,-0.15) -- (-1,0.15);\n  \\draw (1,-0.15) -- (1,0.15);\n\n  % Vertex labels\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  % Angle BAD\n  \\draw pic[\"$(3x+4)^\\circ$\", draw, angle radius=0.7cm, angle eccentricity=1.4] {angle=B--A--D};\n\n  % Angle CAD\n  \\draw pic[\"$(5x-12)^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=D--A--C};\n\n  % Angle B (unknown)\n  \\draw pic[\"$?$\", draw, angle radius=0.8cm, angle eccentricity=1.5] {angle=C--B--A};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 1121,
+      "completion_tokens": 1582
+    }
+  ]
+}

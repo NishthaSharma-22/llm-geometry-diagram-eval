@@ -1,0 +1,29 @@
+{
+  "problem": "G7.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 985,
+  "completion_tokens": 1259,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (P) at (0,4.73);\n\\coordinate (A) at (0.85,1.81);\n\\coordinate (B) at (-0.85,1.81);\n\n\\draw (O) circle (2);\n\\draw (P) -- (A);\n\\draw (P) -- (B);\n\\draw (O) -- (A);\n\\draw (O) -- (B);\n\\draw (A) -- (B);\n\\draw[dashed] (O) -- (P);\n\n\\fill (O) circle (1.5pt);\n\\fill (P) circle (1.5pt);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\n\\node[above] at (P) {$P$};\n\\node[right] at (A) {$A$};\n\\node[left] at (B) {$B$};\n\\node[below left] at (O) {$O$};\n\n\\draw pic[\"$50^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=A--P--B};\n\\draw pic[\"$?$\", draw, angle radius=0.6cm, angle eccentricity=1.5] {angle=A--O--B};\n\\draw pic[\"$?$\", draw, angle radius=0.5cm, angle eccentricity=1.5] {angle=O--A--B};\n\\end{tikzpicture}\n```",
+      "feedback": [
+        "angle OAP should be 90 degrees, but in your diagram it is 138.6 degrees",
+        "angle OBP should be 90 degrees, but in your diagram it is 138.6 degrees",
+        "angle APB should be 50 degrees, but in your diagram it is 32.5 degrees",
+        "angle AOB should be consistent with the other information given in the problem, but in your diagram it is 50.3 degrees",
+        "angle OAB should be consistent with the other information given in the problem, but in your diagram it is 64.8 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (P) at (0,4.73);\n\\coordinate (A) at (1.81,0.85);\n\\coordinate (B) at (-1.81,0.85);\n\n\\draw (O) circle (2);\n\\draw (P) -- (A);\n\\draw (P) -- (B);\n\\draw (O) -- (A);\n\\draw (O) -- (B);\n\\draw (A) -- (B);\n\\draw[dashed] (O) -- (P);\n\n\\fill (O) circle (1.5pt);\n\\fill (P) circle (1.5pt);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\n\\node[above] at (P) {$P$};\n\\node[right] at (A) {$A$};\n\\node[left] at (B) {$B$};\n\\node[below left] at (O) {$O$};\n\n\\draw pic[\"$50^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=A--P--B};\n\\draw pic[draw, angle radius=0.25cm] {angle=O--A--P};\n\\draw pic[draw, angle radius=0.25cm] {angle=O--B--P};\n\\draw pic[\"$?$\", draw, angle radius=0.9cm, angle eccentricity=1.5] {angle=A--O--B};\n\\draw pic[\"$?$\", draw, angle radius=0.5cm, angle eccentricity=1.5] {angle=O--A--B};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 985,
+      "completion_tokens": 1259
+    }
+  ]
+}

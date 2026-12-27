@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (5,0);
+\coordinate (C) at (6,2.747);
+\coordinate (D) at (1,2.747);
+
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+
+\pic[draw, "$70^\circ$", angle radius=8mm, angle eccentricity=1.55] {angle=B--A--D};
+\pic[draw, "$x$", angle radius=8mm, angle eccentricity=1.55] {angle=C--B--A};
+\pic[draw, "$y$", angle radius=8mm, angle eccentricity=1.55] {angle=D--C--B};
+\pic[draw, "$z$", angle radius=8mm, angle eccentricity=1.55] {angle=A--D--C};
+\end{tikzpicture}

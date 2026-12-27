@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (6,4);
+  \coordinate (D) at (0,4);
+
+  \draw (D) -- (A) -- node[midway,below] {$6$} (B)
+    -- node[midway,right] {$4$} (C)
+    arc[start angle=0,end angle=180,radius=3];
+  \draw[dashed] (D) -- (C);
+  \pic[draw] {right angle=A--B--C};
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+\end{tikzpicture}

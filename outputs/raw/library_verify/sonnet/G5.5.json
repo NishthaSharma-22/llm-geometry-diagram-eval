@@ -1,0 +1,17 @@
+{
+  "problem": "G5.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (P) at (9.4,3.42);\n\\coordinate (T) at (9.4,9.4);\n\\coordinate (H) at (11,0);\n\\coordinate (A) at (-1,-0.364);\n\\coordinate (B) at (12,4.37);\n\n\\draw[thick] (A) -- (B);\n\\draw[dashed] (O) -- (H);\n\\draw[thick] (O) -- (T);\n\\draw[very thick] (P) -- (T);\n\n\\fill (O) circle (2pt) node[below left] {$O$};\n\\fill (P) circle (2pt) node[below right] {$P$};\n\\fill (T) circle (2pt) node[above] {$T$};\n\n\\pic[draw, \"$20^\\circ$\", angle radius=1.6cm, angle eccentricity=1.5] {angle=H--O--P};\n\\pic[draw, \"$45^\\circ$\", angle radius=3.4cm, angle eccentricity=1.12] {angle=P--O--T};\n\n\\draw[<->] ($(O)+(0.25,-0.7)$) -- ($(P)+(0.25,-0.7)$) node[midway, below, sloped] {$30$ m};\n\n\\node[right] at ($(P)!0.5!(T)$) {$?$};\n\\end{tikzpicture}\n\nWait \u2014 the 45\u00b0 arc should be measured from the horizontal. Here is the corrected version:\n\n\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (P) at (9.4,3.42);\n\\coordinate (T) at (9.4,9.4);\n\\coordinate (H) at (11,0);\n\\coordinate (A) at (-1,-0.364);\n\\coordinate (B) at (12,4.37);\n\n\\draw[thick] (A) -- (B);\n\\draw[dashed] (O) -- (H);\n\\draw[thick] (O) -- (T);\n\\draw[very thick] (P) -- (T);\n\n\\fill (O) circle (2pt) node[below left] {$O$};\n\\fill (P) circle (2pt) node[below right] {$P$};\n\\fill (T) circle (2pt) node[above] {$T$};\n\n\\pic[draw, \"$20^\\circ$\", angle radius=1.6cm, angle eccentricity=1.5] {angle=H--O--P};\n\\pic[draw, \"$45^\\circ$\", angle radius=3.4cm, angle eccentricity=1.12] {angle=H--O--T};\n\n\\draw[<->] ($(O)+(0.25,-0.7)$) -- ($(P)+(0.25,-0.7)$) node[midway, below, sloped] {$30$ m};\n\n\\node[right] at ($(P)!0.5!(T)$) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

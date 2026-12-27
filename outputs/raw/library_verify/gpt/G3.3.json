@@ -1,0 +1,17 @@
+{
+  "problem": "G3.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,1.5);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (3.6,0);\n\\coordinate (D) at (5,1.5);\n\\coordinate (E) at (5,0);\n\\coordinate (F) at (8.6,0);\n\n\\draw (A) -- node[left] {$5$} (B) -- (C) -- node[above right] {$13$} (A);\n\\draw (D) -- node[left] {$5$} (E) -- node[below] {$x$} (F) -- node[above right] {$13$} (D);\n\n\\pic[draw,angle radius=3mm] {right angle=C--B--A};\n\\pic[draw,angle radius=3mm] {right angle=F--E--D};\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[above] at (D) {$D$};\n\\node[below left] at (E) {$E$};\n\\node[below right] at (F) {$F$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

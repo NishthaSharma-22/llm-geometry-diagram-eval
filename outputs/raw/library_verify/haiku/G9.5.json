@@ -1,0 +1,17 @@
+{
+  "problem": "G9.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.4, font=\\small]\n  % Axes\n  \\draw[->] (-4,0) -- (8,0) node[right] {$x$};\n  \\draw[->] (0,-7) -- (0,5) node[above] {$y$};\n\n  % Given points\n  \\coordinate (O) at (2,-1);\n  \\coordinate (P) at (5,3);\n  \\coordinate (Q) at (-1,3);\n\n  % Circle through P with centre O\n  \\pgfmathsetmacro{\\R}{sqrt(3*3+4*4)}\n  \\draw[thick] (O) circle[radius=\\R];\n\n  % Radius OP, labelled as unknown\n  \\draw[dashed] (O) -- node[above left] {$r=\\,?$} (P);\n\n  % Points\n  \\fill (O) circle (0.15) node[below left] {$O(2,-1)$};\n  \\fill (P) circle (0.15) node[above right] {$P(5,3)$};\n  \\fill (Q) circle (0.15) node[above left] {$Q(-1,3)$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

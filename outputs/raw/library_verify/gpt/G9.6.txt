@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,1);
+\coordinate (C) at (4,3);
+\coordinate (D) at (1,2);
+\coordinate (Xleft) at (-0.5,0);
+\coordinate (Xright) at (4.7,0);
+\coordinate (Ybottom) at (0,-0.5);
+\coordinate (Ytop) at (0,3.6);
+\coordinate (Center) at (2,1.5);
+
+\fill[blue!8] (A) -- (B) -- (C) -- (D) -- cycle;
+\draw[->,gray] (Xleft) -- (Xright) node[right] {$x$};
+\draw[->,gray] (Ybottom) -- (Ytop) node[above] {$y$};
+\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+\foreach \P in {A,B,C,D} \fill (\P) circle[radius=1.5pt];
+
+\node[below left] at (A) {$A(0,0)$};
+\node[below right] at (B) {$B(6,2)$};
+\node[above right] at (C) {$C(8,6)$};
+\node[above left] at (D) {$D(?,?)$};
+\node at (Center) {$\text{Area} = \, ?$};
+\end{tikzpicture}

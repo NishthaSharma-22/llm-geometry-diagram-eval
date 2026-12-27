@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+\coordinate (B) at (0,0);
+\coordinate (A) at (0,3);
+\coordinate (C) at (4,0);
+\draw (A) -- (B) -- (C) -- cycle;
+\pic [draw, angle radius=0.4cm] {right angle = A--B--C};
+\node[above left] at (A) {A};
+\node[below left] at (B) {B};
+\node[below right] at (C) {C};
+\node[left] at ($(A)!0.5!(B)$) {6};
+\node[below] at ($(B)!0.5!(C)$) {8};
+\node[above right] at ($(A)!0.5!(C)$) {?};
+\end{tikzpicture}

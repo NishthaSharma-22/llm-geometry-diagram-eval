@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.6]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-4,-3);
+\coordinate (B) at (4,-3);
+\coordinate (M) at (0,-3);
+
+\draw (O) circle (5);
+\draw (A) -- (B);
+\draw (O) -- (A);
+\draw[dashed] (O) -- (M);
+
+\pic[draw, angle radius=3mm] {right angle = O--M--A};
+
+\fill (O) circle (2pt);
+\fill (A) circle (2pt);
+\fill (B) circle (2pt);
+\fill (M) circle (2pt);
+
+\node[above right] at (O) {$O$};
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[below] at (M) {$M$};
+
+\node[above left] at ($(O)!0.5!(A)$) {$5$};
+\node[right] at ($(O)!0.5!(M)$) {$?$};
+\node[below] at (2,-3.5) {$AB=8$};
+\end{tikzpicture}

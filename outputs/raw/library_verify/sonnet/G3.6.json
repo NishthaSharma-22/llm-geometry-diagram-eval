@@ -1,0 +1,17 @@
+{
+  "problem": "G3.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1.1]\n\\coordinate (A) at (0,5);\n\\coordinate (B) at (-3,0);\n\\coordinate (C) at (3,0);\n\\coordinate (D) at (-1.2,3);\n\\coordinate (E) at (1.2,3);\n\\coordinate (P) at (0,2.14);\n\\coordinate (L1) at (-1.9,1.5);\n\\coordinate (L2) at (1.9,1.5);\n\n\\coordinate (t1a) at (-1.4,2.44);\n\\coordinate (t1b) at (-1.6,2.56);\n\\coordinate (t2a) at (1.4,2.44);\n\\coordinate (t2b) at (1.6,2.56);\n\n\\coordinate (d1a) at (-0.47,4.02);\n\\coordinate (d1b) at (-0.65,4.12);\n\\coordinate (d2a) at (-0.55,3.88);\n\\coordinate (d2b) at (-0.73,3.98);\n\\coordinate (e1a) at (0.47,4.02);\n\\coordinate (e1b) at (0.65,4.12);\n\\coordinate (e2a) at (0.55,3.88);\n\\coordinate (e2b) at (0.73,3.98);\n\n\\draw[thick] (A) -- (B) -- (C) -- cycle;\n\\draw[thick] (B) -- (E);\n\\draw[thick] (C) -- (D);\n\n\\draw (t1a) -- (t1b);\n\\draw (t2a) -- (t2b);\n\\draw (d1a) -- (d1b);\n\\draw (d2a) -- (d2b);\n\\draw (e1a) -- (e1b);\n\\draw (e2a) -- (e2b);\n\n\\fill (A) circle (1pt);\n\\fill (B) circle (1pt);\n\\fill (C) circle (1pt);\n\\fill (D) circle (1pt);\n\\fill (E) circle (1pt);\n\\fill (P) circle (1pt);\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[left] at (D) {$D$};\n\\node[right] at (E) {$E$};\n\\node[below] at (P) {$P$};\n\n\\node[left] at (L1) {$BE=2x+3$};\n\\node[right] at (L2) {$CD=4x-5$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

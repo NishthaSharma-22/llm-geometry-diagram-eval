@@ -1,0 +1,17 @@
+{
+  "problem": "G8.3",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (6,0);\n\\coordinate (C) at (6,6);\n\\coordinate (D) at (0,6);\n\\coordinate (O) at (3,3);\n\\coordinate (M) at (3,0);\n\\coordinate (P) at (6,3);\n\n\\fill[gray!30] (A) rectangle (C);\n\\fill[white] (O) circle (3);\n\\draw (A) -- (B) -- (C) -- (D) -- cycle;\n\\draw (O) circle (3);\n\n\\draw[dashed] (O) -- (M);\n\\draw[dashed] (O) -- (P);\n\n\\draw (3,0.25) -- (3.25,0.25) -- (3.25,0);\n\n\\fill (O) circle (1.5pt);\n\\fill (M) circle (1.5pt);\n\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[above right] at (C) {$C$};\n\\node[above left] at (D) {$D$};\n\\node[above left] at (O) {$O$};\n\\node[below] at (M) {$M$};\n\n\\node[left] at (3,1.5) {$4$};\n\\node[above] at (4.5,3) {$4$};\n\\node at (1,1.2) {?};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

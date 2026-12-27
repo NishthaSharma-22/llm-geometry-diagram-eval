@@ -1,0 +1,17 @@
+{
+  "problem": "G1.2",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1]\n\\coordinate (P) at (0,3);\n\\coordinate (Q) at (7,3);\n\\coordinate (X) at (4,3);\n\\coordinate (R) at (-1,0);\n\\coordinate (S) at (6,0);\n\\coordinate (Y) at (2.6,0);\n\\coordinate (T1) at (4.47,4);\n\\coordinate (T2) at (2.13,-1);\n\\coordinate (L) at (7.4,3);\n\\coordinate (M) at (6.4,0);\n\n\\draw (P)--(Q);\n\\draw (R)--(S);\n\\draw (T1)--(T2);\n\n% parallel marks\n\\draw[->] (1.2,3)--(1.5,3);\n\\draw[->] (0.2,0)--(0.5,0);\n\n\\fill (P) circle (1.5pt) node[above left] {$P$};\n\\fill (Q) circle (1.5pt) node[above right] {$Q$};\n\\fill (X) circle (1.5pt) node[above right] {$X$};\n\\fill (R) circle (1.5pt) node[below left] {$R$};\n\\fill (S) circle (1.5pt) node[below right] {$S$};\n\\fill (Y) circle (1.5pt) node[below right] {$Y$};\n\n\\node[right] at (L) {$l$};\n\\node[right] at (M) {$m$};\n\\node[above] at (T1) {$t$};\n\n\\pic[draw, angle radius=0.8cm, \"$65^\\circ$\", angle eccentricity=1.6] {angle=P--X--Y};\n\\pic[draw, angle radius=0.6cm, \"$\\angle 2=?$\", angle eccentricity=2.1] {angle=S--Y--X};\n\\pic[draw, angle radius=0.6cm, \"$\\angle 3=?$\", angle eccentricity=2.0] {angle=X--Y--R};\n\n\\node at (2.4,2.3) {$\\angle 1$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

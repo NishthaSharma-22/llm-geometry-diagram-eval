@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.6]
+\coordinate (A) at (0,0);
+\coordinate (B) at (14,0);
+\coordinate (C) at (11,4);
+\coordinate (D) at (3,4);
+\coordinate (H) at (3,0);
+
+\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+\draw[dashed] (D) -- (H);
+\draw (H) ++(0.4,0) |- ++(-0.4,0.4);
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+
+\node[below] at (7,0) {$14$};
+\node[above] at (7,4) {$8$};
+\node[left] at (1.5,2) {$5$};
+\node[right] at (12.5,2) {$5$};
+\node[right] at (3,2) {$h=?$};
+\end{tikzpicture}

@@ -1,0 +1,37 @@
+```latex
+\begin{tikzpicture}[thick, scale=1.2]
+  % Points
+  \coordinate (A) at (-1.4,0);
+  \coordinate (B) at (0,-2.2);
+  \coordinate (C) at (1.4,0);
+  \coordinate (D) at (0,2.2);
+  \coordinate (E) at (0,0);
+
+  % Quadrilateral and diagonals
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- (C);
+  \draw (B) -- (D);
+
+  % Parallel marks (AB and CD)
+  \draw[->] (-0.84,-0.88) -- (-0.7,-1.1);
+  \draw[->] (0.56,1.32) -- (0.7,1.1);
+
+  % Equal length marks (AB and CD)
+  \draw (-0.80,-1.165) -- (-0.60,-1.035);
+  \draw (0.60,1.035) -- (0.80,1.165);
+
+  % Vertex labels
+  \node[left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+
+  % Segment labels
+  \node[above] at (-0.7,0) {$7$};
+  \node[above] at (0.7,0) {$?$};
+  \node[right] at (0,-1.1) {$4x-1$};
+  \node[right] at (0,1.1) {$3x+2$};
+  \node[below right] at (0.7,-1.1) {$?$};
+\end{tikzpicture}
+```

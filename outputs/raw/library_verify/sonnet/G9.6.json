@@ -1,0 +1,17 @@
+{
+  "problem": "G9.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.8]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (6,2);\n\\coordinate (C) at (8,6);\n\\coordinate (D) at (2,4);\n\\coordinate (X) at (9,0);\n\\coordinate (Y) at (0,7);\n\\coordinate (M) at (4,3);\n\n\\draw[->, gray] (-1,0) -- (X) node[below] {$x$};\n\\draw[->, gray] (0,-1) -- (Y) node[left] {$y$};\n\n\\fill[blue!10] (A) -- (B) -- (C) -- (D) -- cycle;\n\\draw[thick] (A) -- (B) -- (C);\n\\draw[thick, dashed] (C) -- (D) -- (A);\n\n\\fill (A) circle (2pt);\n\\fill (B) circle (2pt);\n\\fill (C) circle (2pt);\n\\fill (D) circle (2pt);\n\n\\node[below left] at (A) {$A(0,0)$};\n\\node[below right] at (B) {$B(6,2)$};\n\\node[above right] at (C) {$C(8,6)$};\n\\node[above left] at (D) {$D(?,?)$};\n\\node at (M) {Area $=\\,?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

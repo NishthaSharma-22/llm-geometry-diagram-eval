@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,3);
+  \coordinate (B) at (2.12132,2.12132);
+  \coordinate (C) at (3,0);
+  \coordinate (D) at (2.12132,-2.12132);
+  \coordinate (E) at (0,-3);
+  \coordinate (F) at (-2.12132,-2.12132);
+  \coordinate (G) at (-3,0);
+  \coordinate (H) at (-2.12132,2.12132);
+
+  \draw[gray] (O) circle[radius=3];
+  \draw[thick] (A)--(B)--(C)--(D)--(E)--(F)--(G)--(H)--cycle;
+  \draw (O)--(A) node[midway,right] {$5$};
+  \fill (O) circle[radius=1.5pt] node[below] {$O$};
+
+  \node[above]       at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[right]       at (C) {$C$};
+  \node[below right] at (D) {$D$};
+  \node[below]       at (E) {$E$};
+  \node[below left]  at (F) {$F$};
+  \node[left]        at (G) {$G$};
+  \node[above left]  at (H) {$H$};
+\end{tikzpicture}

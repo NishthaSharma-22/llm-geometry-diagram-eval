@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (3, 0);
+  \coordinate (B) at (1.5, 2.598);
+  \coordinate (C) at (-1.5, 2.598);
+  \coordinate (D) at (-3, 0);
+  \coordinate (E) at (-1.5, -2.598);
+  \coordinate (F) at (1.5, -2.598);
+  \coordinate (L) at (3.8, 2.2);
+  \coordinate (T) at (2.4, 1.9);
+
+  % Shaded region between circle and hexagon
+  \fill[cyan!15] (O) circle (3);
+  \fill[white] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+
+  % Circle and hexagon boundaries
+  \draw (O) circle (3);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+
+  % Center and radius
+  \fill (O) circle (1.5pt) node[below left] {$O$};
+  \draw[dashed, thick] (O) -- (B) node[midway, left] {$6$};
+
+  % Vertex labels
+  \node[right] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[above left] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+
+  % Unknown area indicator
+  \node[right] at (L) {$\text{Area} = {?}$};
+  \draw[->, >=stealth] (L) -- (T);
+\end{tikzpicture}

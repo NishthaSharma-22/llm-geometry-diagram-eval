@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (5,1.82);
+  \coordinate (T) at (5,5);
+  \coordinate (H) at (6,0);
+
+  \draw[dashed] (O) -- (H);
+  \draw[thick] (O) -- node[midway,below,sloped] {$30\,\mathrm{m}$} (P);
+  \draw[thick] (P) -- node[midway,right] {$h$} (T);
+  \draw (O) -- (T);
+
+  \pic[draw, "$20^\circ$", angle radius=9mm, angle eccentricity=1.65]
+    {angle=H--O--P};
+  \pic[draw, "$45^\circ$"{yshift=6pt}, angle radius=20mm, angle eccentricity=1.12]
+    {angle=H--O--T};
+
+  \fill (O) circle[radius=1.5pt] node[below left] {$O$};
+  \fill (P) circle[radius=1.5pt] node[below right] {$P$};
+  \fill (T) circle[radius=1.5pt] node[above right] {$T$};
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+{
+  "problem": "G9.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.8]\n  \\coordinate (O) at (0,0);\n  \\coordinate (X) at (6.5,0);\n  \\coordinate (Y) at (0,11.5);\n  \\coordinate (P) at (1,2);\n  \\coordinate (Q) at (5,10);\n  \\coordinate (M) at (3,6);\n  \\coordinate (L1) at (0.2,0.4);\n  \\coordinate (L2) at (5.4,10.8);\n  \\coordinate (R1) at (0.6,7.2);\n  \\coordinate (R2) at (5.4,4.8);\n  \\coordinate (Px) at (1,0);\n  \\coordinate (Py) at (0,2);\n  \\coordinate (Qx) at (5,0);\n  \\coordinate (Qy) at (0,10);\n\n  \\draw[->] (-0.5,0) -- (X) node[right] {$x$};\n  \\draw[->] (0,-0.5) -- (Y) node[above] {$y$};\n\n  \\draw[dashed, gray] (Py) -- (P) -- (Px);\n  \\draw[dashed, gray] (Qy) -- (Q) -- (Qx);\n\n  \\node[below] at (Px) {$1$};\n  \\node[below] at (Qx) {$5$};\n  \\node[left] at (Py) {$2$};\n  \\node[left] at (Qy) {$10$};\n\n  \\draw[thick, blue] (L1) -- (L2) node[above right] {Line $PQ$: $m = ?$};\n  \\draw[thick, red, dashed] (R1) -- (R2) node[below right] {Perpendicular line: $m_\\perp = ?$};\n\n  \\pic [draw, black, angle radius=3mm] {right angle = Q--M--R1};\n\n  \\fill[blue] (P) circle (2.5pt) node[right=3pt] {$P(1, 2)$};\n  \\fill[blue] (Q) circle (2.5pt) node[left=3pt] {$Q(5, 10)$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

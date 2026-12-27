@@ -1,0 +1,26 @@
+```latex
+\begin{tikzpicture}[scale=0.5, thick]
+  \coordinate (O) at (-2.5,-1);
+  \coordinate (P) at (0,0);
+  \coordinate (A) at (3,0);
+  \coordinate (B) at (-8,0);
+  \coordinate (C) at (0,-6);
+  \coordinate (D) at (0,4);
+
+  \draw (O) circle (5.59);
+  \draw (A) -- (B);
+  \draw (C) -- (D);
+
+  \fill (P) circle (2pt) node[above right] {$P$};
+  \fill (A) circle (2pt) node[right] {$A$};
+  \fill (B) circle (2pt) node[left] {$B$};
+  \fill (C) circle (2pt) node[below] {$C$};
+  \fill (D) circle (2pt) node[above] {$D$};
+
+  \node[below] at (1.5,0) {$x$};
+  \node[below] at (-4,0) {$x+5$};
+  \node[right] at (0,-3) {$6$};
+  \node[right] at (0,2) {$4$};
+  \node[above] at (-6,0) {$AB=\ ?$};
+\end{tikzpicture}
+```

@@ -1,0 +1,17 @@
+{
+  "problem": "G7.2",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.9]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (0,3);\n\\coordinate (P) at (4,3);\n\n\\draw (O) circle (3);\n\\draw (O) -- (A) node[midway,left] {$3$};\n\\draw (O) -- (P) node[midway,below right] {$5$};\n\\draw (A) -- (P) node[midway,above] {$?$};\n\n\\pic[draw, angle radius=3mm] {right angle=O--A--P};\n\n\\fill (O) circle (1.5pt) node[below left] {$O$};\n\\fill (A) circle (1.5pt) node[above left] {$A$};\n\\fill (P) circle (1.5pt) node[right] {$P$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

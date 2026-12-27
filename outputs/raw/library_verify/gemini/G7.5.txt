@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 1.73);
+  \coordinate (P) at (0, 0);
+  \coordinate (A) at (-1.04, -1.08);
+  \coordinate (B) at (2.77, 2.89);
+  \coordinate (C) at (2.87, 0.87);
+  \coordinate (D) at (-1.91, -0.58);
+
+  \draw[thick] (O) circle (3);
+
+  \draw[thick] (A) -- (B);
+  \draw[thick] (C) -- (D);
+
+  \fill (P) circle (1.5pt) node[below right=1pt] {$P$};
+
+  \node[below left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+
+  \path (A) -- (P) node[midway, above left] {$x$};
+  \path (P) -- (B) node[midway, above left] {$x+5$};
+  \path (C) -- (P) node[midway, below] {$6$};
+  \path (P) -- (D) node[midway, below] {$4$};
+\end{tikzpicture}

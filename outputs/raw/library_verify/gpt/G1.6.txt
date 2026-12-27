@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (4,0);
+\coordinate (B) at (1.753485,3.595176);
+\coordinate (C) at (-3.939231,0.694593);
+\coordinate (D) at (-1.236068,-3.804226);
+
+\draw[->] (O) -- (A) node[right] {$A$};
+\draw[->] (O) -- (B) node[above] {$B$};
+\draw[->] (O) -- (C) node[left] {$C$};
+\draw[->] (O) -- (D) node[below] {$D$};
+\fill (O) circle (1.2pt) node[below right] {$O$};
+
+\pic[draw, angle radius=10mm, angle eccentricity=1.85, "$2x^\circ$"] {angle=A--O--B};
+\pic[draw, angle radius=10mm, angle eccentricity=1.85, "$(3x+10)^\circ$"] {angle=B--O--C};
+\pic[draw, angle radius=10mm, angle eccentricity=1.85, "$(x+50)^\circ$"] {angle=C--O--D};
+\pic[draw, angle radius=10mm, angle eccentricity=1.85, "$(4x-20)^\circ$"] {angle=D--O--A};
+\end{tikzpicture}

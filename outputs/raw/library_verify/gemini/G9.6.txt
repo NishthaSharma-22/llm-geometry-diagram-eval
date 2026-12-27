@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,2);
+  \coordinate (C) at (8,6);
+  \coordinate (D) at (2,4);
+  \coordinate (Center) at (4,3);
+  \coordinate (Xmin) at (-1,0);
+  \coordinate (Xmax) at (9.5,0);
+  \coordinate (Ymin) at (0,-1);
+  \coordinate (Ymax) at (0,7.2);
+
+  \draw[->, -latex, thin, gray] (Xmin) -- (Xmax) node[right, black] {$x$};
+  \draw[->, -latex, thin, gray] (Ymin) -- (Ymax) node[above, black] {$y$};
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  \fill (A) circle (2pt) node[below left] {$A(0,0)$};
+  \fill (B) circle (2pt) node[below right] {$B(6,2)$};
+  \fill (C) circle (2pt) node[above right] {$C(8,6)$};
+  \fill (D) circle (2pt) node[above left] {$D(x,y)$};
+
+  \node at (Center) {$\text{Area} = ?$};
+\end{tikzpicture}

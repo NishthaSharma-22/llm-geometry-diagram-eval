@@ -1,0 +1,17 @@
+{
+  "problem": "G8.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (3,0);\n\\coordinate (B) at (1.5,2.598);\n\\coordinate (C) at (-1.5,2.598);\n\\coordinate (D) at (-3,0);\n\\coordinate (E) at (-1.5,-2.598);\n\\coordinate (F) at (1.5,-2.598);\n\n\\fill[gray!30, even odd rule] (O) circle (3) (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;\n\\draw (O) circle (3);\n\\draw (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;\n\\draw (O) -- (A);\n\\fill (O) circle (1.2pt);\n\\foreach \\p/\\pos in {A/right, B/above right, C/above left, D/left, E/below left, F/below right}\n  \\node[\\pos] at (\\p) {$\\p$};\n\\node[below left] at (O) {$O$};\n\\node[above] at (1.5,0) {$6$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

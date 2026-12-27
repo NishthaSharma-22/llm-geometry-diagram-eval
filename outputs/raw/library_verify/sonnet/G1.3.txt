@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\coordinate (P) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (-1.5,2.598);
+\coordinate (C) at (-2.298,-1.928);
+
+\draw (P) -- (A);
+\draw (P) -- (B);
+\draw (P) -- (C);
+
+\fill (P) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+
+\node[right] at (A) {$A$};
+\node[above left] at (B) {$B$};
+\node[below left] at (C) {$C$};
+\node[above right] at (P) {$P$};
+
+\pic[draw, angle radius=0.9cm, "$120^\circ$", angle eccentricity=1.6] {angle=A--P--B};
+\pic[draw, angle radius=0.7cm, "$100^\circ$", angle eccentricity=1.7] {angle=B--P--C};
+\pic[draw, angle radius=0.8cm, "$x$", angle eccentricity=1.6] {angle=C--P--A};
+\end{tikzpicture}

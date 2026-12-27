@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (O) at (0,0);
+\coordinate (P) at (4.732,0);
+\coordinate (A) at (0.845,1.813);
+\coordinate (B) at (0.845,-1.813);
+
+\draw (O) circle (2);
+\draw (P) -- (A);
+\draw (P) -- (B);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (A) -- (B);
+
+\fill (O) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (P) circle (1.5pt);
+
+\node[left] at (O) {$O$};
+\node[above] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (P) {$P$};
+
+\pic[draw, angle radius=0.9cm, "$50^\circ$", angle eccentricity=1.6] {angle = A--P--B};
+\pic[draw, angle radius=0.5cm, "$?$", angle eccentricity=1.6] {angle = B--O--A};
+\pic[draw, angle radius=0.8cm, "$?$", angle eccentricity=1.5] {angle = O--A--B};
+\end{tikzpicture}

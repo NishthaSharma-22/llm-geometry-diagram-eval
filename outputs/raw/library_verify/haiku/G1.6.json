@@ -1,0 +1,17 @@
+{
+  "problem": "G1.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (0,3);\n  \\coordinate (B) at (2.70,1.31);\n  \\coordinate (C) at (0.52,-2.95);\n  \\coordinate (D) at (-2.85,-0.93);\n\n  \\draw[->] (O) -- (A);\n  \\draw[->] (O) -- (B);\n  \\draw[->] (O) -- (C);\n  \\draw[->] (O) -- (D);\n\n  \\node[above] at (3.4,3.4) {};\n  \\node[above left] at (A) {$A$};\n  \\node[right] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[left] at (D) {$D$};\n  \\node[below left] at (O) {$O$};\n\n  \\draw pic[\"$2x^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.45] {angle=B--O--A};\n  \\draw pic[\"$(3x+10)^\\circ$\", draw, angle radius=1.2cm, angle eccentricity=1.35] {angle=C--O--B};\n  \\draw pic[\"$(x+50)^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.45] {angle=D--O--C};\n  \\draw pic[\"$(4x-20)^\\circ$\", draw, angle radius=1.2cm, angle eccentricity=1.35] {angle=A--O--D};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G6.4",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (-4,0);\n\\coordinate (B) at (0,3);\n\\coordinate (C) at (4,0);\n\\coordinate (D) at (0,-3);\n\\coordinate (E) at (0,0);\n\n\\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n\\draw[dashed] (A) -- (C);\n\\draw[dashed] (B) -- (D);\n\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill (C) circle (1.5pt);\n\\fill (D) circle (1.5pt);\n\\fill (E) circle (1.5pt);\n\n\\node[left] at (A) {A};\n\\node[above] at (B) {B};\n\\node[right] at (C) {C};\n\\node[below] at (D) {D};\n\\node[above right] at (E) {E};\n\n\\node[above] at (-2,0) {AC = 16};\n\\node[right] at (0,-1.6) {BD = 12};\n\\node[above left] at (-2,1.5) {$s=?$};\n\\node at (2,-1.5) {Area $=\\,?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

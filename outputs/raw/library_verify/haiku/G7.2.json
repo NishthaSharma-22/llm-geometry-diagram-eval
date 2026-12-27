@@ -1,0 +1,17 @@
+{
+  "problem": "G7.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.5]\n\\coordinate (O) at (0,0);\n\\coordinate (P) at (5,0);\n\\coordinate (A) at (1.8,2.4);\n\\draw (O) circle (3);\n\\draw (O) -- (A);\n\\draw (O) -- (P);\n\\draw (P) -- (A);\n\\draw pic[draw, angle radius=0.6cm] {right angle=P--A--O};\n\\fill (O) circle (2pt);\n\\fill (P) circle (2pt);\n\\fill (A) circle (2pt);\n\\node[below left] at (O) {$O$};\n\\node[right] at (P) {$P$};\n\\node[above] at (A) {$A$};\n\\node[above left] at (0.9,1.2) {$3$};\n\\node[below] at (2.5,0) {$5$};\n\\node[above right] at (3.4,1.2) {$x$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

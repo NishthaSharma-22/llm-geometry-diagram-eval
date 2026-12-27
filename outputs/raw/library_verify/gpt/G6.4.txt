@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-4,0);
+  \coordinate (B) at (0,3);
+  \coordinate (C) at (4,0);
+  \coordinate (D) at (0,-3);
+  \coordinate (E) at (0,0);
+  \coordinate (Info) at (4.6,2.5);
+
+  \draw[thick] (A) -- node[above left] {$s$} (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- (C) (B) -- (D);
+  \pic[draw, angle radius=3mm] {right angle=C--E--B};
+
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[anchor=west, align=left] at (Info)
+    {$AC=16$\\$BD=12$\\Area $={?}$};
+\end{tikzpicture}

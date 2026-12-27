@@ -1,0 +1,20 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (A) at (1,2);
+  \coordinate (B) at (7,2);
+  \coordinate (C) at (4,6);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \fill (A) circle (2pt);
+  \fill (B) circle (2pt);
+  \fill (C) circle (2pt);
+
+  \node[below left] at (A) {$A(1,2)$};
+  \node[below right] at (B) {$B(7,2)$};
+  \node[above] at (C) {$C(4,6)$};
+
+  \node[below] at (4,1.7) {$M = ?$};
+  \node[left] at (2.5,4) {$\ell_{AC} = ?$};
+\end{tikzpicture}
+```

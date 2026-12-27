@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+  \coordinate (Lleft) at (-4,2);
+  \coordinate (Lright) at (4,2);
+  \coordinate (Mleft) at (-4,-2);
+  \coordinate (Mright) at (4,-2);
+  \coordinate (Ttop) at (1.584,3.4);
+  \coordinate (Tbottom) at (-1.588,-3.4);
+  \coordinate (P) at (-2.5,2);
+  \coordinate (Q) at (2.5,2);
+  \coordinate (R) at (-2.5,-2);
+  \coordinate (S) at (2.5,-2);
+  \coordinate (X) at (0.931,2);
+  \coordinate (Y) at (-0.935,-2);
+  \coordinate (LmarkStart) at (-3.6,2);
+  \coordinate (LmarkEnd) at (-3.2,2);
+  \coordinate (MmarkStart) at (-3.6,-2);
+  \coordinate (MmarkEnd) at (-3.2,-2);
+
+  \draw (Lleft) -- (Lright) node[right] {$l$};
+  \draw (Mleft) -- (Mright) node[right] {$m$};
+  \draw (Tbottom) -- (Ttop) node[above] {$t$};
+  \draw[->] (LmarkStart) -- (LmarkEnd);
+  \draw[->] (MmarkStart) -- (MmarkEnd);
+
+  \pic[draw, angle radius=8mm, angle eccentricity=2.25,
+       "$\angle 1=65^\circ$"] {angle=P--X--Y};
+  \pic[draw, angle radius=8mm, angle eccentricity=2.1,
+       "$\angle 2={?}$"] {angle=S--Y--X};
+  \pic[draw, double, angle radius=8mm, angle eccentricity=1.95,
+       "$\angle 3={?}$"] {angle=X--Y--R};
+
+  \fill (P) circle[radius=1.3pt] node[above] {$P$};
+  \fill (Q) circle[radius=1.3pt] node[above] {$Q$};
+  \fill (R) circle[radius=1.3pt] node[below] {$R$};
+  \fill (S) circle[radius=1.3pt] node[below] {$S$};
+  \fill (X) circle[radius=1.3pt] node[above left] {$X$};
+  \fill (Y) circle[radius=1.3pt] node[below right] {$Y$};
+\end{tikzpicture}

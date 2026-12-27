@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.6]
+\coordinate (O) at (2.5,1);
+\coordinate (A) at (-3,0);
+\coordinate (B) at (8,0);
+\coordinate (C) at (0,6);
+\coordinate (D) at (0,-4);
+\coordinate (P) at (0,0);
+
+\draw (O) circle[radius=5.59];
+\draw (A) -- (B);
+\draw (C) -- (D);
+
+\fill (A) circle (2pt);
+\fill (B) circle (2pt);
+\fill (C) circle (2pt);
+\fill (D) circle (2pt);
+\fill (P) circle (2pt);
+
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[below left] at (P) {$P$};
+
+\node[above] at (-1.5,0) {$x$};
+\node[above] at (4,0) {$x+5$};
+\node[right] at (0,3) {$6$};
+\node[right] at (0,-2) {$4$};
+\end{tikzpicture}

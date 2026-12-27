@@ -1,0 +1,17 @@
+{
+  "problem": "G3.1",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (3.8302,3.2139);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (7,0);\n  \\coordinate (D) at (12.8302,3.2139);\n  \\coordinate (E) at (9,0);\n  \\coordinate (F) at (16,0);\n\n  \\draw (A) -- node[above left] {$5$} (B)\n            -- node[below] {$7$} (C) -- cycle;\n  \\draw (D) -- node[above left] {$5$} (E)\n            -- node[below] {$7$} (F) -- cycle;\n\n  \\pic[draw, \"$40^\\circ$\", angle radius=9mm, angle eccentricity=1.5]\n    {angle=C--B--A};\n  \\pic[draw, \"$40^\\circ$\", angle radius=9mm, angle eccentricity=1.5]\n    {angle=F--E--D};\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G8.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.65]\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (8,0);\n  \\coordinate (C) at (8,8);\n  \\coordinate (D) at (0,8);\n  \\coordinate (O) at (4,4);\n  \\coordinate (M) at (4,0);\n  \\coordinate (Q) at (1.1,7);\n\n  \\fill[gray!30,even odd rule] (A) rectangle (C) (O) circle[radius=4cm];\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n  \\draw (O) circle[radius=4cm];\n  \\draw (O) -- node[midway,right] {$4$} (M);\n  \\pic[draw,angle radius=3mm] {right angle=B--M--O};\n  \\fill (O) circle[radius=1.5pt] node[above] {$O$};\n  \\fill (M) circle[radius=1.5pt] node[below] {$M$};\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n  \\node at (Q) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

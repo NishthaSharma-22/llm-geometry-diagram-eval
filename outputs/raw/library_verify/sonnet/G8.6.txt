@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (1.5,2.598);
+\coordinate (C) at (-1.5,2.598);
+\coordinate (D) at (-3,0);
+\coordinate (E) at (-1.5,-2.598);
+\coordinate (F) at (1.5,-2.598);
+
+\fill[gray!30, even odd rule] (O) circle (3) (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+\draw (O) circle (3);
+\draw (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+\draw (O) -- (A);
+\fill (O) circle (1.2pt);
+\foreach \p/\pos in {A/right, B/above right, C/above left, D/left, E/below left, F/below right}
+  \node[\pos] at (\p) {$\p$};
+\node[below left] at (O) {$O$};
+\node[above] at (1.5,0) {$6$};
+\end{tikzpicture}

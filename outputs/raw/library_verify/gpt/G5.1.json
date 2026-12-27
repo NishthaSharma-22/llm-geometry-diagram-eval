@@ -1,0 +1,17 @@
+{
+  "problem": "G5.1",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (0,6);\n\\coordinate (C) at (8,6);\n\\draw (A) -- node[left] {$6$} (B) -- node[above] {$8$} (C) -- node[sloped, above] {$AC=?$} cycle;\n\\pic [draw, \"$90^\\circ$\", angle radius=0.5cm, angle eccentricity=1.4] {angle = A--B--C};\n\\node[below left] at (A) {$\\sin A=?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

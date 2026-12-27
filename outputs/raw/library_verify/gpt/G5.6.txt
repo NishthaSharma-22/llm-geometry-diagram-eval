@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+  \coordinate (W) at (0,2.8);
+  \coordinate (C) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (A) at (7.69,0);
+  \coordinate (H) at (7.69,2.8);
+  \coordinate (L) at (-0.4,0);
+  \coordinate (R) at (8.1,0);
+  \coordinate (D) at (4,-0.65);
+  \coordinate (E) at (7.69,-0.65);
+
+  \draw (L) -- (R);
+  \draw[thick] (C) -- node[left] {$60\,\mathrm{m}$} (W);
+  \draw[dashed] (W) -- (H);
+  \draw (W) -- (B) (W) -- (A);
+
+  \pic[draw, angle radius=7mm] {right angle=B--C--W};
+  \pic[draw, "$20^\circ$", angle radius=11mm, angle eccentricity=1.35]
+    {angle=A--W--H};
+  \pic[draw, "$35^\circ$", angle radius=26mm, angle eccentricity=1.18]
+    {angle=B--W--H};
+
+  \draw[gray] (B) -- (D) (A) -- (E);
+  \draw[<->] (D) -- node[below] {$x$} (E);
+
+  \fill (W) circle (1.5pt) node[above left] {$W$};
+  \fill (C) circle (1.5pt) node[below left] {$C$};
+  \fill (B) circle (1.5pt) node[below left] {$B$};
+  \fill (A) circle (1.5pt) node[below right] {$A$};
+\end{tikzpicture}

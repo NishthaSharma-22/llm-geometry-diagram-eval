@@ -1,0 +1,17 @@
+{
+  "problem": "G9.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.6]\n\\coordinate (P) at (-3,1);\n\\coordinate (Q) at (5,7);\n\\draw[gray!40, very thin, step=1] (-4,-1) grid (6,8);\n\\draw[->] (-4.5,0) -- (6.5,0) node[right] {$x$};\n\\draw[->] (0,-1.5) -- (0,8.5) node[above] {$y$};\n\\draw[thick] (P) -- (Q) node[midway, above left] {$d = ?$};\n\\fill (P) circle (2pt) node[below left] {$P(-3,1)$};\n\\fill (Q) circle (2pt) node[above right] {$Q(5,7)$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

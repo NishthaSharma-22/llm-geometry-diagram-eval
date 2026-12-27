@@ -1,0 +1,17 @@
+{
+  "problem": "G7.1",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (2.007392,2.229434);\n  \\coordinate (B) at (0,-3);\n  \\coordinate (C) at (-2.007392,2.229434);\n  \\coordinate (ArcLabel) at (0,3.35);\n\n  \\draw (O) circle[radius=3];\n  \\draw[very thick,blue] (A) arc[start angle=48,end angle=132,radius=3];\n  \\node[blue] at (ArcLabel) {$84^\\circ$};\n\n  \\draw (A) -- (O) -- (C);\n  \\draw (A) -- (B) -- (C);\n  \\pic[draw,\"$x$\",angle radius=9mm,angle eccentricity=1.35] {angle=A--O--C};\n  \\pic[draw,\"$y$\",angle radius=9mm,angle eccentricity=1.35] {angle=A--B--C};\n\n  \\fill (A) circle[radius=1.5pt] node[above right] {$A$};\n  \\fill (B) circle[radius=1.5pt] node[below] {$B$};\n  \\fill (C) circle[radius=1.5pt] node[above left] {$C$};\n  \\fill (O) circle[radius=1.5pt] node[below] {$O$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G5.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (P) at (5,1.82);\n  \\coordinate (T) at (5,5);\n  \\coordinate (H) at (6,0);\n\n  \\draw[dashed] (O) -- (H);\n  \\draw[thick] (O) -- node[midway,below,sloped] {$30\\,\\mathrm{m}$} (P);\n  \\draw[thick] (P) -- node[midway,right] {$h$} (T);\n  \\draw (O) -- (T);\n\n  \\pic[draw, \"$20^\\circ$\", angle radius=9mm, angle eccentricity=1.65]\n    {angle=H--O--P};\n  \\pic[draw, \"$45^\\circ$\"{yshift=6pt}, angle radius=20mm, angle eccentricity=1.12]\n    {angle=H--O--T};\n\n  \\fill (O) circle[radius=1.5pt] node[below left] {$O$};\n  \\fill (P) circle[radius=1.5pt] node[below right] {$P$};\n  \\fill (T) circle[radius=1.5pt] node[above right] {$T$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

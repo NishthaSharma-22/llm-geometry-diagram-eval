@@ -1,0 +1,26 @@
+{
+  "problem": "G1.1",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 741,
+  "completion_tokens": 745,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (-3,0);\n\\coordinate (O) at (0,0);\n\\coordinate (C) at (3,0);\n\\coordinate (B) at (-1.27,2.72);\n\\draw (A) -- (C);\n\\draw (O) -- (B);\n\\fill (A) circle (1.5pt) node[below left] {$A$};\n\\fill (O) circle (1.5pt) node[below] {$O$};\n\\fill (C) circle (1.5pt) node[below right] {$C$};\n\\fill (B) circle (1.5pt) node[above left] {$B$};\n\\pic[draw, angle radius=0.9cm, \"$115^\\circ$\" {shift={(-0.2,0.1)}}, angle eccentricity=1.4] {angle = A--O--B};\n\\pic[draw, angle radius=0.7cm, \"$?$\", angle eccentricity=1.5] {angle = B--O--C};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle AOB should be 115 degrees, but in your diagram it is 65.0 degrees",
+        "angle BOC should be consistent with the other information given in the problem, but in your diagram it is 115.0 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (-3,0);\n\\coordinate (O) at (0,0);\n\\coordinate (C) at (3,0);\n\\coordinate (B) at (1.27,2.72);\n\\draw (A) -- (C);\n\\draw (O) -- (B);\n\\fill (A) circle (1.5pt) node[below left] {$A$};\n\\fill (O) circle (1.5pt) node[below] {$O$};\n\\fill (C) circle (1.5pt) node[below right] {$C$};\n\\fill (B) circle (1.5pt) node[above right] {$B$};\n\\pic[draw, angle radius=0.9cm, \"$115^\\circ$\", angle eccentricity=1.4] {angle = B--O--A};\n\\pic[draw, angle radius=1.2cm, \"$?$\", angle eccentricity=1.25] {angle = C--O--B};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 741,
+      "completion_tokens": 745
+    }
+  ]
+}

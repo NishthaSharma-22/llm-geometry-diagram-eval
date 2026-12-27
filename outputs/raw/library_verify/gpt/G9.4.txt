@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-2,-1);
+  \coordinate (B) at (4,-1);
+  \coordinate (C) at (1,5);
+  \coordinate (Xleft) at (-3.4,0);
+  \coordinate (Xright) at (5.3,0);
+  \coordinate (Ybottom) at (0,-1.8);
+  \coordinate (Ytop) at (0,5.8);
+  \coordinate (Questions) at (1,-2.5);
+
+  \draw[->,gray] (Xleft) -- (Xright) node[right] {$x$};
+  \draw[->,gray] (Ybottom) -- (Ytop) node[above] {$y$};
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \fill (A) circle (1.5pt) node[below left] {$A(-2,-1)$};
+  \fill (B) circle (1.5pt) node[below right] {$B(4,-1)$};
+  \fill (C) circle (1.5pt) node[above right] {$C(1,5)$};
+
+  \node at (Questions) {Area: \(?\)\qquad Centroid: \((?,\,?)\)};
+\end{tikzpicture}

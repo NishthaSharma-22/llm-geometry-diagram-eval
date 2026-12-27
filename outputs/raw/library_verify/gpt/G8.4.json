@@ -1,0 +1,17 @@
+{
+  "problem": "G8.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (4,0);\n  \\coordinate (B) at (0,4);\n  \\coordinate (S) at (2.45,2.45);\n\n  \\fill[gray!30] (A) arc[start angle=0,end angle=90,radius=4] -- cycle;\n  \\draw (O) circle[radius=4];\n  \\draw (B) -- (O) -- node[below] {$8$} (A) -- (B);\n  \\pic[draw,\"$90^\\circ$\",angle radius=9mm,angle eccentricity=1.6]\n    {angle=A--O--B};\n\n  \\node[below left] at (O) {$O$};\n  \\node[right] at (A) {$A$};\n  \\node[above] at (B) {$B$};\n  \\node at (S) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G2.4",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.6, thick]\n  \\coordinate (A) at (1.8,5);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (6,0);\n  \\coordinate (D) at (2.7,0);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (A) -- (D);\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  \\draw pic[\"$(2x+10)^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=B--A--C};\n  \\draw pic[\"$(3x-5)^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=A--B--C};\n  \\draw pic[\"$(x+25)^\\circ$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=B--C--A};\n\n  \\draw pic[draw, angle radius=0.6cm, double] {angle=B--A--D};\n  \\draw pic[draw, angle radius=0.6cm, double] {angle=D--A--C};\n\n  \\draw pic[\"$?$\", draw, angle radius=0.7cm, angle eccentricity=1.5] {angle=A--D--B};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

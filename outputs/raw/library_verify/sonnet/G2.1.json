@@ -1,0 +1,26 @@
+{
+  "problem": "G2.1",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 718,
+  "completion_tokens": 606,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (6,0);\n\\coordinate (C) at (3.2,3.6);\n\\draw (A) -- (B) -- (C) -- cycle;\n\\fill (A) circle (1.5pt) node[below left] {$A$};\n\\fill (B) circle (1.5pt) node[below right] {$B$};\n\\fill (C) circle (1.5pt) node[above] {$C$};\n\\pic[draw, angle radius=0.9cm, \"$47^\\circ$\", angle eccentricity=1.6] {angle = B--A--C};\n\\pic[draw, angle radius=0.9cm, \"$68^\\circ$\", angle eccentricity=1.6] {angle = C--B--A};\n\\pic[draw, angle radius=0.7cm, \"$?$\", angle eccentricity=1.6] {angle = A--C--B};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle ABC should be 68 degrees, but in your diagram it is 52.1 degrees",
+        "angle ACB should be consistent with the other information given in the problem, but in your diagram it is 79.5 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (6,0);\n\\coordinate (C) at (4.186,4.489);\n\\draw (A) -- (B) -- (C) -- cycle;\n\\fill (A) circle (1.5pt) node[below left] {$A$};\n\\fill (B) circle (1.5pt) node[below right] {$B$};\n\\fill (C) circle (1.5pt) node[above] {$C$};\n\\pic[draw, angle radius=0.9cm, \"$47^\\circ$\", angle eccentricity=1.6] {angle = B--A--C};\n\\pic[draw, angle radius=0.9cm, \"$68^\\circ$\", angle eccentricity=1.6] {angle = C--B--A};\n\\pic[draw, angle radius=0.7cm, \"$?$\", angle eccentricity=1.6] {angle = A--C--B};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 718,
+      "completion_tokens": 606
+    }
+  ]
+}

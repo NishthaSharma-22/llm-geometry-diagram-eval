@@ -1,0 +1,17 @@
+{
+  "problem": "G7.4",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (-1.72,2.46);\n\\coordinate (B) at (1.72,2.46);\n\\coordinate (C) at (2.46,-1.72);\n\\coordinate (D) at (-2.46,-1.72);\n\\coordinate (P) at (0,0.74);\n\\coordinate (L1) at (0,3.5);\n\\coordinate (L2) at (0,-3.5);\n\n\\draw (O) circle (3);\n\\draw (A)--(C);\n\\draw (B)--(D);\n\\draw (A)--(B);\n\\draw (A)--(D);\n\n\\draw[very thick] (A) arc (125:55:3);\n\\draw[very thick] (C) arc (-35:-145:-3);\n\n\\foreach \\p/\\d in {A/above left, B/above right, C/below right, D/below left}\n  \\fill (\\p) circle (1.5pt) node[\\d] {$\\p$};\n\\fill (P) circle (1.5pt) node[below=2pt] {$P$};\n\n\\node at (L1) {$70^\\circ$};\n\\node at (L2) {$110^\\circ$};\n\n\\draw pic[\"?\", draw, angle radius=0.6cm, angle eccentricity=1.6] {angle = B--P--A};\n\\draw pic[\"?\", draw, angle radius=1.2cm, angle eccentricity=1.4] {angle = B--D--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

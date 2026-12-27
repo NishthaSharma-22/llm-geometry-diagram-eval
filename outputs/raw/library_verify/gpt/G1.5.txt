@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+\coordinate (A) at (-1.8,3);
+\coordinate (B) at (4,3);
+\coordinate (C) at (-1.8,0);
+\coordinate (D) at (4,0);
+\coordinate (E) at (0,3);
+\coordinate (F) at (1.092,0);
+\coordinate (G) at (2.142,1.5);
+\coordinate (P) at (-0.9,3);
+\coordinate (Pup) at (-1.08,3.09);
+\coordinate (Pdown) at (-1.08,2.91);
+\coordinate (Q) at (-0.9,0);
+\coordinate (Qup) at (-1.08,0.09);
+\coordinate (Qdown) at (-1.08,-0.09);
+
+\draw (A) -- (B) (C) -- (D) (E) -- (F) (E) -- (G) -- (F);
+\draw (Pup) -- (P) -- (Pdown) (Qup) -- (Q) -- (Qdown);
+
+\pic[draw, angle radius=10mm, angle eccentricity=1.28, "$70^\circ$"] {angle=F--E--B};
+\pic[draw, angle radius=5mm, angle eccentricity=1.62, "$y$"] {angle=F--E--G};
+\pic[draw, angle radius=5mm] {angle=G--E--B};
+
+\pic[draw, angle radius=10mm, angle eccentricity=1.24, "$x$"] {angle=D--F--E};
+\pic[draw, angle radius=4mm] {angle=D--F--G};
+\pic[draw, angle radius=5mm] {angle=D--F--G};
+\pic[draw, angle radius=4mm] {angle=G--F--E};
+\pic[draw, angle radius=5mm] {angle=G--F--E};
+
+\pic[draw, angle radius=5mm, angle eccentricity=1.45, "$z$"] {angle=E--G--F};
+
+\node[above] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[below] at (D) {$D$};
+\fill (E) circle (1.3pt) node[above] {$E$};
+\fill (F) circle (1.3pt) node[below] {$F$};
+\fill (G) circle (1.3pt) node[right] {$G$};
+\end{tikzpicture}

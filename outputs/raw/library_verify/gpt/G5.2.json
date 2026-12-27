@@ -1,0 +1,17 @@
+{
+  "problem": "G5.2",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,5.2);\n\\coordinate (B) at (3,0);\n\\coordinate (C) at (0,0);\n\\coordinate (W) at (0,5.8);\n\\coordinate (G) at (3.7,0);\n\\draw (W) -- (C) -- (G);\n\\draw[thick] (A) -- node[midway, above right] {$10\\text{ ft}$} (B);\n\\path (C) -- node[midway, left] {$h$} (A);\n\\pic[draw, angle radius=4mm] {right angle=B--C--A};\n\\pic[draw, \"$60^\\circ$\", angle radius=9mm, angle eccentricity=1.5] {angle=A--B--C};\n\\node[left] at (A) {$A$};\n\\node[below] at (B) {$B$};\n\\node[below left] at (C) {$C$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

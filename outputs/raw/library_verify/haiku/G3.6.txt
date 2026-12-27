@@ -1,0 +1,42 @@
+```latex
+\begin{tikzpicture}[scale=1, line join=round, thick]
+  % Points
+  \coordinate (A) at (0,5);
+  \coordinate (B) at (-3,0);
+  \coordinate (C) at (3,0);
+  \coordinate (D) at (-1.2,3);
+  \coordinate (E) at (1.2,3);
+  \coordinate (P) at (0,2.14);
+
+  % Triangle and cevians
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (B) -- (E);
+  \draw (C) -- (D);
+
+  % Tick marks: AB = AC (single ticks)
+  \draw (-1.63,2.58) -- (-1.37,2.42);
+  \draw (1.37,2.58) -- (1.63,2.42);
+
+  % Tick marks: AD = AE (double ticks)
+  \draw (-0.49,3.93) -- (-0.71,4.07);
+  \draw (-0.42,3.88) -- (-0.64,4.02);
+  \draw (0.49,3.93) -- (0.71,4.07);
+  \draw (0.42,3.88) -- (0.64,4.02);
+
+  % Angle marks: equal base angles
+  \pic[draw, angle radius=0.6cm, "$\beta$", angle eccentricity=1.5] {angle=C--B--A};
+  \pic[draw, angle radius=0.6cm, "$\beta$", angle eccentricity=1.5] {angle=B--C--A};
+
+  % Given lengths
+  \node[below right] at (-0.9,1.5) {$BE = 2x+3$};
+  \node[below left] at (0.9,1.5) {$CD = 4x-5$};
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[right] at (E) {$E$};
+  \node[below] at (P) {$P$};
+\end{tikzpicture}
+```

@@ -1,0 +1,26 @@
+{
+  "problem": "G1.3",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 824,
+  "completion_tokens": 638,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (P) at (0,0);\n\\coordinate (A) at (3,0);\n\\coordinate (B) at (-1.5,2.598);\n\\coordinate (C) at (-0.521,-2.954);\n\n\\draw (P) -- (A);\n\\draw (P) -- (B);\n\\draw (P) -- (C);\n\n\\fill (P) circle (1.5pt);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill (C) circle (1.5pt);\n\n\\node[right] at (A) {$A$};\n\\node[above left] at (B) {$B$};\n\\node[below] at (C) {$C$};\n\\node[above right] at (P) {$P$};\n\n\\pic[draw, angle radius=0.9cm, \"$120^\\circ$\", angle eccentricity=1.6] {angle=A--P--B};\n\\pic[draw, angle radius=0.7cm, \"$100^\\circ$\", angle eccentricity=1.7] {angle=B--P--C};\n\\pic[draw, angle radius=0.8cm, \"$x$\", angle eccentricity=1.6] {angle=C--P--A};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle BPC should be 100 degrees, but in your diagram it is 140.0 degrees",
+        "angle CPA should be consistent with the other information given in the problem, but in your diagram it is 100.0 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (P) at (0,0);\n\\coordinate (A) at (3,0);\n\\coordinate (B) at (-1.5,2.598);\n\\coordinate (C) at (-2.298,-1.928);\n\n\\draw (P) -- (A);\n\\draw (P) -- (B);\n\\draw (P) -- (C);\n\n\\fill (P) circle (1.5pt);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill (C) circle (1.5pt);\n\n\\node[right] at (A) {$A$};\n\\node[above left] at (B) {$B$};\n\\node[below left] at (C) {$C$};\n\\node[above right] at (P) {$P$};\n\n\\pic[draw, angle radius=0.9cm, \"$120^\\circ$\", angle eccentricity=1.6] {angle=A--P--B};\n\\pic[draw, angle radius=0.7cm, \"$100^\\circ$\", angle eccentricity=1.7] {angle=B--P--C};\n\\pic[draw, angle radius=0.8cm, \"$x$\", angle eccentricity=1.6] {angle=C--P--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 824,
+      "completion_tokens": 638
+    }
+  ]
+}

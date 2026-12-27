@@ -1,0 +1,17 @@
+{
+  "problem": "G1.4",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (-3,0);\n\\coordinate (B) at (3,0);\n\\coordinate (C) at (-0.52,2.95);\n\\coordinate (D) at (0.52,-2.95);\n\\coordinate (E) at (1.93,2.30);\n\n\\draw (A) -- (B);\n\\draw (C) -- (D);\n\\draw (O) -- (E);\n\n\\fill (O) circle (1.5pt);\n\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[above] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\node[above right] at (E) {$E$};\n\\node[below right] at (O) {$O$};\n\n% angle AOC\n\\pic[draw, angle radius=0.9cm, angle eccentricity=1.45, \"$(5x-20)^\\circ$\"] {angle = C--O--A};\n\n% angle BOC (outer arc, manual label)\n\\pic[draw, angle radius=1.7cm] {angle = B--O--C};\n\\node[fill=white, inner sep=1pt] at (50:1.7) {\\small $(3x+40)^\\circ$};\n\n% bisector marks\n\\pic[draw, angle radius=0.5cm] {angle = B--O--E};\n\\pic[draw, angle radius=0.6cm] {angle = B--O--E};\n\\pic[draw, angle radius=0.5cm] {angle = E--O--C};\n\\pic[draw, angle radius=0.6cm] {angle = E--O--C};\n\n% question\n\\node at (-1.9,-1.2) {$\\angle AOE=\\,?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

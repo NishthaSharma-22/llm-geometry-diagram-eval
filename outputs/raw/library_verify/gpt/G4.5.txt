@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+\coordinate (A) at (4.5,3.969);
+\coordinate (B) at (0,0);
+\coordinate (C) at (5,0);
+\coordinate (D) at (3,0);
+\coordinate (E) at (0,-0.85);
+\coordinate (F) at (5,-0.85);
+
+\draw (A) -- node[above left] {$12$} (B)
+  -- node[below] {$x$} (D)
+  -- node[below] {$y$} (C)
+  -- node[right] {$8$} cycle;
+\draw (A) -- (D);
+
+\pic[draw, "$\theta$", angle radius=9mm, angle eccentricity=1.5]
+  {angle=B--A--D};
+\pic[draw, "$\theta$", angle radius=9mm, angle eccentricity=1.5]
+  {angle=D--A--C};
+
+\node[above] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[below] at (D) {$D$};
+
+\draw[thin] (B) -- (E) (C) -- (F);
+\draw[<->] (E) -- node[below] {$10$} (F);
+\end{tikzpicture}

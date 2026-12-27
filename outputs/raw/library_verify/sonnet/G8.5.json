@@ -1,0 +1,17 @@
+{
+  "problem": "G8.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.6]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (5,0);\n\\coordinate (B) at (3.5355,3.5355);\n\\coordinate (C) at (0,5);\n\\coordinate (D) at (-3.5355,3.5355);\n\\coordinate (E) at (-5,0);\n\\coordinate (F) at (-3.5355,-3.5355);\n\\coordinate (G) at (0,-5);\n\\coordinate (H) at (3.5355,-3.5355);\n\n\\draw (O) circle (5);\n\\draw[thick] (A)--(B)--(C)--(D)--(E)--(F)--(G)--(H)--cycle;\n\\draw (O)--(A) node[midway,above] {5};\n\n\\fill (O) circle (2pt);\n\\foreach \\p in {A,B,C,D,E,F,G,H} \\fill (\\p) circle (2pt);\n\n\\node[below left] at (O) {$O$};\n\\node[right] at (A) {$A$};\n\\node[above right] at (B) {$B$};\n\\node[above] at (C) {$C$};\n\\node[above left] at (D) {$D$};\n\\node[left] at (E) {$E$};\n\\node[below left] at (F) {$F$};\n\\node[below] at (G) {$G$};\n\\node[below right] at (H) {$H$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

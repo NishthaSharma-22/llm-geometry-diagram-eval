@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (A) at (3.8302,3.2139);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (7,0);
+  \coordinate (D) at (12.8302,3.2139);
+  \coordinate (E) at (9,0);
+  \coordinate (F) at (16,0);
+
+  \draw (A) -- node[above left] {$5$} (B)
+            -- node[below] {$7$} (C) -- cycle;
+  \draw (D) -- node[above left] {$5$} (E)
+            -- node[below] {$7$} (F) -- cycle;
+
+  \pic[draw, "$40^\circ$", angle radius=9mm, angle eccentricity=1.5]
+    {angle=C--B--A};
+  \pic[draw, "$40^\circ$", angle radius=9mm, angle eccentricity=1.5]
+    {angle=F--E--D};
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+\end{tikzpicture}

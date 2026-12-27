@@ -1,0 +1,17 @@
+{
+  "problem": "G5.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.8]\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (4,0);\n  \\coordinate (C) at (9.7,0);\n  \\coordinate (T) at (9.7,6.8);\n\n  \\draw (A) -- node[midway,below] {$40\\,\\mathrm{m}$} (B) -- (C);\n  \\draw[thick] (C) -- node[midway,right] {$h$} (T);\n  \\draw (A) -- (T) -- (B);\n\n  \\pic[draw,\"$35^\\circ$\",angle radius=10mm,angle eccentricity=1.65]\n    {angle=B--A--T};\n  \\pic[draw,\"$50^\\circ$\",angle radius=10mm,angle eccentricity=1.65]\n    {angle=C--B--T};\n  \\pic[draw,angle radius=3mm] {right angle=T--C--B};\n\n  \\fill (A) circle (1.5pt) node[below] {$A$};\n  \\fill (B) circle (1.5pt) node[below] {$B$};\n  \\fill (C) circle (1.5pt) node[below] {$C$};\n  \\fill (T) circle (1.5pt) node[above] {$T$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

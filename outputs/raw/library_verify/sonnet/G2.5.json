@@ -1,0 +1,17 @@
+{
+  "problem": "G2.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1.1]\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (5,0);\n\\coordinate (D) at (7,0);\n\\coordinate (A) at (1.41,3.02);\n\n\\draw (B) -- (A) -- (C);\n\\draw (B) -- (C);\n\\draw (C) -- (D);\n\n\\node[below left] at (B) {$B$};\n\\node[below] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\node[above] at (A) {$A$};\n\n\\pic[\"$(x+35)^\\circ$\", draw, angle radius=1cm, angle eccentricity=1.6] {angle=C--B--A};\n\\pic[\"$(2x+15)^\\circ$\", draw, angle radius=0.8cm, angle eccentricity=1.8] {angle=B--A--C};\n\\pic[\"$(5x-10)^\\circ$\", draw, angle radius=0.7cm, angle eccentricity=2.0] {angle=D--C--A};\n\\pic[\"$?$\", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=A--C--B};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

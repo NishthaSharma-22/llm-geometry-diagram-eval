@@ -1,0 +1,17 @@
+{
+  "problem": "G7.2",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (0,3);\n\\coordinate (P) at (4,3);\n\n\\draw (O) circle (3);\n\\draw (O) -- node[left] {$3$} (A)\n          -- node[above] {$x$} (P)\n          -- node[pos=0.4, below right] {$5$} (O);\n\\pic[draw, angle radius=5mm] {right angle=P--A--O};\n\n\\fill (O) circle (2pt) node[below] {$O$};\n\\fill (A) circle (2pt) node[above left] {$A$};\n\\fill (P) circle (2pt) node[right] {$P$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

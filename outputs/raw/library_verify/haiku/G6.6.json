@@ -1,0 +1,29 @@
+{
+  "problem": "G6.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 988,
+  "completion_tokens": 1803,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (4,0);\n  \\coordinate (C) at (5.5,2.5);\n  \\coordinate (D) at (2,4);\n  \\coordinate (E) at (-1,2.5);\n\n  \\draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;\n\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[left] at (E) {$E$};\n\n  \\pic[draw, angle radius=0.6cm, \"$100^\\circ$\"] {angle=B--A--E};\n  \\pic[draw, angle radius=0.6cm, \"$110^\\circ$\"] {angle=C--B--A};\n  \\pic[draw, angle radius=0.6cm, \"$120^\\circ$\"] {angle=D--C--B};\n  \\pic[draw, angle radius=0.6cm, \"$2x^\\circ$\"] {angle=E--D--C};\n  \\pic[draw, angle radius=0.6cm, \"$(3x-10)^\\circ$\"] {angle=A--E--D};\n\\end{tikzpicture}\n```",
+      "feedback": [
+        "angle EAB should be 100 degrees, but in your diagram it is 111.8 degrees",
+        "angle ABC should be 110 degrees, but in your diagram it is 121.0 degrees",
+        "angle BCD should be 120 degrees, but in your diagram it is 82.2 degrees",
+        "angle CDE should be consistent with the other information given in the problem, but in your diagram it is 130.2 degrees",
+        "angle DEA should be consistent with the other information given in the problem, but in your diagram it is 94.8 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (2.6,0);\n  \\coordinate (C) at (3.63,2.82);\n  \\coordinate (D) at (1.7,5.12);\n  \\coordinate (E) at (-0.53,3.11);\n\n  \\draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;\n\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[left] at (E) {$E$};\n\n  \\pic[draw, angle radius=0.6cm, \"$100^\\circ$\"] {angle=B--A--E};\n  \\pic[draw, angle radius=0.6cm, \"$110^\\circ$\"] {angle=C--B--A};\n  \\pic[draw, angle radius=0.6cm, \"$120^\\circ$\"] {angle=D--C--B};\n  \\pic[draw, angle radius=0.6cm, \"$2x^\\circ$\"] {angle=E--D--C};\n  \\pic[draw, angle radius=0.6cm, \"$(3x-10)^\\circ$\"] {angle=A--E--D};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 988,
+      "completion_tokens": 1803
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+```latex
+\begin{tikzpicture}[scale=0.4]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (6,0);
+  \coordinate (B) at (3,5.2);
+
+  \fill[gray!20] (O) -- (A) arc (0:60:6) -- cycle;
+  \draw (O) circle (6);
+
+  \draw (O) -- (A) node[midway, below] {$6$};
+  \draw (O) -- (B) node[midway, above left] {$6$};
+
+  \pic[draw, angle radius=1.6cm, "$60^\circ$"] {angle=A--O--B};
+
+  \node at (6.8,3.0) {$\overset{\frown}{AB}=\,?$};
+  \node at (3.4,1.4) {$?$};
+
+  \fill (O) circle (0.15) node[below left] {$O$};
+  \fill (A) circle (0.15) node[below right] {$A$};
+  \fill (B) circle (0.15) node[above] {$B$};
+\end{tikzpicture}
+```

@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0,0);
+  \coordinate (Q) at (4,0);
+  \coordinate (R) at (2.37,2.82);
+  \coordinate (X) at (6,0);
+  \coordinate (Y) at (10,0);
+  \coordinate (Z) at (8.37,2.82);
+
+  \draw (P) -- node[below] {$8$} (Q) -- (R) -- cycle;
+  \draw (X) -- node[below] {$8$} (Y) -- (Z) -- cycle;
+
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  \node[above] at (R) {$R$};
+  \node[below left] at (X) {$X$};
+  \node[below right] at (Y) {$Y$};
+  \node[above] at (Z) {$Z$};
+
+  \pic[draw, "$50^\circ$", angle radius=7mm, angle eccentricity=1.6] {angle=Q--P--R};
+  \pic[draw, "$60^\circ$", angle radius=7mm, angle eccentricity=1.6] {angle=R--Q--P};
+  \pic[draw, "$50^\circ$", angle radius=7mm, angle eccentricity=1.6] {angle=Y--X--Z};
+  \pic[draw, "$60^\circ$", angle radius=7mm, angle eccentricity=1.6] {angle=Z--Y--X};
+  \pic[draw, "$?$", angle radius=6mm, angle eccentricity=1.55] {angle=X--Z--Y};
+\end{tikzpicture}

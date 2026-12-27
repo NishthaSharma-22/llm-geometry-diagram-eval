@@ -1,0 +1,17 @@
+{
+  "problem": "G9.2",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.8]\n  \\coordinate (P) at (-3, 1);\n  \\coordinate (Q) at (5, 7);\n  \\coordinate (Px) at (-3, 0);\n  \\coordinate (Py) at (0, 1);\n  \\coordinate (Qx) at (5, 0);\n  \\coordinate (Qy) at (0, 7);\n  \\coordinate (Xmin) at (-4.5, 0);\n  \\coordinate (Xmax) at (6.5, 0);\n  \\coordinate (Ymin) at (0, -1);\n  \\coordinate (Ymax) at (0, 8.2);\n\n  \\draw[step=1, gray!25, very thin] (-4.2, -0.8) grid (6.2, 8);\n\n  \\draw[->, thick] (Xmin) -- (Xmax) node[right] {$x$};\n  \\draw[->, thick] (Ymin) -- (Ymax) node[above] {$y$};\n\n  \\draw[dashed, gray] (Px) -- (P) -- (Py);\n  \\draw[dashed, gray] (Qx) -- (Q) -- (Qy);\n\n  \\node[below, font=\\small] at (Px) {$-3$};\n  \\node[below, font=\\small] at (Qx) {$5$};\n  \\node[left, font=\\small] at (Py) {$1$};\n  \\node[left, font=\\small] at (Qy) {$7$};\n\n  \\draw[thick] (P) -- (Q) node[midway, above left] {$d = ?$};\n\n  \\filldraw (P) circle (2pt) node[above left] {$P(-3, 1)$};\n  \\filldraw (Q) circle (2pt) node[above right] {$Q(5, 7)$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

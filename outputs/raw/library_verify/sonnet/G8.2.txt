@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (6,0);
+\coordinate (C) at (6,4);
+\coordinate (D) at (0,4);
+\coordinate (M) at (3,4);
+
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (C) arc[start angle=0, end angle=180, radius=3];
+\draw[dashed] (D) -- (C);
+
+\node[below left] at (A) {A};
+\node[below right] at (B) {B};
+\node[right] at (C) {C};
+\node[left] at (D) {D};
+
+\node[below] at (3,0) {6};
+\node[right] at (6,2) {4};
+\node at (3,5.7) {semicircle};
+\node at (3,2) {?};
+
+\draw[<->] (0,4.15) -- (6,4.15);
+\end{tikzpicture}

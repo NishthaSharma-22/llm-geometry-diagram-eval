@@ -1,0 +1,17 @@
+{
+  "problem": "G5.4",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (2,0);\n\\coordinate (C) at (4.85,0);\n\\coordinate (T) at (4.85,3.4);\n\n\\draw[thick] (A) -- (C);\n\\draw[thick] (C) -- (T);\n\\draw[thick] (A) -- (T);\n\\draw[thick] (B) -- (T);\n\n\\draw pic[draw, angle radius=0.4cm] {right angle=T--C--B};\n\n\\draw pic[\"$35^\\circ$\", draw, angle radius=1.4cm, angle eccentricity=1.25] {angle=C--A--T};\n\\draw pic[\"$50^\\circ$\", draw, angle radius=0.7cm, angle eccentricity=1.4] {angle=C--B--T};\n\n\\fill (A) circle (1.5pt) node[below left] {$A$};\n\\fill (B) circle (1.5pt) node[below] {$B$};\n\\fill (C) circle (1.5pt) node[below right] {$C$};\n\\fill (T) circle (1.5pt) node[above] {$T$};\n\n\\draw[<->] ($(A)+(0,-0.6)$) -- ($(B)+(0,-0.6)$) node[midway, below] {$40$ m};\n\\node[right] at ($(C)!0.5!(T)$) {$h=?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

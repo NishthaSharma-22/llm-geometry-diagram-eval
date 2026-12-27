@@ -1,0 +1,17 @@
+{
+  "problem": "G8.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[thick, scale=0.8]\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (6,0);\n  \\coordinate (C) at (6,4);\n  \\coordinate (D) at (0,4);\n  \\coordinate (O) at (3,4);\n\n  \\draw (A) -- (B) -- (C) -- (D) -- cycle;\n  \\draw (D) arc (180:0:3);\n  \\draw[dashed] (D) -- (C);\n\n  \\pic [draw, angle radius=0.3cm] {right angle=A--B--C};\n  \\pic [draw, angle radius=0.3cm] {right angle=B--C--D};\n\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n\n  \\node[below] at (3,0) {$6$};\n  \\node[right] at (6,2) {$4$};\n  \\node at (3,2.2) {$6$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

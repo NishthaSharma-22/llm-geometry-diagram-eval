@@ -1,0 +1,30 @@
+{
+  "problem": "G2.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 737,
+  "completion_tokens": 588,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (1.5,3);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (6,0);\n\\coordinate (D) at (2.297,0);\n\n\\draw (A) -- (B) -- (C) -- cycle;\n\\draw (A) -- (D);\n\n\\pic[draw, angle radius=6mm] {angle=B--A--D};\n\\pic[draw, angle radius=6mm] {angle=D--A--C};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.36,\n     \"$ (2x+10)^\\circ $\" {fill=white, inner sep=2pt}] {angle=B--A--C};\n\\pic[draw, angle radius=8mm, angle eccentricity=1.8,\n     \"$ (3x-5)^\\circ $\"] {angle=C--B--A};\n\\pic[draw, angle radius=11mm, angle eccentricity=1.75,\n     \"$ (x+25)^\\circ $\"] {angle=A--C--B};\n\\pic[draw, angle radius=5mm, angle eccentricity=1.45,\n     \"$?$\"] {angle=A--D--B};\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle BAC should be 60 degrees, but in your diagram it is 82.9 degrees",
+        "angle ABC should be 70 degrees, but in your diagram it is 63.4 degrees",
+        "angle ACB should be 50 degrees, but in your diagram it is 33.7 degrees",
+        "angle BAD should be consistent with the other information given in the problem, but in your diagram it is 41.4 degrees",
+        "angle DAC should be consistent with the other information given in the problem, but in your diagram it is 41.4 degrees",
+        "angle ADB should be consistent with the other information given in the problem, but in your diagram it is 75.1 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (1.455881,4);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (4.812280,0);\n\\coordinate (D) at (2.161189,0);\n\n\\draw (A) -- (B) -- (C) -- cycle;\n\\draw (A) -- (D);\n\n\\pic[draw, angle radius=5mm] {angle=B--A--D};\n\\pic[draw, angle radius=6mm] {angle=B--A--D};\n\\pic[draw, angle radius=5mm] {angle=D--A--C};\n\\pic[draw, angle radius=6mm] {angle=D--A--C};\n\\pic[draw, angle radius=10mm, angle eccentricity=1.4,\n     \"$ (2x+10)^\\circ $\"{fill=white, inner sep=2pt}] {angle=B--A--C};\n\\pic[draw, angle radius=7mm, angle eccentricity=1.85,\n     \"$ (3x-5)^\\circ $\"] {angle=C--B--A};\n\\pic[draw, angle radius=9mm, angle eccentricity=1.8,\n     \"$ (x+25)^\\circ $\"] {angle=A--C--B};\n\\pic[draw, angle radius=5mm, angle eccentricity=1.45,\n     \"$?$\"] {angle=A--D--B};\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 737,
+      "completion_tokens": 588
+    }
+  ]
+}

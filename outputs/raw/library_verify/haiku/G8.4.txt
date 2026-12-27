@@ -1,0 +1,21 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (8,0);
+  \coordinate (B) at (0,8);
+
+  \fill[gray!40] (A) arc (0:90:8) -- cycle;
+
+  \draw (O) circle (8);
+  \draw (A) -- (B);
+  \draw (O) -- node[below] {$8$} (A);
+  \draw (O) -- node[left] {$8$} (B);
+
+  \pic[draw, angle radius=1cm, "$90^\circ$"] {angle=A--O--B};
+
+  \node[below left] at (O) {$O$};
+  \node[below right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node at (3.2,3.2) {$?$};
+\end{tikzpicture}
+```

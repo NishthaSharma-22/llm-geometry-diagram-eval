@@ -1,0 +1,17 @@
+{
+  "problem": "G8.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```tikz\n\\begin{tikzpicture}\n  \\coordinate (A) at (-2.5, 2.5);\n  \\coordinate (B) at (2.5, 2.5);\n  \\coordinate (C) at (2.5, -2.5);\n  \\coordinate (D) at (-2.5, -2.5);\n  \\coordinate (O) at (0, 0);\n  \\coordinate (M) at (0, 2.5);\n  \\coordinate (Q) at (-1.8, 1.8);\n\n  \\fill[gray!30, even odd rule] (D) rectangle (B) (O) circle (2.5);\n\n  \\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n  \\draw[thick] (O) circle (2.5);\n\n  \\draw[dashed, thick] (O) -- (M) node[midway, right] {$4$};\n\n  \\fill (O) circle (1.5pt) node[below left] {$O$};\n  \\fill (M) circle (1.5pt) node[above] {$M$};\n\n  \\node[above left] at (A) {$A$};\n  \\node[above right] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below left] at (D) {$D$};\n\n  \\node at (Q) {$?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

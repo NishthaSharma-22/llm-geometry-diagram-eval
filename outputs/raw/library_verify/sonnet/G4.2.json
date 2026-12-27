@@ -1,0 +1,17 @@
+{
+  "problem": "G4.2",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (3,0);\n\\coordinate (C) at (3,4);\n\\coordinate (D) at (7,0);\n\\coordinate (E) at (11.5,0);\n\\coordinate (F) at (11.5,6);\n\n\\draw (A)--(B)--(C)--cycle;\n\\draw (D)--(E)--(F)--cycle;\n\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[above right] at (C) {$C$};\n\\node[below left] at (D) {$D$};\n\\node[below right] at (E) {$E$};\n\\node[above right] at (F) {$F$};\n\n\\node[below] at ($(A)!0.5!(B)$) {$6$};\n\\node[right] at ($(B)!0.5!(C)$) {$8$};\n\\node[below] at ($(D)!0.5!(E)$) {$9$};\n\\node[right] at ($(E)!0.5!(F)$) {$?$};\n\n\\draw ($(B)+(-0.3,0)$)--($(B)+(-0.3,0.3)$)--($(B)+(0,0.3)$);\n\\draw ($(E)+(-0.3,0)$)--($(E)+(-0.3,0.3)$)--($(E)+(0,0.3)$);\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (P) at (0,0);
+  \coordinate (A) at (3,0);
+  \coordinate (B) at (-1.5,2.6);
+  \coordinate (C) at (-2.3,-1.9);
+
+  \draw[thick] (P) -- (A);
+  \draw[thick] (P) -- (B);
+  \draw[thick] (P) -- (C);
+
+  \fill (P) circle (1.5pt);
+  \node[below left] at (P) {$P$};
+  \node[right] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[left] at (C) {$C$};
+
+  \pic[draw, angle radius=0.9cm, "$120^\circ$"] {angle = A--P--B};
+  \pic[draw, angle radius=1.2cm, "$100^\circ$"] {angle = B--P--C};
+  \pic[draw, angle radius=0.7cm, "$x$"] {angle = C--P--A};
+\end{tikzpicture}
+```

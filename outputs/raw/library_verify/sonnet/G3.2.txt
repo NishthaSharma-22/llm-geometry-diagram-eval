@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (P) at (0,0);
+\coordinate (Q) at (4,0);
+\coordinate (R) at (2.37,2.82);
+\coordinate (X) at (6,0);
+\coordinate (Y) at (10,0);
+\coordinate (Z) at (8.37,2.82);
+
+\draw[thick] (P)--(Q)--(R)--cycle;
+\draw[thick] (X)--(Y)--(Z)--cycle;
+
+\node[below left] at (P) {$P$};
+\node[below right] at (Q) {$Q$};
+\node[above] at (R) {$R$};
+\node[below left] at (X) {$X$};
+\node[below right] at (Y) {$Y$};
+\node[above] at (Z) {$Z$};
+
+\node[below] at (2,-0.4) {$8$};
+\node[below] at (8,-0.4) {$8$};
+
+\draw pic["$50^\circ$",draw,angle radius=0.9cm,angle eccentricity=1.45] {angle=Q--P--R};
+\draw pic["$60^\circ$",draw,angle radius=0.7cm,angle eccentricity=1.5] {angle=R--Q--P};
+\draw pic["$50^\circ$",draw,angle radius=0.9cm,angle eccentricity=1.45] {angle=Y--X--Z};
+\draw pic["$60^\circ$",draw,angle radius=0.7cm,angle eccentricity=1.5] {angle=Z--Y--X};
+\draw pic["?",draw,angle radius=0.7cm,angle eccentricity=1.6] {angle=X--Z--Y};
+\end{tikzpicture}

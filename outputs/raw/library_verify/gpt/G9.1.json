@@ -1,0 +1,17 @@
+{
+  "problem": "G9.1",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (1,2);\n\\coordinate (B) at (7,2);\n\\coordinate (C) at (4,6);\n\n\\draw (A) -- node[below=8pt] {$\\text{Midpoint of }AB:\\;?$} (B)\n          -- (C)\n          -- node[above left] {$AC=?$} (A);\n\n\\fill (A) circle (2pt) node[below left] {$A(1,2)$};\n\\fill (B) circle (2pt) node[below right] {$B(7,2)$};\n\\fill (C) circle (2pt) node[above] {$C(4,6)$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G2.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (C) at (0,0);\n\\coordinate (A) at (0,3);\n\\coordinate (B) at (4,0);\n\\draw (A) -- (B) -- (C) -- cycle;\n\\pic[draw, angle radius=4mm] {right angle = B--C--A};\n\\node[left] at (A) {$A$};\n\\node[below] at (B) {$B$};\n\\node[below left] at (C) {$C$};\n\\node[left] at ($(A)!0.5!(C)$) {$6$};\n\\node[below] at ($(B)!0.5!(C)$) {$8$};\n\\node[above right] at ($(A)!0.5!(B)$) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G2.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (1.6,3.4);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (5.7,0);\n  \\coordinate (D) at (8,0);\n\n  \\draw (A) -- (B) -- (D);\n  \\draw (A) -- (C);\n\n  \\node[above] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[below] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  \\pic[draw, \"$({2x+15})^\\circ$\", angle radius=7mm, angle eccentricity=2.1]\n    {angle=B--A--C};\n  \\pic[draw, \"$({x+35})^\\circ$\", angle radius=7mm, angle eccentricity=2.2]\n    {angle=C--B--A};\n  \\pic[draw, \"$?$\", angle radius=7mm, angle eccentricity=1.6]\n    {angle=A--C--B};\n  \\pic[draw, \"$({5x-10})^\\circ$\", angle radius=9mm, angle eccentricity=1.8]\n    {angle=D--C--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G5.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (C) at (0,0);\n\\coordinate (T) at (0,3);\n\\coordinate (B) at (6.43,0);\n\\coordinate (H) at (4,3);\n\n\\draw[thick] (T) -- node[left] {$40\\,\\mathrm{m}$} (C);\n\\draw[thick,blue] (C) -- node[below] {$x$} (B);\n\\draw (T) -- (B);\n\\draw[dashed] (T) -- (H);\n\n\\pic[draw, \"$25^\\circ$\", angle radius=14mm, angle eccentricity=1.35]\n  {angle=B--T--H};\n\\pic[draw, angle radius=3mm] {right angle=B--C--T};\n\n\\node[above left] at (T) {$T$};\n\\node[below left] at (C) {$C$};\n\\node[right] at (B) {$B$ (boat)};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

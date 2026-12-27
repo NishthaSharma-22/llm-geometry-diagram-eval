@@ -1,0 +1,17 @@
+{
+  "problem": "G2.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (A) at (2.54,5.45);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (4,0);\n  \\coordinate (D) at (6,0);\n\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n  \\draw[thick] (C) -- (D);\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below] at (C) {$C$};\n  \\node[below right] at (D) {$D$};\n\n  \\pic[draw, angle radius=0.8cm, angle eccentricity=1.4, \"$40^\\circ$\"] at (A) {angle = B--A--C};\n  \\pic[draw, angle radius=0.8cm, angle eccentricity=1.4, \"$65^\\circ$\"] at (B) {angle = A--B--C};\n  \\pic[draw, angle radius=1.0cm, angle eccentricity=1.4, \"$?$\"] at (C) {angle = A--C--D};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

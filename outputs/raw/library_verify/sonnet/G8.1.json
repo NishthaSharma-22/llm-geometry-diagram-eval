@@ -1,0 +1,17 @@
+{
+  "problem": "G8.1",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (6,0);\n\\coordinate (B) at (3,5.196);\n\n\\fill[gray!20] (O) -- (A) arc[start angle=0, end angle=60, radius=6] -- cycle;\n\\draw[thick] (O) -- (A);\n\\draw[thick] (O) -- (B);\n\\draw[thick] (A) arc[start angle=0, end angle=60, radius=6];\n\\draw[dashed] (A) arc[start angle=0, end angle=-300, radius=6];\n\n\\fill (O) circle (1.5pt);\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\n\\node[below left] at (O) {$O$};\n\\node[right] at (A) {$A$};\n\\node[above] at (B) {$B$};\n\n\\pic[draw, \"$60^\\circ$\", angle radius=1.1cm, angle eccentricity=1.6] {angle=A--O--B};\n\n\\node[below] at (3,0) {$6$};\n\\node[above left] at (1.5,2.6) {$6$};\n\n\\node at (5.2,3.3) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G4.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (4.5,3.969);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (5,0);\n\\coordinate (D) at (3,0);\n\\coordinate (E) at (0,-0.85);\n\\coordinate (F) at (5,-0.85);\n\n\\draw (A) -- node[above left] {$12$} (B)\n  -- node[below] {$x$} (D)\n  -- node[below] {$y$} (C)\n  -- node[right] {$8$} cycle;\n\\draw (A) -- (D);\n\n\\pic[draw, \"$\\theta$\", angle radius=9mm, angle eccentricity=1.5]\n  {angle=B--A--D};\n\\pic[draw, \"$\\theta$\", angle radius=9mm, angle eccentricity=1.5]\n  {angle=D--A--C};\n\n\\node[above] at (A) {$A$};\n\\node[left] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\n\\draw[thin] (B) -- (E) (C) -- (F);\n\\draw[<->] (E) -- node[below] {$10$} (F);\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

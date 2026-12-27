@@ -1,0 +1,17 @@
+{
+  "problem": "G5.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=1.4, font=\\small]\n  % Points (1 unit = 20 m)\n  \\coordinate (C) at (0,0);\n  \\coordinate (W) at (0,3);\n  \\coordinate (B) at (4.29,0);\n  \\coordinate (A) at (8.24,0);\n  \\coordinate (H) at (2.6,3);\n\n  % Sea level and lighthouse height\n  \\draw[thick] (-0.6,0) -- (9,0);\n  \\draw[thick] (-0.3,0) -- (-0.3,0.15);\n  \\draw[very thick] (-0.15,0) rectangle (0.15,3);\n  \\draw[dashed] (W) -- (H);\n  \\draw (W) -- (C);\n  \\draw (W) -- (A);\n  \\draw (W) -- (B);\n\n  % Labels for points\n  \\node[above left] at (W) {$W$};\n  \\node[below left] at (C) {$C$};\n  \\node[below] at (B) {$B$};\n  \\node[below] at (A) {$A$};\n\n  % Height label\n  \\node[left] at (-0.1,1.5) {$60$ m};\n\n  % Right angle at C\n  \\pic[draw, angle radius=0.3cm] {right angle=W--C--A};\n\n  % Angles of depression\n  \\pic[draw, angle radius=0.8cm, \"$35^\\circ$\"] {angle=H--W--B};\n  \\pic[draw, angle radius=1.3cm, \"$20^\\circ$\"] {angle=H--W--A};\n\n  % Unknown distance between boats\n  \\draw[<->] (B) -- (A) node[midway, above] {$?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

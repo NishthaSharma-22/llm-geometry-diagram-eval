@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (2.5,0);
+  \coordinate (B) at (0,2.5);
+  \coordinate (Q) at (1.55,1.55);
+
+  \fill[gray!30] (A) arc (0:90:2.5) -- cycle;
+
+  \draw (O) circle (2.5);
+
+  \draw (O) -- (A) node[midway, below] {$8$};
+  \draw (O) -- (B) node[midway, left] {$8$};
+  \draw[thick] (A) -- (B);
+
+  \pic [draw, angle radius=0.35cm] {right angle = A--O--B};
+
+  \fill (O) circle (1.5pt) node[below left] {$O$};
+  \node[right] at (A) {$A$};
+  \node[above] at (B) {$B$};
+
+  \node at (Q) {$?$};
+\end{tikzpicture}

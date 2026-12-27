@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+\coordinate (A) at (0.96,1.92);
+\coordinate (B) at (2.4,0);
+\coordinate (C) at (5.6,0);
+\coordinate (D) at (6.84,2.88);
+\coordinate (E) at (9,0);
+\coordinate (F) at (13.8,0);
+
+\draw (A) -- node[below left] {$6$} (B)
+          -- node[below] {$8$} (C) -- cycle;
+\draw (D) -- node[below left] {$9$} (E)
+          -- node[below] {$x$} (F) -- cycle;
+
+\pic[draw, "$\alpha$", angle radius=7mm, angle eccentricity=1.4] {angle=B--A--C};
+\pic[draw, "$\alpha$", angle radius=7mm, angle eccentricity=1.4] {angle=E--D--F};
+\pic[draw, "$\beta$", angle radius=5mm, angle eccentricity=1.5] {angle=C--B--A};
+\pic[draw, "$\beta$", angle radius=5mm, angle eccentricity=1.5] {angle=F--E--D};
+
+\node[above] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[below] at (E) {$E$};
+\node[below right] at (F) {$F$};
+\end{tikzpicture}

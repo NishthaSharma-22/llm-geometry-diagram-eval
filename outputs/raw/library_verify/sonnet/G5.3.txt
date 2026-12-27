@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+\coordinate (C) at (0,0);
+\coordinate (T) at (0,4);
+\coordinate (B) at (8.58,0);
+\coordinate (H) at (4,4);
+\coordinate (S) at (-1.5,0);
+\coordinate (E) at (10,0);
+
+\draw[blue!40, thick] (S) -- (E);
+\draw[thick] (C) -- (T);
+\draw[thick] (T) -- (B);
+\draw[dashed] (T) -- (H);
+
+\draw (0,0.35) -- (0.35,0.35) -- (0.35,0);
+
+\draw pic[draw, "$25^\circ$", angle radius=2.2cm, angle eccentricity=1.25] {angle = B--T--H};
+
+\fill (C) circle (2pt);
+\fill (T) circle (2pt);
+\fill (B) circle (2pt);
+
+\node[left] at (T) {$T$};
+\node[below left] at (C) {$C$};
+\node[below right] at (B) {$B$};
+
+\node[left] at (0,2) {$40$ m};
+\node[below] at (4.3,0) {$?$};
+\draw[<->] (0,-0.5) -- (8.58,-0.5);
+\node[below] at (4.29,-0.5) {$d=?$};
+\end{tikzpicture}

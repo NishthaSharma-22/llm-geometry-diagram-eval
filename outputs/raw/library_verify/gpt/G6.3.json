@@ -1,0 +1,17 @@
+{
+  "problem": "G6.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (3,0);\n  \\coordinate (C) at (3.927,2.853);\n  \\coordinate (D) at (1.5,4.617);\n  \\coordinate (E) at (-0.927,2.853);\n  \\coordinate (F) at (4.8,0);\n  \\coordinate (O) at (1.5,2.1);\n\n  \\draw (A) -- (B) -- (C) -- (D) -- (E) -- cycle;\n  \\draw (B) -- (F);\n  \\pic[draw, \"$x$\", angle radius=8mm, angle eccentricity=1.45]\n    {angle=C--B--A};\n  \\pic[draw, \"$y$\", angle radius=8mm, angle eccentricity=1.45]\n    {angle=F--B--C};\n\n  \\fill (F) circle[radius=1.2pt];\n  \\node[below left] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[left] at (E) {$E$};\n  \\node[below] at (F) {$F$};\n  \\node at (O) {Regular pentagon};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

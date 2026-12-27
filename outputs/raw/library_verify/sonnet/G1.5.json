@@ -1,0 +1,17 @@
+{
+  "problem": "G1.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1.3]\n\\coordinate (A) at (-3,3);\n\\coordinate (B) at (4,3);\n\\coordinate (C) at (-3,0);\n\\coordinate (D) at (4,0);\n\\coordinate (E) at (0,3);\n\\coordinate (F) at (1.09,0);\n\\coordinate (G) at (2.14,1.5);\n\\coordinate (P) at (-0.36,4);\n\\coordinate (Q) at (1.45,-1);\n\n\\draw (A) -- (B);\n\\draw (C) -- (D);\n\\draw (P) -- (Q);\n\\draw (E) -- (G);\n\\draw (F) -- (G);\n\n% parallel marks\n\\draw[thick] (-2,3) ++(-0.08,-0.08) -- ++(0.16,0.16);\n\\draw[thick] (-2,0) ++(-0.08,-0.08) -- ++(0.16,0.16);\n\n\\fill (E) circle (1pt);\n\\fill (F) circle (1pt);\n\\fill (G) circle (1pt);\n\n\\node[above left] at (A) {$A$};\n\\node[above right] at (B) {$B$};\n\\node[below left] at (C) {$C$};\n\\node[below right] at (D) {$D$};\n\\node[above left] at (E) {$E$};\n\\node[below left] at (F) {$F$};\n\\node[right] at (G) {$G$};\n\n% angle BEF = 70\n\\draw pic[\"$70^\\circ$\", draw, angle radius=0.5cm, angle eccentricity=1.9] {angle = F--E--B};\n\n% bisector at E: equal arcs\n\\draw pic[draw, angle radius=0.9cm] {angle = G--E--B};\n\\draw pic[draw, angle radius=0.97cm] {angle = G--E--B};\n\\draw pic[\"$?$\", draw, angle radius=0.9cm, angle eccentricity=1.25] {angle = F--E--G};\n\\draw pic[draw, angle radius=0.97cm] {angle = F--E--G};\n\n% angle EFD\n\\draw pic[\"$?$\", draw, angle radius=0.45cm, angle eccentricity=1.9] {angle = D--F--E};\n\n% bisector at F: equal arcs\n\\draw pic[draw, angle radius=0.9cm] {angle = D--F--G};\n\\draw pic[draw, angle radius=0.97cm] {angle = D--F--G};\n\\draw pic[draw, angle radius=0.9cm] {angle = G--F--E};\n\\draw pic[draw, angle radius=0.97cm] {angle = G--F--E};\n\n% angle EGF\n\\draw pic[\"$?$\", draw, angle radius=0.5cm, angle eccentricity=1.6] {angle = E--G--F};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

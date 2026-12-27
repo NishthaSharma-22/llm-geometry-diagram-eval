@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.9]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-2,-1);
+\coordinate (B) at (4,-1);
+\coordinate (C) at (1,5);
+\coordinate (XL) at (-3,0);
+\coordinate (XR) at (5,0);
+\coordinate (YB) at (0,-2);
+\coordinate (YT) at (0,6);
+\coordinate (Q) at (1,1.5);
+
+\draw[->, gray] (XL) -- (XR) node[right] {$x$};
+\draw[->, gray] (YB) -- (YT) node[above] {$y$};
+\node[below left, gray] at (O) {$O$};
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+
+\fill (A) circle (2pt);
+\fill (B) circle (2pt);
+\fill (C) circle (2pt);
+
+\node[below left] at (A) {$A(-2,-1)$};
+\node[below right] at (B) {$B(4,-1)$};
+\node[above] at (C) {$C(1,5)$};
+
+\node at (Q) {Area $=\,?$};
+\end{tikzpicture}

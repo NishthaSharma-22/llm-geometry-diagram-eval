@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (C) at (3,4);
+\coordinate (D) at (7,0);
+\coordinate (E) at (11.5,0);
+\coordinate (F) at (11.5,6);
+
+\draw (A)--(B)--(C)--cycle;
+\draw (D)--(E)--(F)--cycle;
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[below right] at (E) {$E$};
+\node[above right] at (F) {$F$};
+
+\node[below] at ($(A)!0.5!(B)$) {$6$};
+\node[right] at ($(B)!0.5!(C)$) {$8$};
+\node[below] at ($(D)!0.5!(E)$) {$9$};
+\node[right] at ($(E)!0.5!(F)$) {$?$};
+
+\draw ($(B)+(-0.3,0)$)--($(B)+(-0.3,0.3)$)--($(B)+(0,0.3)$);
+\draw ($(E)+(-0.3,0)$)--($(E)+(-0.3,0.3)$)--($(E)+(0,0.3)$);
+\end{tikzpicture}

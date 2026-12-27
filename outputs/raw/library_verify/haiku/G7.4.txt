@@ -1,0 +1,43 @@
+```latex
+\begin{tikzpicture}
+  % Center of the circle
+  \coordinate (O) at (0,0);
+
+  % Circle
+  \draw[thick] (O) circle (3);
+
+  % Points on the circle
+  \coordinate (A) at (-0.52,2.95);
+  \coordinate (B) at (-2.95,0.52);
+  \coordinate (C) at (-2.82,-1.03);
+  \coordinate (D) at (1.93,-2.30);
+
+  % Intersection of chords
+  \coordinate (P) at (-2.18,0.08);
+
+  % Chords
+  \draw[thick] (A) -- (C);
+  \draw[thick] (B) -- (D);
+
+  % Points and labels
+  \fill (A) circle (1.5pt) node[above] {$A$};
+  \fill (B) circle (1.5pt) node[left] {$B$};
+  \fill (C) circle (1.5pt) node[left] {$C$};
+  \fill (D) circle (1.5pt) node[right] {$D$};
+  \fill (P) circle (1.5pt) node[above right] {$P$};
+
+  % Arc AB marked as 70 degrees
+  \draw[blue, thick] (100:3) arc (100:170:3);
+  \node[blue] at (135:3.5) {$70^\circ$};
+
+  % Arc CD marked as 110 degrees
+  \draw[red, thick] (200:3) arc (200:310:3);
+  \node[red] at (255:3.5) {$110^\circ$};
+
+  % Angle APB (unknown)
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$?$"] {angle = A--P--B};
+
+  % Inscribed angle ADB (unknown)
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$?$"] {angle = A--D--B};
+\end{tikzpicture}
+```

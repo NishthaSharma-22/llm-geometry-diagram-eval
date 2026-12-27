@@ -1,0 +1,17 @@
+{
+  "problem": "G2.1",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (5,0);\n\\coordinate (C) at (3.49,3.74);\n\n\\draw (A) -- (B) -- (C) -- cycle;\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[above] at (C) {$C$};\n\n\\pic[draw, \"$47^\\circ$\", angle radius=8mm, angle eccentricity=1.55] {angle=B--A--C};\n\\pic[draw, \"$68^\\circ$\", angle radius=8mm, angle eccentricity=1.55] {angle=C--B--A};\n\\pic[draw, \"$x$\", angle radius=8mm, angle eccentricity=1.45] {angle=A--C--B};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

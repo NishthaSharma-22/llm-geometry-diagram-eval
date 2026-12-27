@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.9]
+\coordinate (O) at (0,0);
+\coordinate (A) at (1,2);
+\coordinate (B) at (7,2);
+\coordinate (C) at (4,6);
+\coordinate (X) at (8,0);
+\coordinate (Y) at (0,7);
+\draw[->] (0,0) -- (8,0) node[right] {$x$};
+\draw[->] (0,0) -- (0,7) node[above] {$y$};
+\foreach \x in {1,...,7} \draw (\x,0.08) -- (\x,-0.08) node[below] {\small \x};
+\foreach \y in {1,...,6} \draw (0.08,\y) -- (-0.08,\y) node[left] {\small \y};
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\fill (A) circle (2pt) node[below left] {$A(1,2)$};
+\fill (B) circle (2pt) node[below right] {$B(7,2)$};
+\fill (C) circle (2pt) node[above] {$C(4,6)$};
+\node at (4,1.5) {$M=\,?$};
+\node[left] at (2.3,4.3) {$AC=\,?$};
+\end{tikzpicture}

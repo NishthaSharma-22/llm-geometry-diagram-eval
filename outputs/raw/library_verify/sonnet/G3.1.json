@@ -1,0 +1,17 @@
+{
+  "problem": "G3.1",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (4.2,0);\n\\coordinate (A) at (2.3,1.93);\n\\coordinate (E) at (6,0);\n\\coordinate (F) at (10.2,0);\n\\coordinate (D) at (8.3,1.93);\n\n\\draw[thick] (A)--(B)--(C)--cycle;\n\\draw[thick] (D)--(E)--(F)--cycle;\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[above] at (D) {$D$};\n\\node[below left] at (E) {$E$};\n\\node[below right] at (F) {$F$};\n\n\\node[above left] at ($(A)!0.5!(B)$) {$5$};\n\\node[below] at ($(B)!0.5!(C)$) {$7$};\n\\node[above left] at ($(D)!0.5!(E)$) {$5$};\n\\node[below] at ($(E)!0.5!(F)$) {$7$};\n\n\\draw pic[draw, angle radius=0.8cm, \"$40^\\circ$\", angle eccentricity=1.6] {angle = C--B--A};\n\\draw pic[draw, angle radius=0.8cm, \"$40^\\circ$\", angle eccentricity=1.6] {angle = F--E--D};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G5.3",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  % Points\n  \\coordinate (C) at (0,0);\n  \\coordinate (T) at (0,4);\n  \\coordinate (B) at (8.6,0);\n  \\coordinate (X) at (2.5,4);\n\n  % Sea\n  \\fill[blue!15] (-1.5,-0.6) rectangle (10,0);\n  \\draw[thick] (-1.5,0) -- (10,0);\n\n  % Cliff\n  \\draw[very thick] (C) -- (T);\n\n  % Horizontal line from top and line of sight\n  \\draw[dashed] (T) -- (X);\n  \\draw[thick] (T) -- (B);\n\n  % Boat\n  \\fill (B) circle (2pt);\n\n  % Angle of depression at T\n  \\pic[draw, angle radius=1cm, angle eccentricity=1.4, \"$25^\\circ$\"] {angle = X--T--B};\n\n  % Right angle at C\n  \\pic[draw, angle radius=0.4cm] {angle = T--C--B};\n\n  % Labels\n  \\node[left] at (0,2) {$40$ m};\n  \\node[below] at (4.3,0) {$?$};\n  \\node[above left] at (T) {$T$};\n  \\node[below left] at (C) {$C$};\n  \\node[below] at (B) {$B$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

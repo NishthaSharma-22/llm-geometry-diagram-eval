@@ -1,0 +1,17 @@
+{
+  "problem": "G6.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (4,0);\n\\coordinate (C) at (5.03,2.82);\n\\coordinate (D) at (3.42,4.73);\n\\coordinate (E) at (-0.25,1.42);\n\n\\draw[thick] (A)--(B)--(C)--(D)--(E)--cycle;\n\n\\pic[draw, angle radius=0.8cm, \"$100^\\circ$\", angle eccentricity=1.6] {angle = B--A--E};\n\\pic[draw, angle radius=0.7cm, \"$110^\\circ$\", angle eccentricity=1.6] {angle = C--B--A};\n\\pic[draw, angle radius=0.7cm, \"$120^\\circ$\", angle eccentricity=1.6] {angle = D--C--B};\n\\pic[draw, angle radius=0.7cm, \"$2x^\\circ$\", angle eccentricity=1.6] {angle = E--D--C};\n\\pic[draw, angle radius=0.7cm, \"$(3x-10)^\\circ$\", angle eccentricity=1.9] {angle = A--E--D};\n\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[right] at (C) {$C$};\n\\node[above] at (D) {$D$};\n\\node[left] at (E) {$E$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

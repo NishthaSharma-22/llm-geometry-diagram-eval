@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (A) at (0,3);
+\coordinate (B) at (6,3);
+\coordinate (C) at (5,0);
+\coordinate (D) at (1,0);
+\coordinate (E) at (3,1.2);
+\coordinate (M1) at (3,3.5);
+\coordinate (M2) at (3,-0.5);
+
+\draw (A)--(B)--(C)--(D)--cycle;
+\draw (A)--(C);
+\draw (B)--(D);
+
+\fill (E) circle (1pt);
+
+\node[above left] at (A) {A};
+\node[above right] at (B) {B};
+\node[below right] at (C) {C};
+\node[below left] at (D) {D};
+\node[above] at (E) {E};
+
+\node[above] at (M1) {$12$};
+\node[below] at (M2) {$8$};
+
+\node[left] at ($(A)!0.5!(E)$) {$9$};
+\node[below right] at ($(E)!0.5!(C)$) {$?$};
+
+\node at (3,-1.3) {$AC=?$};
+
+\draw[<->] (0,3.45)--(6,3.45);
+\draw[<->] (1,-0.45)--(5,-0.45);
+\end{tikzpicture}

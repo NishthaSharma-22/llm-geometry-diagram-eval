@@ -1,0 +1,17 @@
+{
+  "problem": "G7.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (1.5,0);\n  \\coordinate (A) at (-1.8,0);\n  \\coordinate (B) at (4.8,0);\n  \\coordinate (C) at (1.44,3.29945);\n  \\coordinate (D) at (-0.96,-2.19964);\n  \\coordinate (P) at (0,0);\n\n  \\draw (O) circle[radius=3.3];\n  \\draw (A) -- node[midway,above] {$x$} (P)\n            -- node[midway,above] {$x+5$} (B);\n  \\draw (C) -- node[midway,left] {$6$} (P)\n            -- node[midway,right] {$4$} (D);\n\n  \\fill (A) circle[radius=1.5pt] node[left] {$A$};\n  \\fill (B) circle[radius=1.5pt] node[right] {$B$};\n  \\fill (C) circle[radius=1.5pt] node[above] {$C$};\n  \\fill (D) circle[radius=1.5pt] node[below left] {$D$};\n  \\fill (P) circle[radius=1.5pt] node[below right] {$P$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

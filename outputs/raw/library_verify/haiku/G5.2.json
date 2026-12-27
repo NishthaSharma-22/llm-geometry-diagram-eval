@@ -1,0 +1,17 @@
+{
+  "problem": "G5.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (C) at (0,0);\n  \\coordinate (A) at (0,8.66);\n  \\coordinate (B) at (5,0);\n\n  % Wall and ground\n  \\draw[thick] (C) -- (A);\n  \\draw[thick] (C) -- (B);\n\n  % Ladder\n  \\draw[very thick] (A) -- (B);\n  \\node[above right] at ($(A)!0.5!(B)$) {$10$ ft};\n\n  % Right angle at C\n  \\draw (0,0.5) -- (0.5,0.5) -- (0.5,0);\n\n  % 60 degree angle at B\n  \\pic[draw, angle radius=0.9cm, angle eccentricity=1.4, \"$60^\\circ$\"] {angle=C--B--A};\n\n  % Unknown height on the wall\n  \\node[left] at (0,4.33) {$h$};\n\n  % Vertex labels\n  \\node[above left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[below left] at (C) {$C$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

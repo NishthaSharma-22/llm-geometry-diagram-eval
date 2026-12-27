@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  \coordinate (A) at (1, 2);
+  \coordinate (B) at (7, 2);
+  \coordinate (C) at (4, 6);
+  \coordinate (M) at (4, 2);
+  \coordinate (T1A) at (2.5, 1.85);
+  \coordinate (T1B) at (2.5, 2.15);
+  \coordinate (T2A) at (5.5, 1.85);
+  \coordinate (T2B) at (5.5, 2.15);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \draw (T1A) -- (T1B);
+  \draw (T2A) -- (T2B);
+
+  \filldraw (A) circle (2pt) node[below left] {$A(1, 2)$};
+  \filldraw (B) circle (2pt) node[below right] {$B(7, 2)$};
+  \filldraw (C) circle (2pt) node[above] {$C(4, 6)$};
+  \filldraw (M) circle (2pt) node[below] {$M(?)$};
+
+  \path (A) -- (C) node[midway, above left] {$?$};
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+{
+  "problem": "G8.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (6,0);\n\\coordinate (B) at (3,5.196);\n\\coordinate (C) at (-3,5.196);\n\\coordinate (D) at (-6,0);\n\\coordinate (E) at (-3,-5.196);\n\\coordinate (F) at (3,-5.196);\n\n\\draw (O) circle (6);\n\\draw (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;\n\\draw (O) -- (A) node[midway, below] {$6$};\n\n\\fill (O) circle (0.06);\n\\node[below left] at (O) {$O$};\n\\node[right] at (A) {$A$};\n\\node[above right] at (B) {$B$};\n\\node[above left] at (C) {$C$};\n\\node[left] at (D) {$D$};\n\\node[below left] at (E) {$E$};\n\\node[below right] at (F) {$F$};\n\n\\node at (0,-5.6) {$?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

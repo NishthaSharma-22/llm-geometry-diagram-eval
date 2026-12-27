@@ -1,0 +1,17 @@
+{
+  "problem": "G8.4",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (2.5,0);\n  \\coordinate (B) at (0,2.5);\n  \\coordinate (Q) at (1.55,1.55);\n\n  \\fill[gray!30] (A) arc (0:90:2.5) -- cycle;\n\n  \\draw (O) circle (2.5);\n\n  \\draw (O) -- (A) node[midway, below] {$8$};\n  \\draw (O) -- (B) node[midway, left] {$8$};\n  \\draw[thick] (A) -- (B);\n\n  \\pic [draw, angle radius=0.35cm] {right angle = A--O--B};\n\n  \\fill (O) circle (1.5pt) node[below left] {$O$};\n  \\node[right] at (A) {$A$};\n  \\node[above] at (B) {$B$};\n\n  \\node at (Q) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

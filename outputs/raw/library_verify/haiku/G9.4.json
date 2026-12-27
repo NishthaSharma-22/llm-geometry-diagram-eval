@@ -1,0 +1,17 @@
+{
+  "problem": "G9.4",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.6]\n  % Light grid and axes for reference\n  \\draw[step=1cm, gray!25, very thin] (-3,-2) grid (5,6);\n  \\draw[->] (-3,0) -- (5.3,0) node[right] {$x$};\n  \\draw[->] (0,-2) -- (0,6.3) node[above] {$y$};\n\n  % Points\n  \\coordinate (A) at (-2,-1);\n  \\coordinate (B) at (4,-1);\n  \\coordinate (C) at (1,5);\n\n  % Triangle\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n\n  % Vertex labels with given coordinates\n  \\node[below left] at (A) {$A(-2,-1)$};\n  \\node[below right] at (B) {$B(4,-1)$};\n  \\node[above] at (C) {$C(1,5)$};\n\n  % Unknown side lengths marked with question marks\n  \\draw (A) -- (B) node[midway, below=2pt] {$?$};\n  \\draw (B) -- (C) node[midway, right=2pt] {$?$};\n  \\draw (C) -- (A) node[midway, left=2pt] {$?$};\n\n  % Dots at vertices\n  \\foreach \\p in {A,B,C} \\fill (\\p) circle (2pt);\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

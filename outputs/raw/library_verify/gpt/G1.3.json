@@ -1,0 +1,17 @@
+{
+  "problem": "G1.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (P) at (0,0);\n  \\coordinate (A) at (4,0);\n  \\coordinate (B) at (-2,3.4641);\n  \\coordinate (C) at (-3.0642,-2.5712);\n\n  \\draw (P) -- (A) node[right] {$A$};\n  \\draw (P) -- (B) node[above left] {$B$};\n  \\draw (P) -- (C) node[below left] {$C$};\n  \\fill (P) circle (1.2pt) node[below right] {$P$};\n\n  \\pic[draw, \"$120^\\circ$\", angle radius=10mm, angle eccentricity=1.5] {angle=A--P--B};\n  \\pic[draw, \"$100^\\circ$\", angle radius=10mm, angle eccentricity=1.5] {angle=B--P--C};\n  \\pic[draw, \"$x$\", angle radius=10mm, angle eccentricity=1.4] {angle=C--P--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.8]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (9.7,0);
+  \coordinate (T) at (9.7,6.8);
+
+  \draw (A) -- node[midway,below] {$40\,\mathrm{m}$} (B) -- (C);
+  \draw[thick] (C) -- node[midway,right] {$h$} (T);
+  \draw (A) -- (T) -- (B);
+
+  \pic[draw,"$35^\circ$",angle radius=10mm,angle eccentricity=1.65]
+    {angle=B--A--T};
+  \pic[draw,"$50^\circ$",angle radius=10mm,angle eccentricity=1.65]
+    {angle=C--B--T};
+  \pic[draw,angle radius=3mm] {right angle=T--C--B};
+
+  \fill (A) circle (1.5pt) node[below] {$A$};
+  \fill (B) circle (1.5pt) node[below] {$B$};
+  \fill (C) circle (1.5pt) node[below] {$C$};
+  \fill (T) circle (1.5pt) node[above] {$T$};
+\end{tikzpicture}

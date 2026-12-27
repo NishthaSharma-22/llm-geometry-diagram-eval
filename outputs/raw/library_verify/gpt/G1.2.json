@@ -1,0 +1,17 @@
+{
+  "problem": "G1.2",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (Lleft) at (-4,2);\n  \\coordinate (Lright) at (4,2);\n  \\coordinate (Mleft) at (-4,-2);\n  \\coordinate (Mright) at (4,-2);\n  \\coordinate (Ttop) at (1.584,3.4);\n  \\coordinate (Tbottom) at (-1.588,-3.4);\n  \\coordinate (P) at (-2.5,2);\n  \\coordinate (Q) at (2.5,2);\n  \\coordinate (R) at (-2.5,-2);\n  \\coordinate (S) at (2.5,-2);\n  \\coordinate (X) at (0.931,2);\n  \\coordinate (Y) at (-0.935,-2);\n  \\coordinate (LmarkStart) at (-3.6,2);\n  \\coordinate (LmarkEnd) at (-3.2,2);\n  \\coordinate (MmarkStart) at (-3.6,-2);\n  \\coordinate (MmarkEnd) at (-3.2,-2);\n\n  \\draw (Lleft) -- (Lright) node[right] {$l$};\n  \\draw (Mleft) -- (Mright) node[right] {$m$};\n  \\draw (Tbottom) -- (Ttop) node[above] {$t$};\n  \\draw[->] (LmarkStart) -- (LmarkEnd);\n  \\draw[->] (MmarkStart) -- (MmarkEnd);\n\n  \\pic[draw, angle radius=8mm, angle eccentricity=2.25,\n       \"$\\angle 1=65^\\circ$\"] {angle=P--X--Y};\n  \\pic[draw, angle radius=8mm, angle eccentricity=2.1,\n       \"$\\angle 2={?}$\"] {angle=S--Y--X};\n  \\pic[draw, double, angle radius=8mm, angle eccentricity=1.95,\n       \"$\\angle 3={?}$\"] {angle=X--Y--R};\n\n  \\fill (P) circle[radius=1.3pt] node[above] {$P$};\n  \\fill (Q) circle[radius=1.3pt] node[above] {$Q$};\n  \\fill (R) circle[radius=1.3pt] node[below] {$R$};\n  \\fill (S) circle[radius=1.3pt] node[below] {$S$};\n  \\fill (X) circle[radius=1.3pt] node[above left] {$X$};\n  \\fill (Y) circle[radius=1.3pt] node[below right] {$Y$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

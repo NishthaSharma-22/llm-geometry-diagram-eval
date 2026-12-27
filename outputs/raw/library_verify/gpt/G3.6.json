@@ -1,0 +1,17 @@
+{
+  "problem": "G3.6",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,6);\n  \\coordinate (B) at (-4,0);\n  \\coordinate (C) at (4,0);\n  \\coordinate (D) at (-2,3);\n  \\coordinate (E) at (2,3);\n  \\coordinate (P) at (0,2);\n  \\coordinate (T1) at (-1.15,4.6);\n  \\coordinate (T2) at (-0.85,4.4);\n  \\coordinate (T3) at (0.85,4.4);\n  \\coordinate (T4) at (1.15,4.6);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (B) -- node[pos=0.33,below,sloped] {$2x+3$} (E);\n  \\draw (C) -- node[pos=0.33,below,sloped] {$4x-5$} (D);\n  \\draw (T1) -- (T2) (T3) -- (T4);\n\n  \\fill (P) circle[radius=1.2pt];\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[left] at (D) {$D$};\n  \\node[right] at (E) {$E$};\n  \\node[below] at (P) {$P$};\n  \\node[below,yshift=-3pt] at (B -| A) {$AB=AC$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

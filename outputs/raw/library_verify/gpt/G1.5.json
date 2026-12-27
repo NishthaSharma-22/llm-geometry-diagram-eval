@@ -1,0 +1,17 @@
+{
+  "problem": "G1.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (-1.8,3);\n\\coordinate (B) at (4,3);\n\\coordinate (C) at (-1.8,0);\n\\coordinate (D) at (4,0);\n\\coordinate (E) at (0,3);\n\\coordinate (F) at (1.092,0);\n\\coordinate (G) at (2.142,1.5);\n\\coordinate (P) at (-0.9,3);\n\\coordinate (Pup) at (-1.08,3.09);\n\\coordinate (Pdown) at (-1.08,2.91);\n\\coordinate (Q) at (-0.9,0);\n\\coordinate (Qup) at (-1.08,0.09);\n\\coordinate (Qdown) at (-1.08,-0.09);\n\n\\draw (A) -- (B) (C) -- (D) (E) -- (F) (E) -- (G) -- (F);\n\\draw (Pup) -- (P) -- (Pdown) (Qup) -- (Q) -- (Qdown);\n\n\\pic[draw, angle radius=10mm, angle eccentricity=1.28, \"$70^\\circ$\"] {angle=F--E--B};\n\\pic[draw, angle radius=5mm, angle eccentricity=1.62, \"$y$\"] {angle=F--E--G};\n\\pic[draw, angle radius=5mm] {angle=G--E--B};\n\n\\pic[draw, angle radius=10mm, angle eccentricity=1.24, \"$x$\"] {angle=D--F--E};\n\\pic[draw, angle radius=4mm] {angle=D--F--G};\n\\pic[draw, angle radius=5mm] {angle=D--F--G};\n\\pic[draw, angle radius=4mm] {angle=G--F--E};\n\\pic[draw, angle radius=5mm] {angle=G--F--E};\n\n\\pic[draw, angle radius=5mm, angle eccentricity=1.45, \"$z$\"] {angle=E--G--F};\n\n\\node[above] at (A) {$A$};\n\\node[above] at (B) {$B$};\n\\node[below] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\fill (E) circle (1.3pt) node[above] {$E$};\n\\fill (F) circle (1.3pt) node[below] {$F$};\n\\fill (G) circle (1.3pt) node[right] {$G$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

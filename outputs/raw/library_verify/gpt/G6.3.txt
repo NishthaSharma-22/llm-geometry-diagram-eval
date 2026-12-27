@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3,0);
+  \coordinate (C) at (3.927,2.853);
+  \coordinate (D) at (1.5,4.617);
+  \coordinate (E) at (-0.927,2.853);
+  \coordinate (F) at (4.8,0);
+  \coordinate (O) at (1.5,2.1);
+
+  \draw (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+  \draw (B) -- (F);
+  \pic[draw, "$x$", angle radius=8mm, angle eccentricity=1.45]
+    {angle=C--B--A};
+  \pic[draw, "$y$", angle radius=8mm, angle eccentricity=1.45]
+    {angle=F--B--C};
+
+  \fill (F) circle[radius=1.2pt];
+  \node[below left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[left] at (E) {$E$};
+  \node[below] at (F) {$F$};
+  \node at (O) {Regular pentagon};
+\end{tikzpicture}

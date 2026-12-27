@@ -1,0 +1,22 @@
+```latex
+\begin{tikzpicture}[thick, scale=1]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (5,0);
+  \coordinate (C) at (3.49,3.74);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.4] at (A) {angle=B--A--C};
+  \node at (0.95,0.35) {$47^\circ$};
+
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.4] at (B) {angle=C--B--A};
+  \node at (4.0,0.35) {$68^\circ$};
+
+  \pic[draw, angle radius=0.9cm, angle eccentricity=1.4] at (C) {angle=A--C--B};
+  \node at (3.49,2.85) {$?$};
+\end{tikzpicture}
+```

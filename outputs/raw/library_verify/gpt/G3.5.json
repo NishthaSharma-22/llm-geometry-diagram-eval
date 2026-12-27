@@ -1,0 +1,27 @@
+{
+  "problem": "G3.5",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 856,
+  "completion_tokens": 615,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,4);\n  \\coordinate (B) at (-3,0);\n  \\coordinate (C) at (3,0);\n  \\coordinate (D) at (0,0);\n  \\coordinate (E) at (-1.62,2.09);\n  \\coordinate (F) at (-1.38,1.91);\n  \\coordinate (G) at (1.38,1.91);\n  \\coordinate (H) at (1.62,2.09);\n  \\coordinate (I) at (-1.58,-0.12);\n  \\coordinate (J) at (-1.58,0.12);\n  \\coordinate (K) at (-1.42,-0.12);\n  \\coordinate (L) at (-1.42,0.12);\n  \\coordinate (M) at (1.42,-0.12);\n  \\coordinate (N) at (1.42,0.12);\n  \\coordinate (P) at (1.58,-0.12);\n  \\coordinate (Q) at (1.58,0.12);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (A) -- (D);\n  \\draw (E) -- (F) (G) -- (H);\n  \\draw (I) -- (J) (K) -- (L) (M) -- (N) (P) -- (Q);\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  \\pic[draw, angle radius=0.75cm, angle eccentricity=2.4,\n       pic text options={anchor=east}, \"$(3x+4)^\\circ$\"] {angle=B--A--D};\n  \\pic[draw, angle radius=0.95cm, angle eccentricity=1.9,\n       pic text options={anchor=west}, \"$(5x-12)^\\circ$\"] {angle=D--A--C};\n  \\pic[draw, angle radius=0.48cm, angle eccentricity=1.5,\n       \"$?$\"] {angle=D--B--A};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle BAD should be consistent with the other information given in the problem, but in your diagram it is 36.9 degrees",
+        "angle CAD should be consistent with the other information given in the problem, but in your diagram it is 36.9 degrees",
+        "angle ABC should be consistent with the other information given in the problem, but in your diagram it is 53.1 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,5);\n  \\coordinate (B) at (-2.65854716,0);\n  \\coordinate (C) at (2.65854716,0);\n  \\coordinate (D) at (0,0);\n  \\coordinate (E) at (-1.46,2.57);\n  \\coordinate (F) at (-1.19854716,2.43);\n  \\coordinate (G) at (1.19854716,2.43);\n  \\coordinate (H) at (1.46,2.57);\n  \\coordinate (I) at (-1.40927358,-0.12);\n  \\coordinate (J) at (-1.40927358,0.12);\n  \\coordinate (K) at (-1.24927358,-0.12);\n  \\coordinate (L) at (-1.24927358,0.12);\n  \\coordinate (M) at (1.24927358,-0.12);\n  \\coordinate (N) at (1.24927358,0.12);\n  \\coordinate (P) at (1.40927358,-0.12);\n  \\coordinate (Q) at (1.40927358,0.12);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (A) -- (D);\n  \\draw (E) -- (F) (G) -- (H);\n  \\draw (I) -- (J) (K) -- (L) (M) -- (N) (P) -- (Q);\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  \\pic[draw, angle radius=0.8cm, angle eccentricity=1.9,\n       pic text options={anchor=east}, \"$(3x+4)^\\circ$\"] {angle=B--A--D};\n  \\pic[draw, angle radius=0.8cm, angle eccentricity=1.9,\n       pic text options={anchor=west}, \"$(5x-12)^\\circ$\"] {angle=D--A--C};\n  \\pic[draw, angle radius=0.5cm, angle eccentricity=1.55,\n       \"$?$\"] {angle=C--B--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 856,
+      "completion_tokens": 615
+    }
+  ]
+}

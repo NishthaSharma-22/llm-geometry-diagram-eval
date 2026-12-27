@@ -1,0 +1,26 @@
+{
+  "problem": "G3.3",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 944,
+  "completion_tokens": 1173,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.3, thick]\n  % Triangle ABC\n  \\coordinate (A) at (0,5);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (12,0);\n  % Triangle DEF\n  \\coordinate (D) at (16,5);\n  \\coordinate (E) at (16,0);\n  \\coordinate (F) at (27,0);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (D) -- (E) -- (F) -- cycle;\n\n  % Right angle marks\n  \\pic[draw, angle radius=0.6cm] {right angle=A--B--C};\n  \\pic[draw, angle radius=0.6cm] {right angle=D--E--F};\n\n  % Vertex labels\n  \\node[above left] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\n  % Given lengths\n  \\node[left] at (0,2.5) {$5$};\n  \\node[above right] at (6,2.5) {$13$};\n  \\node[left] at (16,2.5) {$5$};\n  \\node[above right] at (21.5,2.5) {$13$};\n\n  % Unknown length\n  \\node[below] at (21.5,0) {$EF=\\,?$};\n\\end{tikzpicture}\n```",
+      "feedback": [
+        "length DE divided by length DF should be 0.384615, but in your diagram it is 0.41",
+        "length AC divided by length DF should be 1, but in your diagram it is 1.08"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.3, thick]\n  % Triangle ABC\n  \\coordinate (A) at (0,5);\n  \\coordinate (B) at (0,0);\n  \\coordinate (C) at (12,0);\n  % Triangle DEF\n  \\coordinate (D) at (16,5);\n  \\coordinate (E) at (16,0);\n  \\coordinate (F) at (28,0);\n\n  \\draw (A) -- (B) -- (C) -- cycle;\n  \\draw (D) -- (E) -- (F) -- cycle;\n\n  % Right angle marks\n  \\pic[draw, angle radius=0.6cm] {right angle=A--B--C};\n  \\pic[draw, angle radius=0.6cm] {right angle=D--E--F};\n\n  % Vertex labels\n  \\node[above left] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\n  % Given lengths\n  \\node[left] at (0,2.5) {$5$};\n  \\node[above right] at (6,2.5) {$13$};\n  \\node[left] at (16,2.5) {$5$};\n  \\node[above right] at (22,2.5) {$13$};\n\n  % Unknown length\n  \\node[below] at (22,0) {$EF=\\,?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 944,
+      "completion_tokens": 1173
+    }
+  ]
+}

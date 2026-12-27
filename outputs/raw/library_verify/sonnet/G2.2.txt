@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+\coordinate (B) at (0,0);
+\coordinate (C) at (5,0);
+\coordinate (D) at (7.5,0);
+\coordinate (A) at (3.175,6.809);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thick] (C) -- (D);
+
+\draw pic["$40^\circ$", draw, angle radius=1.2cm, angle eccentricity=1.5] {angle=B--A--C};
+\draw pic["$65^\circ$", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=C--B--A};
+\draw pic["$?$", draw, angle radius=0.8cm, angle eccentricity=1.5] {angle=D--C--A};
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[below right] at (D) {$D$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+{
+  "problem": "G1.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 758,
+  "completion_tokens": 447,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (-3.6,0);\n  \\coordinate (B) at (3.6,0);\n  \\coordinate (C) at (-1.25,3);\n  \\coordinate (D) at (1.25,-3);\n  \\coordinate (E) at (2,3);\n\n  \\draw[<->] (A) -- (B);\n  \\draw[<->] (C) -- (D);\n  \\draw[->] (O) -- (E);\n\n  \\node[below] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[above] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n  \\node[above] at (E) {$E$};\n  \\node[below left] at (O) {$O$};\n\n  \\pic[draw,double,angle radius=7mm] {angle=B--O--E};\n  \\pic[draw,double,angle radius=7mm] {angle=E--O--C};\n  \\pic[draw,angle radius=13mm,angle eccentricity=1.35,\n       \"$(3x+40)^\\circ$\"] {angle=B--O--C};\n  \\pic[draw,angle radius=13mm,angle eccentricity=1.35,\n       \"$(5x-20)^\\circ$\"] {angle=C--O--A};\n  \\pic[draw,dashed,angle radius=25mm,angle eccentricity=1.12,\n       \"$?$\"] {angle=E--O--A};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle AOC should be consistent with the other information given in the problem, but in your diagram it is 67.4 degrees",
+        "angle BOC should be consistent with the other information given in the problem, but in your diagram it is 112.6 degrees",
+        "angle BOE should be consistent with the other information given in the problem, but in your diagram it is 56.3 degrees",
+        "angle EOC should be consistent with the other information given in the problem, but in your diagram it is 56.3 degrees",
+        "angle AOE should be consistent with the other information given in the problem, but in your diagram it is 123.7 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (-3.8,0);\n  \\coordinate (B) at (3.8,0);\n  \\coordinate (C) at (-0.694593,3.939231);\n  \\coordinate (D) at (0.694593,-3.939231);\n  \\coordinate (E) at (2.571150,3.064178);\n\n  \\draw[<->] (A) -- (B);\n  \\draw[<->] (C) -- (D);\n  \\draw[->] (O) -- (E);\n\n  \\node[below] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[above] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n  \\node[above right] at (E) {$E$};\n  \\node[below left] at (O) {$O$};\n\n  \\pic[draw,double,angle radius=7mm] {angle=B--O--E};\n  \\pic[draw,double,angle radius=7mm] {angle=E--O--C};\n  \\pic[draw,angle radius=14mm,angle eccentricity=1.4,\n       \"$(3x+40)^\\circ$\"] {angle=B--O--C};\n  \\pic[draw,angle radius=14mm,angle eccentricity=1.4,\n       \"$(5x-20)^\\circ$\"] {angle=C--O--A};\n  \\pic[draw,dashed,angle radius=27mm,angle eccentricity=1.13,\n       \"$?$\"] {angle=E--O--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 758,
+      "completion_tokens": 447
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G4.3",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.85]\n\\coordinate (P) at (0,1.5);\n\\coordinate (Q) at (0,0);\n\\coordinate (R) at (1,0);\n\\coordinate (S) at (2.5,7.5);\n\\coordinate (T) at (2.5,0);\n\\coordinate (U) at (7.5,0);\n\n\\draw (Q) -- (U);\n\\draw[thick] (Q) -- node[left=5pt] {$6\\,\\mathrm{ft}$} (P);\n\\draw[thick] (T) -- node[left=5pt] {$h$} (S);\n\\draw (P) -- node[midway,sloped] {$\\triangleright$} (R);\n\\draw (S) -- node[midway,sloped] {$\\triangleright$} (U);\n\n\\pic[draw,angle radius=3mm] {right angle=R--Q--P};\n\\pic[draw,angle radius=3mm] {right angle=U--T--S};\n\n\\path (Q) -- node[below=13pt] {$4\\,\\mathrm{ft}$} (R);\n\\path (T) -- node[below=13pt] {$20\\,\\mathrm{ft}$} (U);\n\n\\node[above] at (P) {$P$};\n\\node[below] at (Q) {$Q$};\n\\node[below] at (R) {$R$};\n\\node[above] at (S) {$S$};\n\\node[below] at (T) {$T$};\n\\node[below] at (U) {$U$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

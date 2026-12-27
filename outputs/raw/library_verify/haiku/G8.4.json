@@ -1,0 +1,17 @@
+{
+  "problem": "G8.4",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}\n  \\coordinate (O) at (0,0);\n  \\coordinate (A) at (8,0);\n  \\coordinate (B) at (0,8);\n\n  \\fill[gray!40] (A) arc (0:90:8) -- cycle;\n\n  \\draw (O) circle (8);\n  \\draw (A) -- (B);\n  \\draw (O) -- node[below] {$8$} (A);\n  \\draw (O) -- node[left] {$8$} (B);\n\n  \\pic[draw, angle radius=1cm, \"$90^\\circ$\"] {angle=A--O--B};\n\n  \\node[below left] at (O) {$O$};\n  \\node[below right] at (A) {$A$};\n  \\node[above left] at (B) {$B$};\n  \\node at (3.2,3.2) {$?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

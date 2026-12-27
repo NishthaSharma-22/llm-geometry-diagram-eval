@@ -1,0 +1,17 @@
+{
+  "problem": "G4.1",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.8]\n\\coordinate (A) at (3,6);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (7.5,0);\n\\coordinate (D) at (1,2);\n\\coordinate (E) at (6,2);\n\n\\draw[thick] (A)--(B)--(C)--cycle;\n\\draw[thick] (D)--(E);\n\n% parallel marks\n\\node[sloped,font=\\scriptsize] at ($(D)!0.5!(E)$) {$>$};\n\\node[sloped,font=\\scriptsize] at ($(B)!0.5!(C)$) {$>$};\n\n\\fill (A) circle (1.5pt);\n\\fill (B) circle (1.5pt);\n\\fill (C) circle (1.5pt);\n\\fill (D) circle (1.5pt);\n\\fill (E) circle (1.5pt);\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[left] at (D) {$D$};\n\\node[right] at (E) {$E$};\n\n% lengths\n\\node[left] at ($(A)!0.5!(D)$) {$4$};\n\\node[left] at ($(D)!0.5!(B)$) {$2$};\n\\node[above] at ($(D)!0.5!(E)$) {$5$};\n\\node[below] at ($(B)!0.5!(C)$) {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G9.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.5, every node/.style={font=\\small}]\n  \\draw[step=1, gray!25, thin] (-1,-1) grid (9,7);\n  \\draw[->] (-1,0) -- (9.3,0) node[right] {$x$};\n  \\draw[->] (0,-1) -- (0,7.3) node[above] {$y$};\n\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (6,2);\n  \\coordinate (C) at (8,6);\n  \\coordinate (D) at (2,4);\n\n  \\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n\n  \\fill (A) circle (2pt) node[below left] {$A(0,0)$};\n  \\fill (B) circle (2pt) node[below right] {$B(6,2)$};\n  \\fill (C) circle (2pt) node[above right] {$C(8,6)$};\n  \\fill (D) circle (2pt) node[above left] {$D(?)$};\n\n  \\node at (4,2.6) {Area $=\\,?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

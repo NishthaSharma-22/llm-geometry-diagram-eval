@@ -1,0 +1,17 @@
+{
+  "problem": "G1.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1]\n\\coordinate (O) at (0,0);\n\\coordinate (A) at (3,0);\n\\coordinate (B) at (1.32,2.70);\n\\coordinate (C) at (-2.95,0.52);\n\\coordinate (D) at (-0.93,-2.85);\n\n\\draw[thick] (O) -- (A);\n\\draw[thick] (O) -- (B);\n\\draw[thick] (O) -- (C);\n\\draw[thick] (O) -- (D);\n\n\\fill (O) circle (1.5pt);\n\\node[right] at (A) {A};\n\\node[above right] at (B) {B};\n\\node[left] at (C) {C};\n\\node[below] at (D) {D};\n\\node[below left] at (O) {O};\n\n\\pic[draw, angle radius=0.9cm, \"$2x^\\circ$\", angle eccentricity=1.5] {angle=A--O--B};\n\\pic[draw, angle radius=0.7cm, \"$(3x+10)^\\circ$\", angle eccentricity=1.9] {angle=B--O--C};\n\\pic[draw, angle radius=0.8cm, \"$(x+50)^\\circ$\", angle eccentricity=1.9] {angle=C--O--D};\n\\pic[draw, angle radius=0.8cm, \"$(4x-20)^\\circ$\", angle eccentricity=1.8] {angle=D--O--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (5.094,3.007);
+\coordinate (D) at (3.102,5.381);
+\coordinate (E) at (-0.394,2.235);
+
+\draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[left] at (E) {$E$};
+
+\pic[draw, angle radius=7mm, angle eccentricity=1.65, "$100^\circ$"] {angle=B--A--E};
+\pic[draw, angle radius=7mm, angle eccentricity=1.65, "$110^\circ$"] {angle=C--B--A};
+\pic[draw, angle radius=7mm, angle eccentricity=1.65, "$120^\circ$"] {angle=D--C--B};
+\pic[draw, angle radius=7mm, angle eccentricity=1.65, "$2x^\circ$"] {angle=E--D--C};
+\pic[draw, angle radius=7mm, angle eccentricity=2.1, "$(3x-10)^\circ$"] {angle=A--E--D};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+{
+  "problem": "G3.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 1103,
+  "completion_tokens": 1367,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=1.1]\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (6,0);\n\\coordinate (D) at (3,0);\n\\coordinate (A) at (3,4);\n\\coordinate (L1) at (0.6,3.5);\n\\coordinate (L2) at (5.4,3.5);\n\\coordinate (P1) at (2.62,2.86);\n\\coordinate (P2) at (3.38,2.86);\n\n\\draw[thick] (A) -- (B) -- (C) -- cycle;\n\\draw[thick] (A) -- (D);\n\n% tick marks AB = AC\n\\draw (1.38,2.09) -- (1.62,1.91);\n\\draw (4.38,1.91) -- (4.62,2.09);\n% tick marks BD = DC\n\\draw (1.5,-0.1) -- (1.5,0.1);\n\\draw (4.5,-0.1) -- (4.5,0.1);\n\n% angle marks\n\\pic[draw, angle radius=1.2cm] {angle=D--A--B};\n\\pic[draw, angle radius=1.2cm] {angle=C--A--D};\n\\pic[draw, angle radius=0.8cm, \"$?$\", angle eccentricity=1.5] {angle=D--B--A};\n\n\\node at (L1) {$(3x+4)^\\circ$};\n\\node at (L2) {$(5x-12)^\\circ$};\n\\draw[->] (1.5,3.35) -- (P1);\n\\draw[->] (4.5,3.35) -- (P2);\n\n% labels\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\end{tikzpicture}",
+      "feedback": [
+        "angle BAD should be consistent with the other information given in the problem, but in your diagram it is 36.9 degrees",
+        "angle CAD should be consistent with the other information given in the problem, but in your diagram it is 36.9 degrees",
+        "angle ABC should be consistent with the other information given in the problem, but in your diagram it is 53.1 degrees"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}[scale=1.1]\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (6,0);\n\\coordinate (D) at (3,0);\n\\coordinate (A) at (3,5.64);\n\\coordinate (L1) at (0.6,4.8);\n\\coordinate (L2) at (5.4,4.8);\n\\coordinate (P1) at (2.55,3.4);\n\\coordinate (P2) at (3.45,3.4);\n\n\\draw[thick] (A) -- (B) -- (C) -- cycle;\n\\draw[thick] (A) -- (D);\n\n% tick marks AB = AC\n\\draw (1.37,2.89) -- (1.63,2.75);\n\\draw (4.37,2.75) -- (4.63,2.89);\n% tick marks BD = DC\n\\draw (1.5,-0.1) -- (1.5,0.1);\n\\draw (4.5,-0.1) -- (4.5,0.1);\n\n% angle marks\n\\pic[draw, angle radius=1.5cm] {angle=D--A--B};\n\\pic[draw, angle radius=1.5cm] {angle=C--A--D};\n\\pic[draw, angle radius=0.8cm, \"$?$\", angle eccentricity=1.5] {angle=D--B--A};\n\n\\node at (L1) {$(3x+4)^\\circ$};\n\\node at (L2) {$(5x-12)^\\circ$};\n\\draw[->] (1.5,4.5) -- (P1);\n\\draw[->] (4.5,4.5) -- (P2);\n\n% labels\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 1103,
+      "completion_tokens": 1367
+    }
+  ]
+}

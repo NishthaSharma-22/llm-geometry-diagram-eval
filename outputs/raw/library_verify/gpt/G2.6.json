@@ -1,0 +1,17 @@
+{
+  "problem": "G2.6",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (0,3);\n\\coordinate (B) at (4,0);\n\\coordinate (C) at (0,0);\n\\draw (A) -- (B) -- node[midway,below] {$8$} (C) -- node[midway,left] {$6$} (A);\n\\pic[draw,angle radius=5mm] {right angle=B--C--A};\n\\node[above] at (A) {$A$};\n\\node[right] at (B) {$B$};\n\\node[below left] at (C) {$C$};\n\\node[anchor=west] at (3,2.5) {Circumradius: \\(R=?\\)};\n\\node[anchor=west] at (3,1.9) {Inradius: \\(r=?\\)};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

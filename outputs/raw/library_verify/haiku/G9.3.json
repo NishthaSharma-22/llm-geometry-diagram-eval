@@ -1,0 +1,17 @@
+{
+  "problem": "G9.3",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```latex\n\\begin{tikzpicture}[scale=0.4, thick]\n  % Axes and light grid\n  \\draw[step=2, gray!25, very thin] (-3,-1) grid (7,12);\n  \\draw[->] (-3,0) -- (7,0) node[right] {$x$};\n  \\draw[->] (0,-1) -- (0,12) node[above] {$y$};\n\n  % Points\n  \\coordinate (P) at (1,2);\n  \\coordinate (Q) at (5,10);\n  \\coordinate (A) at (-1,3);\n  \\coordinate (B) at (3,1);\n\n  % Given line through P and Q\n  \\draw[blue!70!black] ($(P)!-0.3!(Q)$) -- ($(Q)!1.2!(P)$) node[above left] {$PQ$};\n\n  % Unknown perpendicular line (slope to be found)\n  \\draw[dashed, red!70!black] ($(A)!-0.3!(B)$) -- ($(B)!1.4!(A)$) node[below right] {$\\ell$: slope $= ?$};\n\n  % Right angle mark at P\n  \\draw pic[draw, angle radius=0.6cm] {right angle=Q--P--B};\n\n  % Mark given points\n  \\fill (P) circle (4pt) node[below left] {$P(1,2)$};\n  \\fill (Q) circle (4pt) node[above right] {$Q(5,10)$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

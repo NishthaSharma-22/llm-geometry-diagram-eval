@@ -1,0 +1,17 @@
+{
+  "problem": "G6.5",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.6]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (14,0);\n\\coordinate (C) at (11,4);\n\\coordinate (D) at (3,4);\n\\coordinate (H) at (3,0);\n\n\\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n\\draw[dashed] (D) -- (H);\n\\draw (H) ++(0.4,0) |- ++(-0.4,0.4);\n\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[above right] at (C) {$C$};\n\\node[above left] at (D) {$D$};\n\n\\node[below] at (7,0) {$14$};\n\\node[above] at (7,4) {$8$};\n\\node[left] at (1.5,2) {$5$};\n\\node[right] at (12.5,2) {$5$};\n\\node[right] at (3,2) {$h=?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

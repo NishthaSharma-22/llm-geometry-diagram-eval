@@ -1,0 +1,17 @@
+{
+  "problem": "G5.6",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (C) at (0,0);\n\\coordinate (W) at (0,6);\n\\coordinate (B) at (8.57,0);\n\\coordinate (A) at (16.48,0);\n\\coordinate (H) at (18,6);\n\\coordinate (S) at (18,0);\n\\coordinate (Q1) at (8.57,-0.8);\n\\coordinate (Q2) at (16.48,-0.8);\n\n\\draw[thick] (C) -- (S);\n\\draw[thick] (C) -- (W);\n\\draw[dashed] (W) -- (H);\n\\draw (W) -- (A);\n\\draw (W) -- (B);\n\n\\draw (0,0.4) -- (0.4,0.4) -- (0.4,0);\n\n\\draw pic[draw, \"$20^\\circ$\", angle radius=3.2cm, angle eccentricity=1.25] {angle = A--W--H};\n\\draw pic[draw, \"$35^\\circ$\", angle radius=2cm, angle eccentricity=1.3] {angle = B--W--H};\n\n\\fill (W) circle (2pt) node[above left] {$W$};\n\\fill (C) circle (2pt) node[below left] {$C$};\n\\fill (B) circle (2pt) node[above right] {$B$};\n\\fill (A) circle (2pt) node[above right] {$A$};\n\n\\draw[<->] (-0.8,0) -- (-0.8,6) node[midway, left] {$60$ m};\n\n\\draw[<->] (Q1) -- (Q2) node[midway, below] {$?$};\n\\draw[dotted] (B) -- (Q1);\n\\draw[dotted] (A) -- (Q2);\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

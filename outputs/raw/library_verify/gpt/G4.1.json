@@ -1,0 +1,17 @@
+{
+  "problem": "G4.1",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n\\coordinate (A) at (3,4.5);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (7.5,0);\n\\coordinate (D) at (1,1.5);\n\\coordinate (E) at (6,1.5);\n\\coordinate (P) at (4.1,1.6);\n\\coordinate (Q) at (4.25,1.5);\n\\coordinate (R) at (4.1,1.4);\n\\coordinate (S) at (4.1,0.1);\n\\coordinate (T) at (4.25,0);\n\\coordinate (U) at (4.1,-0.1);\n\n\\draw (A) -- node[left] {$4$} (D) -- node[left] {$2$} (B)\n  -- node[below] {$x$} (C) -- (E) -- (A);\n\\draw (D) -- node[above] {$5$} (E);\n\\draw (P) -- (Q) -- (R);\n\\draw (S) -- (T) -- (U);\n\n\\node[above] at (A) {$A$};\n\\node[below left] at (B) {$B$};\n\\node[below right] at (C) {$C$};\n\\node[left] at (D) {$D$};\n\\node[right] at (E) {$E$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

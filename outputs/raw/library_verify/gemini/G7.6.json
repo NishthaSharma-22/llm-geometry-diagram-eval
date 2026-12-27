@@ -1,0 +1,17 @@
+{
+  "problem": "G7.6",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0, 0);\n  \\coordinate (P) at (-4.73, 0);\n  \\coordinate (A) at (-0.85, 1.81);\n  \\coordinate (B) at (-0.85, -1.81);\n\n  \\draw (O) circle [radius=2];\n\n  \\draw (P) -- (A) -- (O) -- (B) -- cycle;\n  \\draw (A) -- (B);\n\n  \\fill (O) circle (1.5pt) node[right] {$O$};\n  \\fill (P) circle (1.5pt) node[left] {$P$};\n  \\fill (A) circle (1.5pt) node[above] {$A$};\n  \\fill (B) circle (1.5pt) node[below] {$B$};\n\n  \\pic [draw, angle radius=1.2cm, angle eccentricity=1.3, \"$50^\\circ$\"] {angle=B--P--A};\n  \\pic [draw, angle radius=0.6cm, angle eccentricity=1.5, \"?\"] {angle=A--O--B};\n  \\pic [draw, angle radius=0.8cm, angle eccentricity=1.5, \"?\"] {angle=B--A--O};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+```latex
+\begin{tikzpicture}[thick, scale=0.5]
+  % Points
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (14,0);
+  \coordinate (C) at (11,4);
+  \coordinate (D) at (3,4);
+  \coordinate (E) at (3,0);
+
+  % Trapezoid
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % Height (dashed) with foot E
+  \draw[dashed] (D) -- (E);
+  \draw pic[draw, angle radius=0.4cm] {right angle=A--E--D};
+
+  % Labels for vertices
+  \node[below left]  at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left]  at (D) {$D$};
+  \node[below] at (E) {$E$};
+
+  % Given lengths
+  \node[below] at (7,0) {$14$};
+  \node[above] at (7,4) {$8$};
+  \node[above left, xshift=-2pt] at ($(A)!0.5!(D)$) {$5$};
+  \node[above right, xshift=2pt] at ($(B)!0.5!(C)$) {$5$};
+
+  % Unknown height
+  \node[left] at ($(D)!0.5!(E)$) {$h$};
+\end{tikzpicture}
+```

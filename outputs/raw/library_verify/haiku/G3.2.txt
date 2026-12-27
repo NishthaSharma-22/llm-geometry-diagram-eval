@@ -1,0 +1,37 @@
+```latex
+\begin{tikzpicture}[scale=1, thick, >=stealth]
+  % Triangle PQR
+  \coordinate (P) at (0,0);
+  \coordinate (Q) at (4,0);
+  \coordinate (R) at (2.37,2.82);
+
+  % Triangle XYZ
+  \coordinate (X) at (7,0);
+  \coordinate (Y) at (11,0);
+  \coordinate (Z) at (9.37,2.82);
+
+  \draw (P) -- (Q) -- (R) -- cycle;
+  \draw (X) -- (Y) -- (Z) -- cycle;
+
+  % Vertex labels
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  \node[above] at (R) {$R$};
+  \node[below left] at (X) {$X$};
+  \node[below right] at (Y) {$Y$};
+  \node[above] at (Z) {$Z$};
+
+  % Given angles
+  \pic [draw, angle radius=0.8cm, "$50^\circ$"] {angle=Q--P--R};
+  \pic [draw, angle radius=0.8cm, "$60^\circ$"] {angle=R--Q--P};
+  \pic [draw, angle radius=0.8cm, "$50^\circ$"] {angle=Y--X--Z};
+  \pic [draw, angle radius=0.8cm, "$60^\circ$"] {angle=Z--Y--X};
+
+  % Unknown angle
+  \pic [draw, angle radius=0.8cm, "$?$"] {angle=X--Z--Y};
+
+  % Given side lengths
+  \node[below] at (2,0) {$8$};
+  \node[below] at (9,0) {$8$};
+\end{tikzpicture}
+```

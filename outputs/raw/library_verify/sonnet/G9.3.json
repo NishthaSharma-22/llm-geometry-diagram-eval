@@ -1,0 +1,17 @@
+{
+  "problem": "G9.3",
+  "model": "anthropic/claude-sonnet-5.5",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[>=stealth]\n\\coordinate (O) at (0,0);\n\\coordinate (XL) at (-0.5,0);\n\\coordinate (XR) at (6.5,0);\n\\coordinate (YB) at (0,-0.5);\n\\coordinate (YT) at (0,11.5);\n\\coordinate (P) at (1,2);\n\\coordinate (Q) at (5,10);\n\\coordinate (A) at (0.1,0.2);\n\\coordinate (B) at (5.4,10.8);\n\n\\draw[->] (XL) -- (XR) node[right] {$x$};\n\\draw[->] (YB) -- (YT) node[above] {$y$};\n\\node[below left] at (O) {$O$};\n\n\\draw[thick] (A) -- (B) node[above left] {$PQ$};\n\n\\fill (P) circle (2pt) node[below right] {$P(1,2)$};\n\\fill (Q) circle (2pt) node[below right] {$Q(5,10)$};\n\n\\node at (3,6.8) [right] {slope $=\\,?$};\n\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G4.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.65]\n\\coordinate (A) at (0,0);\n\\coordinate (B) at (13,0);\n\\coordinate (C) at (4,6);\n\\coordinate (D) at (4,0);\n\n\\draw (A) -- node[below] {$4$} (D) -- node[below] {$9$} (B)\n  -- (C) -- node[above left] {$y$} (A);\n\\draw (C) -- node[right] {$x$} (D);\n\n\\pic[draw, angle radius=4mm] {right angle=A--C--B};\n\\pic[draw, angle radius=4mm] {right angle=B--D--C};\n\n\\node[below left] at (A) {$A$};\n\\node[below right] at (B) {$B$};\n\\node[above] at (C) {$C$};\n\\node[below] at (D) {$D$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

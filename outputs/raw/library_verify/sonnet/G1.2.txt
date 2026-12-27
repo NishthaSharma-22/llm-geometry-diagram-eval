@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (P) at (0,3);
+\coordinate (Q) at (7,3);
+\coordinate (X) at (4,3);
+\coordinate (R) at (-1,0);
+\coordinate (S) at (6,0);
+\coordinate (Y) at (2.6,0);
+\coordinate (T1) at (4.47,4);
+\coordinate (T2) at (2.13,-1);
+\coordinate (L) at (7.4,3);
+\coordinate (M) at (6.4,0);
+
+\draw (P)--(Q);
+\draw (R)--(S);
+\draw (T1)--(T2);
+
+% parallel marks
+\draw[->] (1.2,3)--(1.5,3);
+\draw[->] (0.2,0)--(0.5,0);
+
+\fill (P) circle (1.5pt) node[above left] {$P$};
+\fill (Q) circle (1.5pt) node[above right] {$Q$};
+\fill (X) circle (1.5pt) node[above right] {$X$};
+\fill (R) circle (1.5pt) node[below left] {$R$};
+\fill (S) circle (1.5pt) node[below right] {$S$};
+\fill (Y) circle (1.5pt) node[below right] {$Y$};
+
+\node[right] at (L) {$l$};
+\node[right] at (M) {$m$};
+\node[above] at (T1) {$t$};
+
+\pic[draw, angle radius=0.8cm, "$65^\circ$", angle eccentricity=1.6] {angle=P--X--Y};
+\pic[draw, angle radius=0.6cm, "$\angle 2=?$", angle eccentricity=2.1] {angle=S--Y--X};
+\pic[draw, angle radius=0.6cm, "$\angle 3=?$", angle eccentricity=2.0] {angle=X--Y--R};
+
+\node at (2.4,2.3) {$\angle 1$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (O) at (1.5,0);
+  \coordinate (A) at (-1.8,0);
+  \coordinate (B) at (4.8,0);
+  \coordinate (C) at (1.44,3.29945);
+  \coordinate (D) at (-0.96,-2.19964);
+  \coordinate (P) at (0,0);
+
+  \draw (O) circle[radius=3.3];
+  \draw (A) -- node[midway,above] {$x$} (P)
+            -- node[midway,above] {$x+5$} (B);
+  \draw (C) -- node[midway,left] {$6$} (P)
+            -- node[midway,right] {$4$} (D);
+
+  \fill (A) circle[radius=1.5pt] node[left] {$A$};
+  \fill (B) circle[radius=1.5pt] node[right] {$B$};
+  \fill (C) circle[radius=1.5pt] node[above] {$C$};
+  \fill (D) circle[radius=1.5pt] node[below left] {$D$};
+  \fill (P) circle[radius=1.5pt] node[below right] {$P$};
+\end{tikzpicture}
