@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-1.43, 2.05);
+  \coordinate (B) at (1.43, 2.05);
+  \coordinate (C) at (2.05, -1.43);
+  \coordinate (D) at (-2.05, -1.43);
+  \coordinate (P) at (0, 0.62);
+
+  \draw (O) circle (2.5);
+
+  \draw (A) -- (C);
+  \draw (B) -- (D);
+  \draw (A) -- (D);
+
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[below=2pt] at (P) {$P$};
+
+  \pic [draw, "$?$", angle radius=7mm] {angle = B--P--A};
+  \pic [draw, "$?$", angle radius=12mm] {angle = B--D--A};
+
+  \draw[<->] (125:2.8) arc (125:55:2.8) node[midway, above] {$70^\circ$};
+  \draw[<->] (215:2.8) arc (215:325:2.8) node[midway, below] {$110^\circ$};
+\end{tikzpicture}

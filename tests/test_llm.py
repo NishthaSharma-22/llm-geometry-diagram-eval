@@ -60,3 +60,9 @@ def test_ask_raises_when_reply_is_empty():
 def test_ask_raises_without_an_api_key():
     with pytest.raises(llm.LLMError):
         llm.ask("m", "p", api_key="", post=make_post(GOOD, {}))
+
+def test_ask_sends_earlier_conversation_before_the_new_message():
+    seen = {}
+    history = [{"role": "user", "content": "first"}, {"role": "assistant", "content": "answer"}]
+    llm.ask("m", "second", api_key="k", history=history, post=make_post(GOOD, seen))
+    assert seen["json"]["messages"] == history + [{"role": "user", "content": "second"}]

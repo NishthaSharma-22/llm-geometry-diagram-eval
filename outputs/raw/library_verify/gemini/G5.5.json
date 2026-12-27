@@ -1,0 +1,17 @@
+{
+  "problem": "G5.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0, 0);\n  \\coordinate (P) at (4.70, 1.71);\n  \\coordinate (T) at (4.70, 4.70);\n  \\coordinate (H) at (4.0, 0);\n  \\coordinate (SL) at (-1.0, -0.36);\n  \\coordinate (SR) at (5.5, 2.00);\n  \\coordinate (BL) at (-1.0, -0.8);\n  \\coordinate (BR) at (5.5, -0.8);\n\n  \\fill[gray!15] (SL) -- (SR) -- (BR) -- (BL) -- cycle;\n  \\draw[thick] (SL) -- (SR);\n\n  \\draw[dashed] (O) -- (H);\n  \\draw[dashed, blue!70!black] (O) -- (T);\n\n  \\draw[very thick, brown!60!black] (P) -- (T) node[midway, right, black] {$?$};\n\n  \\draw[dashed] (P) -- (4.70, 0);\n\n  \\path pic[draw, \"20^\\circ\", angle radius=1.5cm, angle eccentricity=1.25] {angle = H--O--P};\n  \\path pic[draw, \"45^\\circ\", angle radius=2.3cm, angle eccentricity=1.2] {angle = H--O--T};\n\n  \\path (O) -- (P) node[midway, above, sloped] {30 m};\n\n  \\filldraw (O) circle (1.5pt) node[below left] {$O$};\n  \\filldraw (P) circle (1.5pt) node[below right] {$P$};\n  \\filldraw (T) circle (1.5pt) node[above] {$T$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

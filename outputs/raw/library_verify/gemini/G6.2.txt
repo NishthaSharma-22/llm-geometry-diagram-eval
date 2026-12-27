@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (6,2.5);
+  \coordinate (D) at (0,2.5);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick, dashed] (A) -- (C) node[midway, above left] {$?$};
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+
+  \path (A) -- (B) node[midway, below] {$12$};
+  \path (B) -- (C) node[midway, right] {$5$};
+
+  \pic [draw, angle radius=0.25cm] {right angle = A--B--C};
+\end{tikzpicture}

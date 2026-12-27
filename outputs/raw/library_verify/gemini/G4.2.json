@@ -1,0 +1,17 @@
+{
+  "problem": "G4.2",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (1, 2.8);\n  \\coordinate (B) at (0, 0);\n  \\coordinate (C) at (4, 0);\n  \\coordinate (D) at (7, 4.2);\n  \\coordinate (E) at (5.5, 0);\n  \\coordinate (F) at (11.5, 0);\n\n  \\draw[thick] (A) -- node[above left] {$6$} (B) -- node[below] {$8$} (C) -- cycle;\n  \\draw[thick] (D) -- node[above left] {$9$} (E) -- node[below] {$?$} (F) -- cycle;\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

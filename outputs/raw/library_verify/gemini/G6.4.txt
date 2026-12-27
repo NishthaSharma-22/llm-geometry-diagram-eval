@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-4, 0);
+  \coordinate (B) at (0, 3);
+  \coordinate (C) at (4, 0);
+  \coordinate (D) at (0, -3);
+  \coordinate (E) at (0, 0);
+  \coordinate (Aext) at (-4, -3.8);
+  \coordinate (Cext) at (4, -3.8);
+  \coordinate (Bext) at (4.8, 3);
+  \coordinate (Dext) at (4.8, -3);
+
+  \draw[thick] (A) -- (B) node[midway, above left] {$?$} -- (C) -- (D) -- cycle;
+  \draw (A) -- (C);
+  \draw (B) -- (D);
+
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above right=1pt] at (E) {$E$};
+
+  \draw[dashed, gray] (A) -- (Aext);
+  \draw[dashed, gray] (C) -- (Cext);
+  \draw[|<->|] (Aext) -- (Cext) node[midway, fill=white] {$16$};
+
+  \draw[dashed, gray] (B) -- (Bext);
+  \draw[dashed, gray] (D) -- (Dext);
+  \draw[|<->|] (Dext) -- (Bext) node[midway, fill=white] {$12$};
+\end{tikzpicture}

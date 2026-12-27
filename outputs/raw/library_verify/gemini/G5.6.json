@@ -1,0 +1,17 @@
+{
+  "problem": "G5.6",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```tikz\n\\begin{tikzpicture}\n  \\coordinate (C) at (0, 0);\n  \\coordinate (W) at (0, 3);\n  \\coordinate (B) at (4.28, 0);\n  \\coordinate (A) at (8.24, 0);\n  \\coordinate (H) at (9.2, 3);\n  \\coordinate (SL) at (-0.8, 0);\n  \\coordinate (SR) at (9.2, 0);\n  \\coordinate (A1) at (8.24, -0.6);\n  \\coordinate (B1) at (4.28, -0.6);\n\n  % Sea level and lighthouse\n  \\draw[thick] (SL) -- (SR);\n  \\draw[very thick] (C) -- (W) node[midway, left] {$60\\text{ m}$};\n\n  % Right angle at base of lighthouse\n  \\draw (0, 0.3) -| (0.3, 0);\n\n  % Horizontal sight line from window\n  \\draw[dashed] (W) -- (H);\n\n  % Lines of sight to boats\n  \\draw (W) -- (A);\n  \\draw (W) -- (B);\n\n  % Angles of depression\n  \\pic [draw, angle radius=2.5cm, \"$20^\\circ$\"] {angle = A--W--H};\n  \\pic [draw, angle radius=1.3cm, \"$35^\\circ$\"{fill=white, inner sep=1pt}] {angle = B--W--H};\n\n  % Unknown distance between boats\n  \\draw[|<->|] (B1) -- (A1) node[midway, fill=white] {$?$};\n\n  % Points and labels\n  \\fill (W) circle (1.5pt) node[above left] {$W$};\n  \\fill (C) circle (1.5pt) node[below left] {$C$};\n  \\fill (B) circle (1.5pt) node[below=2pt] {$B$};\n  \\fill (A) circle (1.5pt) node[below=2pt] {$A$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

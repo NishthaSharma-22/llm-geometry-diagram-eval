@@ -1,0 +1,17 @@
+{
+  "problem": "G6.4",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (-4, 0);\n  \\coordinate (B) at (0, 3);\n  \\coordinate (C) at (4, 0);\n  \\coordinate (D) at (0, -3);\n  \\coordinate (E) at (0, 0);\n  \\coordinate (Aext) at (-4, -3.8);\n  \\coordinate (Cext) at (4, -3.8);\n  \\coordinate (Bext) at (4.8, 3);\n  \\coordinate (Dext) at (4.8, -3);\n\n  \\draw[thick] (A) -- (B) node[midway, above left] {$?$} -- (C) -- (D) -- cycle;\n  \\draw (A) -- (C);\n  \\draw (B) -- (D);\n\n  \\node[left] at (A) {$A$};\n  \\node[above] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n  \\node[above right=1pt] at (E) {$E$};\n\n  \\draw[dashed, gray] (A) -- (Aext);\n  \\draw[dashed, gray] (C) -- (Cext);\n  \\draw[|<->|] (Aext) -- (Cext) node[midway, fill=white] {$16$};\n\n  \\draw[dashed, gray] (B) -- (Bext);\n  \\draw[dashed, gray] (D) -- (Dext);\n  \\draw[|<->|] (Dext) -- (Bext) node[midway, fill=white] {$12$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

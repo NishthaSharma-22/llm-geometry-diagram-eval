@@ -1,0 +1,40 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (C) at (0, 0);
+  \coordinate (W) at (0, 3);
+  \coordinate (B) at (4.28, 0);
+  \coordinate (A) at (8.24, 0);
+  \coordinate (H) at (9.2, 3);
+  \coordinate (SL) at (-0.8, 0);
+  \coordinate (SR) at (9.2, 0);
+  \coordinate (A1) at (8.24, -0.6);
+  \coordinate (B1) at (4.28, -0.6);
+
+  % Sea level and lighthouse
+  \draw[thick] (SL) -- (SR);
+  \draw[very thick] (C) -- (W) node[midway, left] {$60\text{ m}$};
+
+  % Right angle at base of lighthouse
+  \draw (0, 0.3) -| (0.3, 0);
+
+  % Horizontal sight line from window
+  \draw[dashed] (W) -- (H);
+
+  % Lines of sight to boats
+  \draw (W) -- (A);
+  \draw (W) -- (B);
+
+  % Angles of depression
+  \pic [draw, angle radius=2.5cm, "$20^\circ$"] {angle = A--W--H};
+  \pic [draw, angle radius=1.3cm, "$35^\circ$"{fill=white, inner sep=1pt}] {angle = B--W--H};
+
+  % Unknown distance between boats
+  \draw[|<->|] (B1) -- (A1) node[midway, fill=white] {$?$};
+
+  % Points and labels
+  \fill (W) circle (1.5pt) node[above left] {$W$};
+  \fill (C) circle (1.5pt) node[below left] {$C$};
+  \fill (B) circle (1.5pt) node[below=2pt] {$B$};
+  \fill (A) circle (1.5pt) node[below=2pt] {$A$};
+\end{tikzpicture}
+```

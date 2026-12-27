@@ -1,0 +1,17 @@
+{
+  "problem": "G5.4",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0,0);\n  \\coordinate (B) at (2.5,0);\n  \\coordinate (C) at (6,0);\n  \\coordinate (T) at (6,4.2);\n  \\coordinate (G1) at (-0.8,0);\n  \\coordinate (G2) at (7,0);\n\n  % Ground and building\n  \\draw[thick] (G1) -- (G2);\n  \\draw[very thick] (C) -- (T) node[midway, right=2pt] {$?$};\n\n  % Sight lines\n  \\draw[dashed] (A) -- (T);\n  \\draw[dashed] (B) -- (T);\n\n  % Right angle mark at base C\n  \\draw (5.7,0) -- (5.7,0.3) -- (6,0.3);\n\n  % Angle marks\n  \\pic [draw, angle radius=1.1cm, angle eccentricity=0.7, \"$35^\\circ$\"] {angle = C--A--T};\n  \\pic [draw, angle radius=0.9cm, angle eccentricity=0.65, \"$50^\\circ$\"] {angle = C--B--T};\n\n  % Dimension line for AB\n  \\draw[<->] (0,-0.5) -- (2.5,-0.5) node[midway, below] {$40\\text{ m}$};\n  \\draw[gray] (A) -- (0,-0.6);\n  \\draw[gray] (B) -- (2.5,-0.6);\n\n  % Point labels\n  \\node[below] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[below] at (C) {$C$};\n  \\node[above] at (T) {$T$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

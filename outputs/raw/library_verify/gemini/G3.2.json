@@ -1,0 +1,17 @@
+{
+  "problem": "G3.2",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (P) at (0, 0);\n  \\coordinate (Q) at (4, 0);\n  \\coordinate (R) at (2.37, 2.82);\n  \\coordinate (X) at (6, 0);\n  \\coordinate (Y) at (10, 0);\n  \\coordinate (Z) at (8.37, 2.82);\n\n  \\draw (P) -- (Q) node[midway, below] {$8$} -- (R) -- cycle;\n  \\draw (X) -- (Y) node[midway, below] {$8$} -- (Z) -- cycle;\n\n  \\node[below left] at (P) {$P$};\n  \\node[below right] at (Q) {$Q$};\n  \\node[above] at (R) {$R$};\n\n  \\node[below left] at (X) {$X$};\n  \\node[below right] at (Y) {$Y$};\n  \\node[above] at (Z) {$Z$};\n\n  \\pic [draw, \"$50^\\circ$\", angle radius=0.8cm, angle eccentricity=1.5] {angle = Q--P--R};\n  \\pic [draw, \"$60^\\circ$\", angle radius=0.7cm, angle eccentricity=1.5] {angle = R--Q--P};\n\n  \\pic [draw, \"$50^\\circ$\", angle radius=0.8cm, angle eccentricity=1.5] {angle = Y--X--Z};\n  \\pic [draw, \"$60^\\circ$\", angle radius=0.7cm, angle eccentricity=1.5] {angle = Z--Y--X};\n  \\pic [draw, \"$?$\", angle radius=0.6cm, angle eccentricity=1.5] {angle = X--Z--Y};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

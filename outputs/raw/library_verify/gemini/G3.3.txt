@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 2);
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (4.8, 0);
+  \coordinate (D) at (6.5, 2);
+  \coordinate (E) at (6.5, 0);
+  \coordinate (F) at (11.3, 0);
+
+  \draw[thick] (A) -- (B) node[midway, left] {5};
+  \draw[thick] (B) -- (C);
+  \draw[thick] (C) -- (A) node[midway, above right] {13};
+
+  \draw[thick] (D) -- (E) node[midway, left] {5};
+  \draw[thick] (E) -- (F) node[midway, below] {?};
+  \draw[thick] (F) -- (D) node[midway, above right] {13};
+
+  \pic [draw, angle radius=0.3cm] {right angle = A--B--C};
+  \pic [draw, angle radius=0.3cm] {right angle = D--E--F};
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+\end{tikzpicture}

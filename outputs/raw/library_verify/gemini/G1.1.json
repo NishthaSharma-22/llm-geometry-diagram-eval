@@ -1,0 +1,17 @@
+{
+  "problem": "G1.1",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```tikz\n\\begin{tikzpicture}\n  \\coordinate (C) at (-3, 0);\n  \\coordinate (O) at (0, 0);\n  \\coordinate (A) at (3, 0);\n  \\coordinate (B) at (-1.27, 2.72);\n\n  \\draw[thick] (-3.8, 0) -- (3.8, 0);\n  \\draw[thick] (O) -- (-1.5, 3.21);\n\n  \\filldraw (A) circle (1.5pt) node[below] {$A$};\n  \\filldraw (O) circle (1.5pt) node[below] {$O$};\n  \\filldraw (C) circle (1.5pt) node[below] {$C$};\n  \\filldraw (B) circle (1.5pt) node[above left] {$B$};\n\n  \\pic [draw, \"$115^\\circ$\", angle radius=0.8cm] {angle=A--O--B};\n  \\pic [draw, \"$?$\", angle radius=1.1cm] {angle=B--O--C};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G6.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0, 0);\n  \\coordinate (B) at (2.5, 0);\n  \\coordinate (C) at (3.27, 2.38);\n  \\coordinate (D) at (1.25, 3.85);\n  \\coordinate (E) at (-0.77, 2.38);\n  \\coordinate (F) at (4.2, 0);\n\n  \\draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;\n  \\draw[dashed, thick] (B) -- (F);\n\n  \\fill (F) circle (1.5pt);\n\n  \\node[below left] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[right] at (C) {$C$};\n  \\node[above] at (D) {$D$};\n  \\node[left] at (E) {$E$};\n  \\node[below] at (F) {$F$};\n\n  \\pic [draw, angle radius=0.6cm, \"$x$\"] {angle = C--B--A};\n  \\pic [draw, angle radius=0.7cm, \"$y$\"] {angle = F--B--C};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

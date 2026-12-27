@@ -57,3 +57,11 @@ def test_answer_leak_is_flagged():
     row = evaluate.evaluate_reply(KEY, leaky)
     assert row["leaked"] == ["10"]
     assert row["all_facts"]
+
+def test_feedback_says_what_is_wrong():
+    row = evaluate.evaluate_reply(KEY, GOOD.replace("(0,3)", "(1,3)"))
+    assert any("angle ABC should be 90 degrees" in f for f in row["feedback"])
+    assert evaluate.evaluate_reply(KEY, GOOD)["feedback"] == []
+    assert "tikzpicture" in evaluate.evaluate_reply(KEY, "no diagram")["feedback"][0]
+    missing = evaluate.evaluate_reply(KEY, GOOD.replace("\\coordinate (C) at (4,0);", ""))
+    assert "C" in missing["feedback"][0]

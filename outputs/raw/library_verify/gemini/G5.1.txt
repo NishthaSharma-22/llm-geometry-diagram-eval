@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4,0);
+  \coordinate (A) at (0,3);
+
+  \draw[thick] (A) -- (B) node[midway, left] {$6$}
+              -- (C) node[midway, below] {$8$}
+              -- cycle node[midway, above right] {$?$};
+
+  \node[above left] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  \pic [draw, angle radius=0.3cm] {right angle = C--B--A};
+  \pic [draw, angle radius=0.6cm] {angle = B--A--C};
+\end{tikzpicture}

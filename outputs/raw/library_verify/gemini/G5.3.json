@@ -1,0 +1,17 @@
+{
+  "problem": "G5.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  % Define coordinates\n  \\coordinate (C) at (0,0);\n  \\coordinate (T) at (0,3.5);\n  \\coordinate (B) at (7.5,0);\n  \\coordinate (H) at (3.5,3.5);\n  \\coordinate (W1) at (-0.8,0);\n  \\coordinate (W2) at (8.5,0);\n  \\coordinate (R1) at (0,0.35);\n  \\coordinate (R2) at (0.35,0.35);\n  \\coordinate (R3) at (0.35,0);\n\n  % Sea level / water line\n  \\draw[blue!70!black, thick] (W1) -- (W2);\n\n  % Cliff\n  \\draw[very thick, brown!50!black] (T) -- (C);\n  \\fill[brown!20] (-0.8,0) -- (C) -- (T) -- (-0.8,3.5) -- cycle;\n  \\draw[thick, brown!50!black] (-0.8,3.5) -- (T);\n\n  % Line of sight and triangle base\n  \\draw[thick] (T) -- (B);\n  \\draw[thick] (C) -- (B);\n\n  % Horizontal reference line for angle of depression\n  \\draw[dashed, thick] (T) -- (H);\n\n  % Right angle mark at C\n  \\draw (R1) -- (R2) -- (R3);\n\n  % Angle of depression\n  \\pic [draw, thick, \"25^\\circ\", angle radius=1.3cm, angle eccentricity=1.3] {angle = B--T--H};\n\n  % Labels for given and unknown quantities\n  \\node[left] at (0, 1.75) {40 m};\n  \\node[below] at (3.75, -0.2) {$?$};\n\n  % Vertex labels\n  \\node[above left] at (T) {$T$};\n  \\node[below left] at (C) {$C$};\n  \\node[below] at (B) {$B$ (Boat)};\n\n  % Point markers\n  \\fill (T) circle (1.5pt);\n  \\fill (C) circle (1.5pt);\n  \\fill (B) circle (1.5pt);\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G2.6",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (C) at (0,0);\n  \\coordinate (B) at (4,0);\n  \\coordinate (A) at (0,3);\n\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n\n  \\pic [draw, thick, angle radius=3mm] {right angle = B--C--A};\n\n  \\node[left] at (0,1.5) {$6$};\n  \\node[below] at (2,0) {$8$};\n\n  \\node[above left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[below left] at (C) {$C$};\n\n  \\node[above right] at (1.8,1.6) {$R = ?$};\n  \\node[above right] at (1.8,1.1) {$r = ?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

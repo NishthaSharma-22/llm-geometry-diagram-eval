@@ -1,0 +1,17 @@
+{
+  "problem": "G1.2",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (P) at (0.5, 2.5);\n  \\coordinate (X) at (3.2, 2.5);\n  \\coordinate (Q) at (5.5, 2.5);\n  \\coordinate (R) at (0.5, 0);\n  \\coordinate (Y) at (2.0, 0);\n  \\coordinate (S) at (5.5, 0);\n  \\coordinate (T1) at (3.9, 4.0);\n  \\coordinate (T2) at (1.5, -1.0);\n\n  \\draw[<->, thick] (0.2, 2.5) -- (5.8, 2.5) node[right] {$l$};\n  \\draw[<->, thick] (0.2, 0) -- (5.8, 0) node[right] {$m$};\n  \\draw[<->, thick] (T2) -- (T1) node[above right] {$t$};\n\n  \\fill (P) circle (1.5pt) node[above] {$P$};\n  \\fill (X) circle (1.5pt) node[above right] {$X$};\n  \\fill (Q) circle (1.5pt) node[above] {$Q$};\n  \\fill (R) circle (1.5pt) node[below] {$R$};\n  \\fill (Y) circle (1.5pt) node[below right] {$Y$};\n  \\fill (S) circle (1.5pt) node[below] {$S$};\n\n  \\pic [draw, thick, angle radius=7mm, \"$65^\\circ$\"] {angle = P--X--Y};\n  \\pic [draw, thick, angle radius=7mm, \"$\\angle 2$\"] {angle = S--Y--X};\n  \\pic [draw, thick, angle radius=6mm, \"$\\angle 3$\"] {angle = X--Y--R};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

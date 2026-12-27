@@ -1,0 +1,17 @@
+{
+  "problem": "G7.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}[scale=0.8]\n  \\coordinate (O) at (0, 0);\n  \\coordinate (M) at (0, -3);\n  \\coordinate (A) at (-4, -3);\n  \\coordinate (B) at (4, -3);\n\n  \\draw[thick] (O) circle (5);\n  \\draw[thick] (A) -- (B);\n  \\draw[thick] (O) -- (A) node[midway, above left] {$5$};\n  \\draw[thick, dashed] (O) -- (M) node[midway, right] {$?$};\n\n  \\draw (-2, -3.2) -- (-2, -2.8);\n  \\draw (2, -3.2) -- (2, -2.8);\n\n  \\draw[<->] (-4, -3.8) -- (4, -3.8) node[midway, fill=white, inner sep=2pt] {$8$};\n  \\draw (-4, -3.6) -- (-4, -4.0);\n  \\draw (4, -3.6) -- (4, -4.0);\n\n  \\fill (O) circle (2pt) node[above] {$O$};\n  \\fill (M) circle (2pt) node[above right] {$M$};\n  \\fill (A) circle (2pt) node[below left] {$A$};\n  \\fill (B) circle (2pt) node[below right] {$B$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

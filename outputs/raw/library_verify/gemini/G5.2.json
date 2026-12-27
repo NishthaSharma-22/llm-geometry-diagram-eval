@@ -1,0 +1,17 @@
+{
+  "problem": "G5.2",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  % Define coordinates\n  \\coordinate (C) at (0,0);\n  \\coordinate (B) at (2.5,0);\n  \\coordinate (A) at (0,4.33);\n  \\coordinate (G1) at (-1,0);\n  \\coordinate (G2) at (4,0);\n  \\coordinate (W1) at (0,-0.5);\n  \\coordinate (W2) at (0,5.2);\n  \\coordinate (H1) at (-0.7,0);\n  \\coordinate (H2) at (-0.7,4.33);\n\n  % Ground and Wall\n  \\draw[thick] (G1) -- (G2) node[below left] {Ground};\n  \\draw[thick] (W1) -- (W2) node[above right] {Wall};\n\n  % Right angle mark at C\n  \\draw (0,0.35) -- (0.35,0.35) -- (0.35,0);\n\n  % Ladder AB\n  \\draw[ultra thick, brown!70!black] (A) -- (B);\n\n  % Angle at B\n  \\pic [draw, \"$60^\\circ$\", angle radius=0.9cm, angle eccentricity=1.4] {angle = A--B--C};\n\n  % Dimension for ladder length\n  \\path (A) -- (B) node[midway, above right] {$10\\text{ ft}$};\n\n  % Height dimension (unknown)\n  \\draw[|<->|] (H1) -- (H2) node[midway, left] {$h = {?}$};\n\n  % Point labels\n  \\node[left] at (A) {$A$};\n  \\node[below] at (B) {$B$};\n  \\node[below left] at (C) {$C$};\n\n  % Dots at key vertices\n  \\fill (A) circle (2pt);\n  \\fill (B) circle (2pt);\n  \\fill (C) circle (2pt);\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

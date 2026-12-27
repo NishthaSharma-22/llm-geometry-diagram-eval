@@ -1,0 +1,17 @@
+{
+  "problem": "G2.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```tikz\n\\begin{tikzpicture}\n  \\coordinate (B) at (0, 0);\n  \\coordinate (C) at (5, 0);\n  \\coordinate (D) at (7, 0);\n  \\coordinate (A) at (1.4, 3);\n\n  \\draw [thick] (A) -- (B) -- (D);\n  \\draw [thick] (A) -- (C);\n\n  \\node [above] at (A) {$A$};\n  \\node [below left] at (B) {$B$};\n  \\node [below] at (C) {$C$};\n  \\node [below] at (D) {$D$};\n\n  \\pic [draw, angle radius=0.8cm, angle eccentricity=1.6, \"$(x + 35)^\\circ$\"] {angle = C--B--A};\n  \\pic [draw, angle radius=0.8cm, angle eccentricity=1.5, \"$(2x + 15)^\\circ$\"] {angle = B--A--C};\n  \\pic [draw, angle radius=1cm, angle eccentricity=1.4, \"$?$\"] {angle = A--C--B};\n  \\pic [draw, angle radius=0.7cm, angle eccentricity=1.8, \"$(5x - 10)^\\circ$\"] {angle = D--C--A};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

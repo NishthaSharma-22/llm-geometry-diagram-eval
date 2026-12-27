@@ -1,0 +1,26 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (5, 0);
+  \coordinate (A) at (4.5, 3.97);
+  \coordinate (D) at (3, 0);
+
+  \draw (A) -- (B) node[midway, above left] {$12$};
+  \draw (A) -- (C) node[midway, above right] {$8$};
+  \draw (B) -- (D) node[midway, above] {$x$};
+  \draw (D) -- (C) node[midway, above] {$y$};
+  \draw (A) -- (D);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \pic [draw, angle radius=1.2cm, "$\alpha$", angle eccentricity=0.7] {angle = B--A--D};
+  \pic [draw, angle radius=1.2cm, "$\alpha$", angle eccentricity=0.7] {angle = D--A--C};
+
+  \draw[dashed] (B) -- (0, -0.65);
+  \draw[dashed] (C) -- (5, -0.65);
+  \draw[<->] (0, -0.55) -- (5, -0.55) node[midway, fill=white] {$10$};
+\end{tikzpicture}
+```

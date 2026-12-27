@@ -49,3 +49,13 @@ def test_summarize_gives_shares_per_condition_and_model(tmp_path):
     assert summary[("plain", "gpt")]["all_facts"] == 1.0
     assert summary[("plain", "opus")]["all_facts"] == 0.0
     assert summary[("plain", "opus")]["n"] == 1
+
+def test_retries_column_comes_from_the_json(tmp_path):
+    folder = tmp_path / "library_verify" / "gpt"
+    folder.mkdir(parents=True)
+    (folder / "G5.1.txt").write_text(
+        "\\begin{tikzpicture}\n\\coordinate (A) at (0,3);\n\\coordinate (B) at (0,0);\n\\coordinate (C) at (4,0);\n\\end{tikzpicture}",
+        encoding="utf-8")
+    (folder / "G5.1.json").write_text(json.dumps({"retries": 2, "prompt_tokens": 5, "completion_tokens": 9}), encoding="utf-8")
+    rows = results.evaluate_folder(tmp_path, config.FACTS_DIR)
+    assert rows[0]["retries"] == 2 and rows[0]["completion_tokens"] == 9

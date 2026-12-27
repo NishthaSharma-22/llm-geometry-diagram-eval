@@ -7,6 +7,7 @@ from geostudy import evaluate
 
 FIELDS = ["condition", "model", "problem", "has_tikz", "points_ok", "facts_passed",
           "facts_total", "all_facts", "failed_facts", "leaked", "rendered",
+          "retries",
           "prompt_tokens", "completion_tokens"]
 
 
@@ -22,6 +23,7 @@ def evaluate_folder(raw_dir, facts_dir, *, render_root=None):
         meta_path = txt.with_suffix(".json")
         meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
         row.update(condition=condition, model=model,
+                   retries=meta.get("retries", 0),
                    prompt_tokens=meta.get("prompt_tokens", 0),
                    completion_tokens=meta.get("completion_tokens", 0))
         rows.append(row)

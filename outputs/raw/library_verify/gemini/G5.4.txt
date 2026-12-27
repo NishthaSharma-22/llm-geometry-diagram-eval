@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2.5,0);
+  \coordinate (C) at (6,0);
+  \coordinate (T) at (6,4.2);
+  \coordinate (G1) at (-0.8,0);
+  \coordinate (G2) at (7,0);
+
+  % Ground and building
+  \draw[thick] (G1) -- (G2);
+  \draw[very thick] (C) -- (T) node[midway, right=2pt] {$?$};
+
+  % Sight lines
+  \draw[dashed] (A) -- (T);
+  \draw[dashed] (B) -- (T);
+
+  % Right angle mark at base C
+  \draw (5.7,0) -- (5.7,0.3) -- (6,0.3);
+
+  % Angle marks
+  \pic [draw, angle radius=1.1cm, angle eccentricity=0.7, "$35^\circ$"] {angle = C--A--T};
+  \pic [draw, angle radius=0.9cm, angle eccentricity=0.65, "$50^\circ$"] {angle = C--B--T};
+
+  % Dimension line for AB
+  \draw[<->] (0,-0.5) -- (2.5,-0.5) node[midway, below] {$40\text{ m}$};
+  \draw[gray] (A) -- (0,-0.6);
+  \draw[gray] (B) -- (2.5,-0.6);
+
+  % Point labels
+  \node[below] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[above] at (T) {$T$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+{
+  "problem": "G3.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 1,
+  "clean_at_end": true,
+  "prompt_tokens": 683,
+  "completion_tokens": 1264,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0, 2.5);\n  \\coordinate (B) at (0, 0);\n  \\coordinate (C) at (5, 0);\n  \\coordinate (D) at (6.5, 2.5);\n  \\coordinate (E) at (6.5, 0);\n  \\coordinate (F) at (11.5, 0);\n\n  \\draw[thick] (A) -- (B) node[midway, left] {5};\n  \\draw[thick] (B) -- (C);\n  \\draw[thick] (C) -- (A) node[midway, above right] {13};\n\n  \\draw[thick] (D) -- (E) node[midway, left] {5};\n  \\draw[thick] (E) -- (F) node[midway, below] {?};\n  \\draw[thick] (F) -- (D) node[midway, above right] {13};\n\n  \\pic [draw, angle radius=0.3cm] {right angle = A--B--C};\n  \\pic [draw, angle radius=0.3cm] {right angle = D--E--F};\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n\n  \\node[above] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\\end{tikzpicture}",
+      "feedback": [
+        "length AB divided by length AC should be 0.384615, but in your diagram it is 0.45",
+        "length DE divided by length DF should be 0.384615, but in your diagram it is 0.45"
+      ],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    },
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0, 2);\n  \\coordinate (B) at (0, 0);\n  \\coordinate (C) at (4.8, 0);\n  \\coordinate (D) at (6.5, 2);\n  \\coordinate (E) at (6.5, 0);\n  \\coordinate (F) at (11.3, 0);\n\n  \\draw[thick] (A) -- (B) node[midway, left] {5};\n  \\draw[thick] (B) -- (C);\n  \\draw[thick] (C) -- (A) node[midway, above right] {13};\n\n  \\draw[thick] (D) -- (E) node[midway, left] {5};\n  \\draw[thick] (E) -- (F) node[midway, below] {?};\n  \\draw[thick] (F) -- (D) node[midway, above right] {13};\n\n  \\pic [draw, angle radius=0.3cm] {right angle = A--B--C};\n  \\pic [draw, angle radius=0.3cm] {right angle = D--E--F};\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n\n  \\node[above] at (D) {$D$};\n  \\node[below left] at (E) {$E$};\n  \\node[below right] at (F) {$F$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 683,
+      "completion_tokens": 1264
+    }
+  ]
+}

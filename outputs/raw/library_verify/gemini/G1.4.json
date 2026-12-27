@@ -1,0 +1,17 @@
+{
+  "problem": "G1.4",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0, 0);\n  \\coordinate (A) at (-4, 0);\n  \\coordinate (B) at (4, 0);\n  \\coordinate (C) at (-0.61, 3.45);\n  \\coordinate (D) at (0.61, -3.45);\n  \\coordinate (E) at (2.25, 2.68);\n\n  \\draw [<->, thick] (A) -- (B);\n  \\draw [<->, thick] (D) -- (C);\n  \\draw [->, thick] (O) -- (E);\n\n  \\node [left] at (A) {$A$};\n  \\node [right] at (B) {$B$};\n  \\node [above] at (C) {$C$};\n  \\node [below] at (D) {$D$};\n  \\node [above right] at (E) {$E$};\n  \\node [below left] at (O) {$O$};\n\n  \\pic [draw, angle radius=0.6cm] {angle=B--O--E};\n  \\pic [draw, angle radius=0.6cm] {angle=E--O--C};\n\n  \\pic [draw, angle radius=1.1cm, \"$\\scriptstyle 5x - 20^\\circ$\"] {angle=C--O--A};\n  \\pic [draw, angle radius=1.6cm, \"$\\scriptstyle 3x + 40^\\circ$\"{fill=white, inner sep=1pt}] {angle=B--O--C};\n  \\pic [draw, dashed, angle radius=2.2cm, \"$?$\" {font=\\small}] {angle=E--O--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

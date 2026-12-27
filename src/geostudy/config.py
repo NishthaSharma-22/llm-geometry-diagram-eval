@@ -16,6 +16,8 @@ RAW_DIR = OUTPUT_DIR / "raw"
 
 OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
+MAX_RETRIES = 3
+
 # todo later:
 MODELS = {
     "sonnet": "anthropic/claude-sonnet-5.5",

@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (6, 0);
+  \coordinate (C) at (5.2, 3.5);
+  \coordinate (D) at (1.2, 3.5);
+  \coordinate (E) at (3.12, 2.1);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (A) -- (C);
+  \draw[thick] (B) -- (D);
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below] at (E) {$E$};
+
+  \path (A) -- (B) node[midway, below=2pt] {$12$};
+  \path (D) -- (C) node[midway, above=2pt] {$8$};
+  \path (A) -- (E) node[midway, above left] {$9$};
+  \path (E) -- (C) node[midway, above left] {$?$};
+\end{tikzpicture}

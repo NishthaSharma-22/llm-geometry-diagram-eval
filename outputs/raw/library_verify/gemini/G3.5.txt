@@ -1,0 +1,41 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 4.5);
+  \coordinate (B) at (-2.5, 0);
+  \coordinate (C) at (2.5, 0);
+  \coordinate (D) at (0, 0);
+
+  \coordinate (TBD1) at (-1.25, -0.15);
+  \coordinate (TBD2) at (-1.25, 0.15);
+  \coordinate (TCD1) at (1.25, -0.15);
+  \coordinate (TCD2) at (1.25, 0.15);
+
+  \coordinate (TAB1a) at (-1.4, 2.3);
+  \coordinate (TAB1b) at (-1.1, 2.45);
+  \coordinate (TAB2a) at (-1.35, 2.1);
+  \coordinate (TAB2b) at (-1.05, 2.25);
+
+  \coordinate (TAC1a) at (1.1, 2.45);
+  \coordinate (TAC1b) at (1.4, 2.3);
+  \coordinate (TAC2a) at (1.05, 2.25);
+  \coordinate (TAC2b) at (1.35, 2.1);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (D);
+
+  \draw (TBD1) -- (TBD2);
+  \draw (TCD1) -- (TCD2);
+
+  \draw (TAB1a) -- (TAB1b);
+  \draw (TAB2a) -- (TAB2b);
+  \draw (TAC1a) -- (TAC1b);
+  \draw (TAC2a) -- (TAC2b);
+
+  \pic ["\footnotesize $3x + 4^\circ$", draw, angle radius=1.6cm, angle eccentricity=1.45] {angle=B--A--D};
+  \pic ["\footnotesize $5x - 12^\circ$", draw, angle radius=1.6cm, angle eccentricity=1.45] {angle=D--A--C};
+  \pic ["$?$", draw, angle radius=0.7cm, angle eccentricity=1.4] {angle=C--B--A};
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+\end{tikzpicture}

@@ -1,0 +1,47 @@
+\begin{tikzpicture}
+  % Define coordinates
+  \coordinate (C) at (0,0);
+  \coordinate (T) at (0,3.5);
+  \coordinate (B) at (7.5,0);
+  \coordinate (H) at (3.5,3.5);
+  \coordinate (W1) at (-0.8,0);
+  \coordinate (W2) at (8.5,0);
+  \coordinate (R1) at (0,0.35);
+  \coordinate (R2) at (0.35,0.35);
+  \coordinate (R3) at (0.35,0);
+
+  % Sea level / water line
+  \draw[blue!70!black, thick] (W1) -- (W2);
+
+  % Cliff
+  \draw[very thick, brown!50!black] (T) -- (C);
+  \fill[brown!20] (-0.8,0) -- (C) -- (T) -- (-0.8,3.5) -- cycle;
+  \draw[thick, brown!50!black] (-0.8,3.5) -- (T);
+
+  % Line of sight and triangle base
+  \draw[thick] (T) -- (B);
+  \draw[thick] (C) -- (B);
+
+  % Horizontal reference line for angle of depression
+  \draw[dashed, thick] (T) -- (H);
+
+  % Right angle mark at C
+  \draw (R1) -- (R2) -- (R3);
+
+  % Angle of depression
+  \pic [draw, thick, "25^\circ", angle radius=1.3cm, angle eccentricity=1.3] {angle = B--T--H};
+
+  % Labels for given and unknown quantities
+  \node[left] at (0, 1.75) {40 m};
+  \node[below] at (3.75, -0.2) {$?$};
+
+  % Vertex labels
+  \node[above left] at (T) {$T$};
+  \node[below left] at (C) {$C$};
+  \node[below] at (B) {$B$ (Boat)};
+
+  % Point markers
+  \fill (T) circle (1.5pt);
+  \fill (C) circle (1.5pt);
+  \fill (B) circle (1.5pt);
+\end{tikzpicture}

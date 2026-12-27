@@ -1,0 +1,41 @@
+\begin{tikzpicture}
+  % Define coordinates
+  \coordinate (C) at (0,0);
+  \coordinate (B) at (2.5,0);
+  \coordinate (A) at (0,4.33);
+  \coordinate (G1) at (-1,0);
+  \coordinate (G2) at (4,0);
+  \coordinate (W1) at (0,-0.5);
+  \coordinate (W2) at (0,5.2);
+  \coordinate (H1) at (-0.7,0);
+  \coordinate (H2) at (-0.7,4.33);
+
+  % Ground and Wall
+  \draw[thick] (G1) -- (G2) node[below left] {Ground};
+  \draw[thick] (W1) -- (W2) node[above right] {Wall};
+
+  % Right angle mark at C
+  \draw (0,0.35) -- (0.35,0.35) -- (0.35,0);
+
+  % Ladder AB
+  \draw[ultra thick, brown!70!black] (A) -- (B);
+
+  % Angle at B
+  \pic [draw, "$60^\circ$", angle radius=0.9cm, angle eccentricity=1.4] {angle = A--B--C};
+
+  % Dimension for ladder length
+  \path (A) -- (B) node[midway, above right] {$10\text{ ft}$};
+
+  % Height dimension (unknown)
+  \draw[|<->|] (H1) -- (H2) node[midway, left] {$h = {?}$};
+
+  % Point labels
+  \node[left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+
+  % Dots at key vertices
+  \fill (A) circle (2pt);
+  \fill (B) circle (2pt);
+  \fill (C) circle (2pt);
+\end{tikzpicture}

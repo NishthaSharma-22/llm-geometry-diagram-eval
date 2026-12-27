@@ -1,0 +1,17 @@
+{
+  "problem": "G4.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```tikz\n\\begin{tikzpicture}\n  \\coordinate (B) at (0, 0);\n  \\coordinate (C) at (5, 0);\n  \\coordinate (A) at (4.5, 3.97);\n  \\coordinate (D) at (3, 0);\n\n  \\draw (A) -- (B) node[midway, above left] {$12$};\n  \\draw (A) -- (C) node[midway, above right] {$8$};\n  \\draw (B) -- (D) node[midway, above] {$x$};\n  \\draw (D) -- (C) node[midway, above] {$y$};\n  \\draw (A) -- (D);\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\n  \\pic [draw, angle radius=1.2cm, \"$\\alpha$\", angle eccentricity=0.7] {angle = B--A--D};\n  \\pic [draw, angle radius=1.2cm, \"$\\alpha$\", angle eccentricity=0.7] {angle = D--A--C};\n\n  \\draw[dashed] (B) -- (0, -0.65);\n  \\draw[dashed] (C) -- (5, -0.65);\n  \\draw[<->] (0, -0.55) -- (5, -0.55) node[midway, fill=white] {$10$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

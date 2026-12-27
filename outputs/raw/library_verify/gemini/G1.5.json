@@ -1,0 +1,17 @@
+{
+  "problem": "G1.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (-0.5, 3);\n  \\coordinate (B) at (5.5, 3);\n  \\coordinate (C) at (0.5, 0);\n  \\coordinate (D) at (6.5, 0);\n  \\coordinate (E) at (2, 3);\n  \\coordinate (F) at (3.09, 0);\n  \\coordinate (G) at (4.14, 1.5);\n\n  \\draw[thick] (A) -- (B);\n  \\draw[thick] (C) -- (D);\n  \\draw[thick] (E) -- (F);\n  \\draw[thick] (E) -- (G);\n  \\draw[thick] (F) -- (G);\n\n  \\node[above] at (A) {$A$};\n  \\node[above] at (B) {$B$};\n  \\node[below] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n  \\node[above] at (E) {$E$};\n  \\node[below] at (F) {$F$};\n  \\node[right] at (G) {$G$};\n\n  \\pic [\"$70^\\circ$\", draw, angle radius=12mm] {angle=F--E--B};\n  \\pic [\"?\", draw, angle radius=6mm] {angle=F--E--G};\n  \\pic [\"?\", draw, angle radius=11mm] {angle=D--F--E};\n  \\pic [\"?\", draw, angle radius=6mm] {angle=E--G--F};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

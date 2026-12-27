@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0, 0);
+  \coordinate (A) at (2.17, 1.25);
+  \coordinate (B) at (-2.17, 1.25);
+  \coordinate (C) at (-0.86, -2.35);
+
+  \draw[thick] (P) -- (A);
+  \draw[thick] (P) -- (B);
+  \draw[thick] (P) -- (C);
+
+  \filldraw (P) circle (1.5pt) node[above=2pt] {$P$};
+  \filldraw (A) circle (1.5pt) node[above right] {$A$};
+  \filldraw (B) circle (1.5pt) node[above left] {$B$};
+  \filldraw (C) circle (1.5pt) node[below] {$C$};
+
+  \pic [draw, angle radius=0.8cm, "$120^\circ$", angle eccentricity=1.45] {angle = A--P--B};
+  \pic [draw, angle radius=0.9cm, "$100^\circ$", angle eccentricity=1.45] {angle = B--P--C};
+  \pic [draw, angle radius=0.7cm, "$x$", angle eccentricity=1.5] {angle = C--P--A};
+\end{tikzpicture}

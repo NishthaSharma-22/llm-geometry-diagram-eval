@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (4.70, 1.71);
+  \coordinate (T) at (4.70, 4.70);
+  \coordinate (H) at (4.0, 0);
+  \coordinate (SL) at (-1.0, -0.36);
+  \coordinate (SR) at (5.5, 2.00);
+  \coordinate (BL) at (-1.0, -0.8);
+  \coordinate (BR) at (5.5, -0.8);
+
+  \fill[gray!15] (SL) -- (SR) -- (BR) -- (BL) -- cycle;
+  \draw[thick] (SL) -- (SR);
+
+  \draw[dashed] (O) -- (H);
+  \draw[dashed, blue!70!black] (O) -- (T);
+
+  \draw[very thick, brown!60!black] (P) -- (T) node[midway, right, black] {$?$};
+
+  \draw[dashed] (P) -- (4.70, 0);
+
+  \path pic[draw, "20^\circ", angle radius=1.5cm, angle eccentricity=1.25] {angle = H--O--P};
+  \path pic[draw, "45^\circ", angle radius=2.3cm, angle eccentricity=1.2] {angle = H--O--T};
+
+  \path (O) -- (P) node[midway, above, sloped] {30 m};
+
+  \filldraw (O) circle (1.5pt) node[below left] {$O$};
+  \filldraw (P) circle (1.5pt) node[below right] {$P$};
+  \filldraw (T) circle (1.5pt) node[above] {$T$};
+\end{tikzpicture}

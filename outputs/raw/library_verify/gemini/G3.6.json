@@ -1,0 +1,17 @@
+{
+  "problem": "G3.6",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "```tikz\n\\begin{tikzpicture}\n  \\coordinate (A) at (0, 4);\n  \\coordinate (B) at (-2.5, 0);\n  \\coordinate (C) at (2.5, 0);\n  \\coordinate (D) at (-1, 2.4);\n  \\coordinate (E) at (1, 2.4);\n  \\coordinate (P) at (0, 1.71);\n\n  % Triangle ABC\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n\n  % Segments BE and CD\n  \\draw[thick] (B) -- (E);\n  \\draw[thick] (C) -- (D);\n\n  % Vertex labels\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n  \\node[above right] at (E) {$E$};\n  \\node[below=2pt] at (P) {$P$};\n\n  % Equal segment tick marks (AD = AE)\n  \\draw[thick] (-0.6, 3.26) -- (-0.4, 3.14);\n  \\draw[thick] (0.4, 3.14) -- (0.6, 3.26);\n\n  % Equal segment tick marks (DB = EC, showing AB = AC)\n  \\draw[thick] (-1.93, 1.31) -- (-1.73, 1.19);\n  \\draw[thick] (-1.77, 1.21) -- (-1.57, 1.09);\n  \\draw[thick] (1.57, 1.09) -- (1.77, 1.21);\n  \\draw[thick] (1.73, 1.19) -- (1.93, 1.31);\n\n  % Segment length expressions\n  \\node[rotate=34, fill=white, inner sep=1.5pt, font=\\small] at (-1.35, 0.85) {$BE = 2x+3$};\n  \\node[rotate=-34, fill=white, inner sep=1.5pt, font=\\small] at (1.35, 0.85) {$CD = 4x-5$};\n\n  % Unknown quantities\n  \\node[below=8pt] at (0, 0) {$x = ? \\qquad CD = ?$};\n\\end{tikzpicture}\n```",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "problem": "G6.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (-3.5, 0);\n  \\coordinate (B) at (3.5, 0);\n  \\coordinate (C) at (2, 2);\n  \\coordinate (D) at (-2, 2);\n  \\coordinate (H) at (-2, 0);\n\n  \\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;\n  \\draw[dashed] (D) -- (H) node[midway, right] {$h = ?$};\n\n  % Right angle mark at H\n  \\draw (-2, 0.25) -- (-1.75, 0.25) -- (-1.75, 0);\n\n  % Vertex labels\n  \\node[below left] at (A) {$A$};\n  \\node[below right] at (B) {$B$};\n  \\node[above right] at (C) {$C$};\n  \\node[above left] at (D) {$D$};\n\n  % Given side lengths\n  \\node[below=2pt] at (0, 0) {$14$};\n  \\node[above=2pt] at (0, 2) {$8$};\n  \\node[above left] at (-2.75, 1) {$5$};\n  \\node[above right] at (2.75, 1) {$5$};\n\n  % Unknown area\n  \\node at (0.5, 1) {$\\text{Area} = ?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

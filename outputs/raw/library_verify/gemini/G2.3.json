@@ -1,0 +1,17 @@
+{
+  "problem": "G2.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (3, 6);\n  \\coordinate (B) at (0, 0);\n  \\coordinate (C) at (9, 0);\n  \\coordinate (D) at (4.5, 0);\n  \\coordinate (E) at (6, 3);\n  \\coordinate (F) at (1.5, 3);\n  \\coordinate (G) at (4, 2);\n\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n\n  \\draw (A) -- (D);\n  \\draw (B) -- (E);\n  \\draw (C) -- (F);\n\n  \\fill (G) circle (2pt);\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n  \\node[above right] at (E) {$E$};\n  \\node[above left] at (F) {$F$};\n  \\node[right=3pt] at (G) {$G$};\n\n  \\path (A) -- (G) node[midway, left=2pt] {$12$};\n  \\path (G) -- (D) node[midway, left=2pt] {$?$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

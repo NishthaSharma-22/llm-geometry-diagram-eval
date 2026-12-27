@@ -14,14 +14,14 @@ class Reply(NamedTuple):
     prompt_tokens: int
     completion_tokens: int
 
-def ask(model, prompt, *, api_key=None, max_tokens=8000, temperature=config.TEMPERATURE, post=requests.post):
+def ask(model, prompt, *, history=None, api_key=None, max_tokens=8000, temperature=config.TEMPERATURE, post=requests.post):
     key = api_key if api_key is not None else config.OPENROUTER_API_KEY
     if not key:
         raise LLMError("no api key found)")
     headers = {"Authorization": f"Bearer {key}"}
     body = {
         "model": model,
-        "messages": [{"role": "user", "content": prompt}],
+        "messages": list(history or []) + [{"role": "user", "content": prompt}],
         "temperature": temperature,
         "max_tokens": max_tokens,
     }

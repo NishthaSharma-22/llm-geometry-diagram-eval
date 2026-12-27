@@ -1,0 +1,19 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (C) at (-3, 0);
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (3, 0);
+  \coordinate (B) at (-1.27, 2.72);
+
+  \draw[thick] (-3.8, 0) -- (3.8, 0);
+  \draw[thick] (O) -- (-1.5, 3.21);
+
+  \filldraw (A) circle (1.5pt) node[below] {$A$};
+  \filldraw (O) circle (1.5pt) node[below] {$O$};
+  \filldraw (C) circle (1.5pt) node[below] {$C$};
+  \filldraw (B) circle (1.5pt) node[above left] {$B$};
+
+  \pic [draw, "$115^\circ$", angle radius=0.8cm] {angle=A--O--B};
+  \pic [draw, "$?$", angle radius=1.1cm] {angle=B--O--C};
+\end{tikzpicture}
+```

@@ -1,0 +1,17 @@
+{
+  "problem": "G3.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (A) at (0, 4.5);\n  \\coordinate (B) at (-2.5, 0);\n  \\coordinate (C) at (2.5, 0);\n  \\coordinate (D) at (0, 0);\n\n  \\coordinate (TBD1) at (-1.25, -0.15);\n  \\coordinate (TBD2) at (-1.25, 0.15);\n  \\coordinate (TCD1) at (1.25, -0.15);\n  \\coordinate (TCD2) at (1.25, 0.15);\n\n  \\coordinate (TAB1a) at (-1.4, 2.3);\n  \\coordinate (TAB1b) at (-1.1, 2.45);\n  \\coordinate (TAB2a) at (-1.35, 2.1);\n  \\coordinate (TAB2b) at (-1.05, 2.25);\n\n  \\coordinate (TAC1a) at (1.1, 2.45);\n  \\coordinate (TAC1b) at (1.4, 2.3);\n  \\coordinate (TAC2a) at (1.05, 2.25);\n  \\coordinate (TAC2b) at (1.35, 2.1);\n\n  \\draw[thick] (A) -- (B) -- (C) -- cycle;\n  \\draw[thick] (A) -- (D);\n\n  \\draw (TBD1) -- (TBD2);\n  \\draw (TCD1) -- (TCD2);\n\n  \\draw (TAB1a) -- (TAB1b);\n  \\draw (TAB2a) -- (TAB2b);\n  \\draw (TAC1a) -- (TAC1b);\n  \\draw (TAC2a) -- (TAC2b);\n\n  \\pic [\"\\footnotesize $3x + 4^\\circ$\", draw, angle radius=1.6cm, angle eccentricity=1.45] {angle=B--A--D};\n  \\pic [\"\\footnotesize $5x - 12^\\circ$\", draw, angle radius=1.6cm, angle eccentricity=1.45] {angle=D--A--C};\n  \\pic [\"$?$\", draw, angle radius=0.7cm, angle eccentricity=1.4] {angle=C--B--A};\n\n  \\node[above] at (A) {$A$};\n  \\node[below left] at (B) {$B$};\n  \\node[below right] at (C) {$C$};\n  \\node[below] at (D) {$D$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

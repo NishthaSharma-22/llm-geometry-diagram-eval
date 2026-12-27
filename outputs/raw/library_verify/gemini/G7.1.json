@@ -1,0 +1,17 @@
+{
+  "problem": "G7.1",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (O) at (0, 0);\n  \\coordinate (A) at (1.86, -1.67);\n  \\coordinate (C) at (1.86, 1.67);\n  \\coordinate (B) at (-2.35, 0.86);\n\n  \\draw (O) circle (2.5);\n\n  \\draw (B) -- (A);\n  \\draw (B) -- (C);\n  \\draw (O) -- (A);\n  \\draw (O) -- (C);\n\n  \\fill (O) circle (1.5pt) node[left] {$O$};\n  \\fill (A) circle (1.5pt) node[below right] {$A$};\n  \\fill (B) circle (1.5pt) node[left] {$B$};\n  \\fill (C) circle (1.5pt) node[above right] {$C$};\n\n  \\pic[\"$?$\", draw, angle radius=0.6cm] {angle = A--O--C};\n  \\pic[\"$?$\", draw, angle radius=0.8cm] {angle = A--B--C};\n\n  \\draw[<->] (2.12, -1.91) arc (-42:42:2.85) node[midway, right] {$84^\\circ$};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}

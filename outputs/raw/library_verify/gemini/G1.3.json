@@ -1,0 +1,17 @@
+{
+  "problem": "G1.3",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library_verify",
+  "retries": 0,
+  "clean_at_end": true,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "attempts": [
+    {
+      "reply": "\\begin{tikzpicture}\n  \\coordinate (P) at (0, 0);\n  \\coordinate (A) at (2.17, 1.25);\n  \\coordinate (B) at (-2.17, 1.25);\n  \\coordinate (C) at (-0.86, -2.35);\n\n  \\draw[thick] (P) -- (A);\n  \\draw[thick] (P) -- (B);\n  \\draw[thick] (P) -- (C);\n\n  \\filldraw (P) circle (1.5pt) node[above=2pt] {$P$};\n  \\filldraw (A) circle (1.5pt) node[above right] {$A$};\n  \\filldraw (B) circle (1.5pt) node[above left] {$B$};\n  \\filldraw (C) circle (1.5pt) node[below] {$C$};\n\n  \\pic [draw, angle radius=0.8cm, \"$120^\\circ$\", angle eccentricity=1.45] {angle = A--P--B};\n  \\pic [draw, angle radius=0.9cm, \"$100^\\circ$\", angle eccentricity=1.45] {angle = B--P--C};\n  \\pic [draw, angle radius=0.7cm, \"$x$\", angle eccentricity=1.5] {angle = C--P--A};\n\\end{tikzpicture}",
+      "feedback": [],
+      "prompt_tokens": 0,
+      "completion_tokens": 0
+    }
+  ]
+}
