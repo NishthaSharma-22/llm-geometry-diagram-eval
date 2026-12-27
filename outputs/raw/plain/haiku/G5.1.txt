@@ -1,0 +1,28 @@
+```latex
+\begin{tikzpicture}[scale=0.5, thick]
+  % Points
+  \coordinate (A) at (0,6);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (8,0);
+
+  % Triangle
+  \draw (A) -- (B) -- (C) -- cycle;
+
+  % Right angle mark at B
+  \draw (0.6,0) -- (0.6,0.6) -- (0,0.6);
+
+  % Angle mark at A (unknown, marked with ?)
+  \draw (0,5.2) arc[start angle=-90, end angle=-37, radius=0.8];
+  \node at (1.0,4.8) {$?$};
+
+  % Vertex labels
+  \node[above left] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  % Side lengths
+  \node[left] at (0,3) {$6$};
+  \node[below] at (4,0) {$8$};
+  \node[above right] at (4,3) {$?$};
+\end{tikzpicture}
+```

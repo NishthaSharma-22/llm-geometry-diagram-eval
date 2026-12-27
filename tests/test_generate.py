@@ -5,7 +5,7 @@ import pytest
 from geostudy import config, generate, llm
 
 PROBLEM = {"id": "G5.1", "text": "In right triangle ABC, angle B is 90 degrees, AB = 6 and BC = 8."}
-
+MODEL_KEY = next(iter(config.MODELS))
 
 def make_ask(calls):
     def ask(model, prompt, **kwargs):
@@ -31,11 +31,10 @@ def test_generate_one_saves_reply_and_details(tmp_path):
 
 def test_generate_one_sends_the_real_model_id_and_the_problem(tmp_path):
     calls = []
-    generate.generate_one(PROBLEM, "opus", "library", ask=make_ask(calls), out_dir=tmp_path)
+    generate.generate_one(PROBLEM, MODEL_KEY, "library", ask=make_ask(calls), out_dir=tmp_path)
     assert len(calls) == 1
-    assert calls[0][0] == config.MODELS["opus"]
+    assert calls[0][0] == config.MODELS[MODEL_KEY]
     assert PROBLEM["text"] in calls[0][1]
-
 
 def test_generate_one_skips_what_is_already_saved(tmp_path):
     calls = []

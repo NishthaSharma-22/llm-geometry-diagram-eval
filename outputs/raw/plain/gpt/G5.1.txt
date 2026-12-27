@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,6);
+\coordinate (B) at (0,0);
+\coordinate (C) at (8,0);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (0.5,0) -- (0.5,0.5) -- (0,0.5);
+\node[left] at (0,3) {$6$};
+\node[below] at (4,0) {$8$};
+\node[above right] at (4,3) {$?$};
+\node at (6,5) {$\sin A = ?$};
+\node[above left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\end{tikzpicture}

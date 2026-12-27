@@ -18,11 +18,12 @@ OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 
 # todo later:
 MODELS = {
-    "opus":   "anthropic/claude-opus-5.5",
     "sonnet": "anthropic/claude-sonnet-5.5",
-    "gpt":    "openai/gpt-6.2-sol",
-    "gemini": "google/gemini-4-neon",
+    "haiku":  "anthropic/claude-haiku-5.5",
+    "gpt":    "openai/gpt-6-luna",
+    "gemini": "google/gemini-3.8-flash",
 }
+
 TEMPERATURE = 0
 CONDITIONS = ["plain", "library", "library_verify"]
 

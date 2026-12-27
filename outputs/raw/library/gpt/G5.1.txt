@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (0,6);
+\coordinate (C) at (8,6);
+\draw (A) -- node[left] {$6$} (B) -- node[above] {$8$} (C) -- node[sloped, above] {$AC=?$} cycle;
+\pic [draw, "$90^\circ$", angle radius=0.5cm, angle eccentricity=1.4] {angle = A--B--C};
+\node[below left] at (A) {$\sin A=?$};
+\end{tikzpicture}
