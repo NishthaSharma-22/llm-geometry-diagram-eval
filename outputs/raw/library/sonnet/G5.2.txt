@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\coordinate (C) at (0,0);
+\coordinate (B) at (5,0);
+\coordinate (A) at (0,8.66);
+\coordinate (G) at (6.5,0);
+\coordinate (W) at (0,10);
+
+\draw[thick] (C) -- (G);
+\draw[thick] (C) -- (W);
+\draw[very thick] (A) -- (B);
+
+\draw (0,0.5) -- (0.5,0.5) -- (0.5,0);
+
+\pic[draw, "$60^\circ$", angle radius=1cm, angle eccentricity=1.6] {angle = A--B--C};
+
+\fill (A) circle (2pt) node[left] {$A$};
+\fill (B) circle (2pt) node[below] {$B$};
+\fill (C) circle (2pt) node[below left] {$C$};
+
+\node[above right] at ($(A)!0.5!(B)$) {$10$ ft};
+
+\draw[<->] (-0.6,0) -- (-0.6,8.66) node[midway,left] {$?$};
+\end{tikzpicture}

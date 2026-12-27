@@ -1,0 +1,54 @@
+\begin{tikzpicture}[scale=1.3]
+\coordinate (A) at (-3,3);
+\coordinate (B) at (4,3);
+\coordinate (C) at (-3,0);
+\coordinate (D) at (4,0);
+\coordinate (E) at (0,3);
+\coordinate (F) at (1.09,0);
+\coordinate (G) at (2.14,1.5);
+\coordinate (P) at (-0.36,4);
+\coordinate (Q) at (1.45,-1);
+
+\draw (A) -- (B);
+\draw (C) -- (D);
+\draw (P) -- (Q);
+\draw (E) -- (G);
+\draw (F) -- (G);
+
+% parallel marks
+\draw[thick] (-2,3) ++(-0.08,-0.08) -- ++(0.16,0.16);
+\draw[thick] (-2,0) ++(-0.08,-0.08) -- ++(0.16,0.16);
+
+\fill (E) circle (1pt);
+\fill (F) circle (1pt);
+\fill (G) circle (1pt);
+
+\node[above left] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[below left] at (C) {$C$};
+\node[below right] at (D) {$D$};
+\node[above left] at (E) {$E$};
+\node[below left] at (F) {$F$};
+\node[right] at (G) {$G$};
+
+% angle BEF = 70
+\draw pic["$70^\circ$", draw, angle radius=0.5cm, angle eccentricity=1.9] {angle = F--E--B};
+
+% bisector at E: equal arcs
+\draw pic[draw, angle radius=0.9cm] {angle = G--E--B};
+\draw pic[draw, angle radius=0.97cm] {angle = G--E--B};
+\draw pic["$?$", draw, angle radius=0.9cm, angle eccentricity=1.25] {angle = F--E--G};
+\draw pic[draw, angle radius=0.97cm] {angle = F--E--G};
+
+% angle EFD
+\draw pic["$?$", draw, angle radius=0.45cm, angle eccentricity=1.9] {angle = D--F--E};
+
+% bisector at F: equal arcs
+\draw pic[draw, angle radius=0.9cm] {angle = D--F--G};
+\draw pic[draw, angle radius=0.97cm] {angle = D--F--G};
+\draw pic[draw, angle radius=0.9cm] {angle = G--F--E};
+\draw pic[draw, angle radius=0.97cm] {angle = G--F--E};
+
+% angle EGF
+\draw pic["$?$", draw, angle radius=0.5cm, angle eccentricity=1.6] {angle = E--G--F};
+\end{tikzpicture}

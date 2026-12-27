@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (5, 0);
+  \coordinate (D) at (7.5, 0);
+  \coordinate (A) at (1.4, 3.0);
+
+  \draw[thick] (A) -- (B) -- (D);
+  \draw[thick] (A) -- (C);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+
+  % Angle B
+  \draw (0.8, 0) arc (0:65:0.8);
+  \node at (1.4, 0.45) {$(x + 35)^\circ$};
+
+  % Angle A
+  \draw (1.15, 2.46) arc (245:320:0.6);
+  \node at (1.6, 2.1) {$(2x + 15)^\circ$};
+
+  % Angle ACB (unknown)
+  \draw (4.1, 0) arc (180:140:0.9);
+  \node at (4.4, 0.25) {$?$};
+
+  % Angle ACD (exterior)
+  \draw (5.7, 0) arc (0:140:0.7);
+  \node at (5.7, 1.1) {$(5x - 10)^\circ$};
+\end{tikzpicture}

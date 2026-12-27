@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Define coordinates
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (3.5, 0);
+  \coordinate (D) at (5.5, 0);
+  \coordinate (A) at (2.22, 4.77);
+
+  % Draw triangle and extension
+  \draw[thick] (B) -- (D);
+  \draw[thick] (B) -- (A) -- (C);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  % Angle at B (65 degrees)
+  \draw (0.6, 0) arc (0:65:0.6);
+  \node at (0.85, 0.45) {$65^\circ$};
+
+  % Angle at A (40 degrees)
+  \draw (1.97, 4.23) arc (245:285:0.6);
+  \node at (2.14, 3.85) {$40^\circ$};
+
+  % Exterior angle at C (unknown)
+  \draw (4.1, 0) arc (0:105:0.6);
+  \node at (4.1, 0.75) {$?$};
+\end{tikzpicture}

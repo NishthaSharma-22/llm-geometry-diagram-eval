@@ -1,0 +1,40 @@
+```latex
+\begin{tikzpicture}[scale=0.25]
+  % Points
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,8);
+  \coordinate (B) at (8,0);
+
+  % Shaded segment (chord AB and minor arc AB)
+  \fill[gray!40] (A) arc (90:0:8) -- cycle;
+
+  % Circle
+  \draw[thick] (0,0) circle (8);
+
+  % Chord AB
+  \draw[thick] (A) -- (B);
+
+  % Radii OA and OB
+  \draw (O) -- (A);
+  \draw (O) -- (B);
+
+  % Centre and endpoints
+  \fill (O) circle (0.3);
+  \fill (A) circle (0.3);
+  \fill (B) circle (0.3);
+  \node[below left] at (O) {$O$};
+  \node[above right] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+
+  % Radius labels
+  \node[left] at (0,4) {$8$};
+  \node[below] at (4,0) {$8$};
+
+  % Central angle mark
+  \draw (1.8,0) arc (0:90:1.8);
+  \node at (1.2,1.2) {$90^\circ$};
+
+  % Unknown shaded area
+  \node at (4.5,4.5) {$?$};
+\end{tikzpicture}
+```

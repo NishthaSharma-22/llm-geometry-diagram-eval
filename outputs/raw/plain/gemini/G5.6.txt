@@ -1,0 +1,55 @@
+\begin{tikzpicture}
+  % Coordinates
+  \coordinate (C) at (0,0);
+  \coordinate (W) at (0,3.5);
+  \coordinate (B) at (5.0,0);
+  \coordinate (A) at (9.6,0);
+  \coordinate (H) at (5.5,3.5);
+  \coordinate (D1) at (5.0,-0.6);
+  \coordinate (D2) at (9.6,-0.6);
+
+  % Sea level line
+  \draw[thick] (-0.5,0) -- (10.5,0);
+
+  % Lighthouse vertical line
+  \draw[very thick] (C) -- (W);
+
+  % Lines of sight
+  \draw[thick] (W) -- (B);
+  \draw[thick] (W) -- (A);
+
+  % Horizontal dashed line from W
+  \draw[dashed] (W) -- (H);
+
+  % Right angle mark at C
+  \draw (0,0.35) -- (0.35,0.35) -- (0.35,0);
+
+  % Angles of depression at W
+  % 35 degrees to B
+  \draw (1.4,3.5) arc (0:-35:1.4);
+  \node at (2.0,3.15) {$35^\circ$};
+
+  % 20 degrees to A
+  \draw (2.8,3.5) arc (0:-20:2.8);
+  \node at (3.3,3.3) {$20^\circ$};
+
+  % Labels for points
+  \node[left] at (W) {$W$};
+  \node[below left] at (C) {$C$};
+  \node[above] at (B) {$B$};
+  \node[above] at (A) {$A$};
+
+  % Height label
+  \node[left] at (0,1.75) {$60\text{ m}$};
+
+  % Unknown distance between boats
+  \draw[<->] (D1) -- (D2) node[midway, fill=white] {$?$};
+  \draw[gray] (5.0,-0.1) -- (5.0,-0.8);
+  \draw[gray] (9.6,-0.1) -- (9.6,-0.8);
+
+  % Dots at points
+  \fill (W) circle (2pt);
+  \fill (C) circle (1.5pt);
+  \fill (B) circle (2pt);
+  \fill (A) circle (2pt);
+\end{tikzpicture}

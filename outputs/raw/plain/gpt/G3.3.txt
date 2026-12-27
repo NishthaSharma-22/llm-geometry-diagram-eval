@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,2);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.8,0);
+\coordinate (D) at (6.4,2);
+\coordinate (E) at (6.4,0);
+\coordinate (F) at (11.2,0);
+\coordinate (Bup) at (0,0.3);
+\coordinate (Bcorner) at (0.3,0.3);
+\coordinate (Bright) at (0.3,0);
+\coordinate (Eup) at (6.4,0.3);
+\coordinate (Ecorner) at (6.7,0.3);
+\coordinate (Eright) at (6.7,0);
+
+\draw (A) -- node[midway,left] {$5$} (B) -- (C)
+  -- node[midway,above] {$13$} cycle;
+\draw (D) -- node[midway,left] {$5$} (E)
+  -- node[midway,below] {$?$} (F)
+  -- node[midway,above] {$13$} cycle;
+\draw (Bup) -- (Bcorner) -- (Bright);
+\draw (Eup) -- (Ecorner) -- (Eright);
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+\end{tikzpicture}

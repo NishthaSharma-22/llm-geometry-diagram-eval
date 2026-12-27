@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+  \coordinate (A) at (1.905,4.085);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (3,0);
+  \coordinate (D) at (4.6,0);
+
+  \draw (B) -- (A) -- (C);
+  \draw (B) -- (C) -- (D);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+
+  \pic[draw, "$40^\circ$", angle radius=8mm, angle eccentricity=1.55] {angle=B--A--C};
+  \pic[draw, "$65^\circ$", angle radius=7mm, angle eccentricity=1.65] {angle=C--B--A};
+  \pic[draw, "$x$", angle radius=8mm, angle eccentricity=1.35] {angle=D--C--A};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  \coordinate (A) at (1.6,3.4);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (5.7,0);
+  \coordinate (D) at (8,0);
+
+  \draw (A) -- (B) -- (D);
+  \draw (A) -- (C);
+
+  \node[above] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \pic[draw, "$({2x+15})^\circ$", angle radius=7mm, angle eccentricity=2.1]
+    {angle=B--A--C};
+  \pic[draw, "$({x+35})^\circ$", angle radius=7mm, angle eccentricity=2.2]
+    {angle=C--B--A};
+  \pic[draw, "$?$", angle radius=7mm, angle eccentricity=1.6]
+    {angle=A--C--B};
+  \pic[draw, "$({5x-10})^\circ$", angle radius=9mm, angle eccentricity=1.8]
+    {angle=D--C--A};
+\end{tikzpicture}

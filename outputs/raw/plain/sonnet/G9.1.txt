@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.9]
+% axes
+\draw[->, gray] (-0.5,0) -- (8.5,0) node[right] {$x$};
+\draw[->, gray] (0,-0.5) -- (0,7.5) node[above] {$y$};
+% ticks
+\foreach \x in {1,...,8} \draw[gray] (\x,0.08) -- (\x,-0.08) node[below, font=\scriptsize] {\x};
+\foreach \y in {1,...,7} \draw[gray] (0.08,\y) -- (-0.08,\y) node[left, font=\scriptsize] {\y};
+% points
+\coordinate (A) at (1,2);
+\coordinate (B) at (7,2);
+\coordinate (C) at (4,6);
+\coordinate (M) at (4,2);
+\coordinate (O) at (0,0);
+% triangle
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+% dashed guides
+\draw[dotted, gray] (A) -- (1,0);
+\draw[dotted, gray] (B) -- (7,0);
+\draw[dotted, gray] (C) -- (4,0);
+\draw[dotted, gray] (A) -- (0,2);
+\draw[dotted, gray] (C) -- (0,6);
+% vertices
+\foreach \P in {A,B,C} \fill (\P) circle (2pt);
+% midpoint of AB marked as unknown
+\fill (M) circle (2pt);
+\node[below, font=\small] at (4,1.95) {$M\,?$};
+% labels
+\node[below left] at (A) {$A(1,2)$};
+\node[below right] at (B) {$B(7,2)$};
+\node[above] at (C) {$C(4,6)$};
+% AC length unknown
+\node[left, font=\small] at (2.4,4.4) {$AC=\,?$};
+\end{tikzpicture}

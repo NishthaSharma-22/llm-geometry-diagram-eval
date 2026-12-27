@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.65]
+  \coordinate (O) at (2,-1);
+  \coordinate (P) at (5,3);
+  \coordinate (Q) at (-1,3);
+  \coordinate (EquationLabel) at (2,-7);
+  \coordinate (QuestionLabel) at (8,3);
+
+  \pgfextractx{\dimen0}{\pgfpointdiff{\pgfpointanchor{O}{center}}{\pgfpointanchor{P}{center}}}
+  \pgfextracty{\dimen2}{\pgfpointdiff{\pgfpointanchor{O}{center}}{\pgfpointanchor{P}{center}}}
+  \pgfmathsetlengthmacro{\CircleRadius}{veclen(\the\dimen0,\the\dimen2)}
+
+  \draw (O) circle[radius=\CircleRadius];
+  \draw (O) -- node[midway,below right] {$r=?$} (P);
+  \fill (O) circle[radius=2pt] node[below left] {$O(2,-1)$};
+  \fill (P) circle[radius=2pt] node[above right] {$P(5,3)$};
+
+  \node at (EquationLabel) {Circle equation: \(?\)};
+  \node[anchor=west,align=left] at (QuestionLabel)
+    {$Q(-1,3)$\\On the circle?};
+\end{tikzpicture}

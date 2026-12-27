@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,6);
+\coordinate (B) at (-3,0);
+\coordinate (C) at (3,0);
+\coordinate (D) at (-2,2);
+\coordinate (E) at (2,2);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (D) -- (E);
+\draw[->,thick] (-0.25,2) -- (0.25,2);
+\draw[->,thick] (-0.25,0) -- (0.25,0);
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[right] at (E) {$E$};
+\node[above left] at (-1,4) {$AD=4$};
+\node[left] at (-2.5,1) {$DB=2$};
+\node[below] at (0,1.9) {$DE=5$};
+\node[below] at (0,-0.1) {$BC=?$};
+\end{tikzpicture}

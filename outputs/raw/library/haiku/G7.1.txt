@@ -1,0 +1,31 @@
+```latex
+\begin{tikzpicture}
+  % Points on the circle (center O at origin, radius 3)
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-2.60,1.50);
+  \coordinate (C) at (1.22,2.74);
+  \coordinate (B) at (1.50,-2.60);
+
+  % Circle
+  \draw (O) circle (3);
+
+  % Chords and radii
+  \draw (A) -- (B) -- (C);
+  \draw (O) -- (A);
+  \draw (O) -- (C);
+
+  % Arc AC (not containing B) with given measure
+  \draw[very thick] (A) arc (150:66:3);
+  \node at (108:3.6) {$84^\circ$};
+
+  % Unknown angles
+  \pic [draw, angle radius=0.6cm, "$?$"] {angle = A--O--C};
+  \pic [draw, angle radius=0.6cm, "$?$"] {angle = A--B--C};
+
+  % Points
+  \fill (O) circle (1.2pt) node[above left] {$O$};
+  \fill (A) circle (1.5pt) node[left] {$A$};
+  \fill (B) circle (1.5pt) node[below] {$B$};
+  \fill (C) circle (1.5pt) node[above right] {$C$};
+\end{tikzpicture}
+```

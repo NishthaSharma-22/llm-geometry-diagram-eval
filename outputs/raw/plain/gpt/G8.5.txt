@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.65]
+\coordinate (O) at (0,0);
+\coordinate (A) at (5,0);
+\coordinate (B) at (3.535534,3.535534);
+\coordinate (C) at (0,5);
+\coordinate (D) at (-3.535534,3.535534);
+\coordinate (E) at (-5,0);
+\coordinate (F) at (-3.535534,-3.535534);
+\coordinate (G) at (0,-5);
+\coordinate (H) at (3.535534,-3.535534);
+\coordinate (Q) at (0,-2.4);
+
+\draw[gray] (O) circle[radius=5];
+\draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- (G) -- (H) -- cycle;
+\draw (O) -- node[above,midway] {$5$} (A);
+\fill (O) circle[radius=1.5pt];
+\node[above left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[above left] at (D) {$D$};
+\node[left] at (E) {$E$};
+\node[below left] at (F) {$F$};
+\node[below] at (G) {$G$};
+\node[below right] at (H) {$H$};
+\node at (Q) {$\mathrm{Area} = {?}$};
+\end{tikzpicture}

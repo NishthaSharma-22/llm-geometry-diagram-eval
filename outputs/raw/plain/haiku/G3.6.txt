@@ -1,0 +1,41 @@
+```latex
+\begin{tikzpicture}[thick, scale=1]
+  % Points
+  \coordinate (A) at (0,4);
+  \coordinate (B) at (-2,0);
+  \coordinate (C) at (2,0);
+  \coordinate (D) at (-1,2);
+  \coordinate (E) at (1,2);
+  \coordinate (P) at (0,1.33);
+
+  % Triangle and cevians
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (B) -- (E);
+  \draw (C) -- (D);
+
+  % Tick marks: AB = AC (single)
+  \draw (-1.6,1.05) -- (-1.4,0.95);
+  \draw (1.4,0.95) -- (1.6,1.05);
+
+  % Tick marks: AD = AE (double)
+  \draw (-0.7,3.15) -- (-0.5,3.05);
+  \draw (-0.5,3.0) -- (-0.3,2.9);
+  \draw (0.5,3.05) -- (0.7,3.15);
+  \draw (0.3,2.9) -- (0.5,3.0);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[right] at (E) {$E$};
+  \node[below] at (P) {$P$};
+
+  % Segment labels
+  \node at (-0.7,0.6) {$2x+3$};
+  \node at (0.7,0.6) {$4x-5$};
+
+  % Unknowns
+  \node[draw, align=left, anchor=west] at (2.6,3.4) {$x = \ ?$\\[2pt] $CD = \ ?$};
+\end{tikzpicture}
+```

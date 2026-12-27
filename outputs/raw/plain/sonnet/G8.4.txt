@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.45]
+\coordinate (O) at (0,0);
+\coordinate (A) at (8,0);
+\coordinate (B) at (0,8);
+\coordinate (M) at (4,4);
+\coordinate (S) at (5,5);
+\coordinate (R1) at (1,0);
+\coordinate (R2) at (1,1);
+\coordinate (R3) at (0,1);
+
+\fill[gray!35] (A) -- (B) arc[start angle=90, end angle=0, radius=8] -- cycle;
+\draw (O) circle (8);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (A) -- (B);
+\draw (R1) -- (R2) -- (R3);
+
+\fill (O) circle (3pt);
+\fill (A) circle (3pt);
+\fill (B) circle (3pt);
+
+\node[below left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node[below] at (4,0) {$8$};
+\node[left] at (0,4) {$8$};
+\node at (2.3,2.3) {$90^\circ$};
+\node at (S) {$?$};
+\end{tikzpicture}

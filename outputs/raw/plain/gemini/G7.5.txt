@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,-3.3);
+  \coordinate (B) at (0,3.3);
+  \coordinate (C) at (3.3,-0.06);
+  \coordinate (D) at (-2.2,-2.46);
+  \coordinate (P) at (0,-1.5);
+
+  \draw[thick] (O) circle (3.3);
+  \draw[thick] (A) -- (B);
+  \draw[thick] (C) -- (D);
+
+  \fill (A) circle (1.5pt);
+  \fill (B) circle (1.5pt);
+  \fill (C) circle (1.5pt);
+  \fill (D) circle (1.5pt);
+  \fill (P) circle (1.5pt);
+
+  \node[below] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[above left] at (P) {$P$};
+
+  \node[right] at (0,-2.4) {$x = ?$};
+  \node[right] at (0,0.9) {$x + 5$};
+  \node[above left] at (-1.1,-1.98) {$4$};
+  \node[below right] at (1.65,-0.78) {$6$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-1.72,2.46);
+\coordinate (B) at (1.72,2.46);
+\coordinate (C) at (2.46,-1.72);
+\coordinate (D) at (-2.46,-1.72);
+\coordinate (P) at (0,0.74);
+\coordinate (L1) at (0,3.5);
+\coordinate (L2) at (0,-3.5);
+
+\draw (O) circle (3);
+\draw (A)--(C);
+\draw (B)--(D);
+\draw (A)--(B);
+\draw (A)--(D);
+
+\draw[very thick] (A) arc (125:55:3);
+\draw[very thick] (C) arc (-35:-145:-3);
+
+\foreach \p/\d in {A/above left, B/above right, C/below right, D/below left}
+  \fill (\p) circle (1.5pt) node[\d] {$\p$};
+\fill (P) circle (1.5pt) node[below=2pt] {$P$};
+
+\node at (L1) {$70^\circ$};
+\node at (L2) {$110^\circ$};
+
+\draw pic["?", draw, angle radius=0.6cm, angle eccentricity=1.6] {angle = B--P--A};
+\draw pic["?", draw, angle radius=1.2cm, angle eccentricity=1.4] {angle = B--D--A};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,4.33);
+\coordinate (B) at (2.5,0);
+\coordinate (C) at (0,0);
+\coordinate (W) at (0,4.8);
+\coordinate (G) at (3.1,0);
+\coordinate (R) at (0.23,0);
+\coordinate (S) at (0.23,0.23);
+\coordinate (T) at (0,0.23);
+\coordinate (U) at (1.83,0);
+\coordinate (L) at (1.25,2.165);
+\coordinate (H) at (0,2.165);
+\coordinate (D) at (1.61,0.48);
+\draw (W) -- (C) -- (G);
+\draw[thick] (A) -- (B);
+\draw (R) -- (S) -- (T);
+\draw (U) arc[start angle=180,end angle=120,radius=0.67];
+\fill (A) circle[radius=1.4pt] (B) circle[radius=1.4pt] (C) circle[radius=1.4pt];
+\node[left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below left] at (C) {$C$};
+\node[above right] at (L) {$10\,\text{ft}$};
+\node[left] at (H) {$?$};
+\node at (D) {$60^\circ$};
+\end{tikzpicture}

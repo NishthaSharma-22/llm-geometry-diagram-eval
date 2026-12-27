@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (5,0);
+\coordinate (C) at (6.09,3);
+\coordinate (D) at (1.09,3);
+\coordinate (arcA) at (0.6,0);
+\coordinate (arcB) at (5.205,0.564);
+\coordinate (arcC) at (5.49,3);
+\coordinate (arcD) at (0.885,2.436);
+\coordinate (labelA) at (0.95,0.62);
+\coordinate (labelB) at (4.48,0.74);
+\coordinate (labelC) at (5.23,2.39);
+\coordinate (labelD) at (1.61,2.26);
+
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+
+\draw (arcA) arc (0:70:0.6);
+\draw (arcB) arc (70:180:0.6);
+\draw (arcC) arc (180:250:0.6);
+\draw (arcD) arc (250:360:0.6);
+\node at (labelA) {$70^\circ$};
+\node at (labelB) {$?$};
+\node at (labelC) {$?$};
+\node at (labelD) {$?$};
+\end{tikzpicture}

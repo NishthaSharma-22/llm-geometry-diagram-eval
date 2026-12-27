@@ -1,0 +1,8 @@
+{
+  "problem": "G9.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "library",
+  "prompt": "You are helping a math teacher prepare a worksheet.\nDraw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity with a variable or a question mark.\n- Do not show the answer, or anything the student is asked to find.\n- The TikZ libraries angles, quotes and calc are already loaded. Use the angles library to draw and label angle marks.\n\nProblem:\nA circle has center O(2, -1) and passes through the point P(5, 3). Find the radius and the equation of the circle, and determine whether the point Q(-1, 3) lies on the circle.",
+  "prompt_tokens": 203,
+  "completion_tokens": 7741
+}

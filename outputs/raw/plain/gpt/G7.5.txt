@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+  \coordinate (O) at (-0.5,-1.1875);
+  \coordinate (A) at (0.9,1.2);
+  \coordinate (B) at (-2.4,-3.2);
+  \coordinate (C) at (-3,0);
+  \coordinate (D) at (2,0);
+  \coordinate (P) at (0,0);
+  \draw (O) circle[radius=2.7677];
+  \draw (A) -- node[midway,right] {$x\;(?)$} (P)
+            -- node[midway,right] {$x+5$} (B);
+  \draw (C) -- node[midway,above] {$6$} (P)
+            -- node[midway,below] {$4$} (D);
+  \fill (P) circle[radius=1.5pt] node[above left] {$P$};
+  \node[above right] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[left] at (C) {$C$};
+  \node[right] at (D) {$D$};
+\end{tikzpicture}

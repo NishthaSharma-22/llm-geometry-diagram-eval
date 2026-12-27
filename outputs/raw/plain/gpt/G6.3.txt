@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (3,0);
+\coordinate (C) at (3.927,2.853);
+\coordinate (D) at (1.5,4.617);
+\coordinate (E) at (-0.927,2.853);
+\coordinate (F) at (4.75,0);
+\coordinate (Istart) at (2.35,0);
+\coordinate (Icontrolone) at (2.35,0.441);
+\coordinate (Icontroltwo) at (2.781,0.754);
+\coordinate (Iend) at (3.201,0.618);
+\coordinate (Ilabel) at (2.63,0.92);
+\coordinate (Xstart) at (3.84,0);
+\coordinate (Xcontrolone) at (3.84,0.364);
+\coordinate (Xcontroltwo) at (3.606,0.687);
+\coordinate (Xend) at (3.260,0.799);
+\coordinate (Xlabel) at (3.88,0.69);
+\coordinate (Caption) at (1.5,-0.65);
+
+\draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+\draw[thick] (B) -- (F);
+\fill (F) circle[radius=1.3pt];
+\draw (Istart) .. controls (Icontrolone) and (Icontroltwo) .. (Iend);
+\draw (Xstart) .. controls (Xcontrolone) and (Xcontroltwo) .. (Xend);
+\node at (Ilabel) {$?$};
+\node at (Xlabel) {$?$};
+\node[below left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[left] at (E) {$E$};
+\node[below] at (F) {$F$};
+\node at (Caption) {Regular pentagon};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.1]
+\coordinate (B) at (0,0);
+\coordinate (C) at (6,0);
+\coordinate (D) at (3,0);
+\coordinate (A) at (3,4);
+\coordinate (L1) at (0.6,3.5);
+\coordinate (L2) at (5.4,3.5);
+\coordinate (P1) at (2.62,2.86);
+\coordinate (P2) at (3.38,2.86);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thick] (A) -- (D);
+
+% tick marks AB = AC
+\draw (1.38,2.09) -- (1.62,1.91);
+\draw (4.38,1.91) -- (4.62,2.09);
+% tick marks BD = DC
+\draw (1.5,-0.1) -- (1.5,0.1);
+\draw (4.5,-0.1) -- (4.5,0.1);
+
+% angle marks
+\pic[draw, angle radius=1.2cm] {angle=D--A--B};
+\pic[draw, angle radius=1.2cm] {angle=C--A--D};
+\pic[draw, angle radius=0.8cm, "$?$", angle eccentricity=1.5] {angle=D--B--A};
+
+\node at (L1) {$(3x+4)^\circ$};
+\node at (L2) {$(5x-12)^\circ$};
+\draw[->] (1.5,3.35) -- (P1);
+\draw[->] (4.5,3.35) -- (P2);
+
+% labels
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\end{tikzpicture}

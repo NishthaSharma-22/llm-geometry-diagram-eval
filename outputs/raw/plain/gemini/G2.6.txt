@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  \coordinate (C) at (0, 0);
+  \coordinate (B) at (4.8, 0);
+  \coordinate (A) at (0, 3.6);
+  \coordinate (R1) at (0, 0.4);
+  \coordinate (R2) at (0.4, 0.4);
+  \coordinate (R3) at (0.4, 0);
+  \coordinate (M_AC) at (0, 1.8);
+  \coordinate (M_BC) at (2.4, 0);
+  \coordinate (INFO) at (2.4, 1.8);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \draw (R1) -- (R2) -- (R3);
+
+  \node[left] at (A) {$A$};
+  \node[below left] at (C) {$C$};
+  \node[right] at (B) {$B$};
+
+  \node[left] at (M_AC) {$6$};
+  \node[below] at (M_BC) {$8$};
+
+  \node[anchor=south west, align=left, draw, rounded corners, inner sep=6pt] at (INFO) {
+    Circumradius $R = {?}$ \\
+    Inradius $r = {?}$ \\
+    Circumcenter = ? \\
+    Orthocenter = ?
+  };
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (A) at (-3,0);
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (3,0);
+  \coordinate (B) at (1.3,2.8);
+
+  \draw[thick] (A) -- (C);
+  \draw[thick] (O) -- (B);
+
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.3, "$115^\circ$"] {angle=A--O--B};
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$?$"] {angle=B--O--C};
+
+  \fill (A) circle (1.5pt) node[below left] {$A$};
+  \fill (O) circle (1.5pt) node[below] {$O$};
+  \fill (C) circle (1.5pt) node[below right] {$C$};
+  \fill (B) circle (1.5pt) node[above] {$B$};
+\end{tikzpicture}
+```

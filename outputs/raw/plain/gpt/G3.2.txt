@@ -1,0 +1,44 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0,0);
+  \coordinate (Q) at (4,0);
+  \coordinate (R) at (2.37,2.82);
+  \coordinate (X) at (5.5,0);
+  \coordinate (Y) at (9.5,0);
+  \coordinate (Z) at (7.87,2.82);
+  \coordinate (Parc) at (0.60,0);
+  \coordinate (Qarc) at (3.40,0);
+  \coordinate (Xarc) at (6.10,0);
+  \coordinate (Yarc) at (8.90,0);
+  \coordinate (Zarc) at (7.55,2.44);
+  \coordinate (Plabel) at (0.95,0.40);
+  \coordinate (Qlabel) at (3.19,0.46);
+  \coordinate (Xlabel) at (6.45,0.40);
+  \coordinate (Ylabel) at (8.69,0.46);
+  \coordinate (Zlabel) at (7.80,2.03);
+  \coordinate (PQlabel) at (2,0);
+  \coordinate (XYlabel) at (7.5,0);
+
+  \draw (P) -- (Q) -- (R) -- cycle;
+  \draw (X) -- (Y) -- (Z) -- cycle;
+
+  \draw (Parc) arc[start angle=0,end angle=50,radius=0.60];
+  \draw (Qarc) arc[start angle=180,end angle=120,radius=0.60];
+  \draw (Xarc) arc[start angle=0,end angle=50,radius=0.60];
+  \draw (Yarc) arc[start angle=180,end angle=120,radius=0.60];
+  \draw (Zarc) arc[start angle=230,end angle=300,radius=0.50];
+
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  \node[above] at (R) {$R$};
+  \node[below left] at (X) {$X$};
+  \node[below right] at (Y) {$Y$};
+  \node[above] at (Z) {$Z$};
+
+  \node at (Plabel) {$50^\circ$};
+  \node at (Qlabel) {$60^\circ$};
+  \node at (Xlabel) {$50^\circ$};
+  \node at (Ylabel) {$60^\circ$};
+  \node at (Zlabel) {$?$};
+  \node[below] at (PQlabel) {$8$};
+  \node[below] at (XYlabel) {$8$};
+\end{tikzpicture}

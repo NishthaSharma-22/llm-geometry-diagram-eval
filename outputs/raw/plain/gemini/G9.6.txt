@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.8]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,2);
+  \coordinate (C) at (8,6);
+  \coordinate (D) at (2,4);
+  \coordinate (Center) at (4,3);
+
+  \draw[step=1, gray!25, very thin] (-1,-1) grid (9,7);
+
+  \draw[->, thick] (-1,0) -- (9.5,0) node[right] {$x$};
+  \draw[->, thick] (0,-1) -- (0,7.5) node[above] {$y$};
+
+  \foreach \x in {2,4,6,8}
+    \draw (\x,0.1) -- (\x,-0.1) node[below, font=\footnotesize] {\x};
+  \foreach \y in {2,4,6}
+    \draw (0.1,\y) -- (-0.1,\y) node[left, font=\footnotesize] {\y};
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  \filldraw (A) circle (2pt) node[below left] {$A(0,0)$};
+  \filldraw (B) circle (2pt) node[below right] {$B(6,2)$};
+  \filldraw (C) circle (2pt) node[above right] {$C(8,6)$};
+  \filldraw (D) circle (2pt) node[above left] {$D(?,?)$};
+
+  \node[fill=white, inner sep=2pt, rounded corners=2pt] at (Center) {$\text{Area} = ?$};
+\end{tikzpicture}

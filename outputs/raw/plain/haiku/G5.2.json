@@ -1,0 +1,8 @@
+{
+  "problem": "G5.2",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "plain",
+  "prompt": "You are helping a math teacher prepare a worksheet. Draw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity or variable with a question mark.\n- Do not show the answer or anything the student is asked to find.\n- Do not use the angles or quotes TikZ libraries. Draw angle marks and labels with basic commands such as \\draw and \\node.\n\nProblem:\nA 10-foot ladder AB leans against a vertical wall, with its top A touching the wall and its foot B on level ground. Let C be the point where the wall meets the ground. The ladder makes a 60 degree angle with the ground. How high up the wall does the ladder reach?",
+  "prompt_tokens": 332,
+  "completion_tokens": 1639
+}

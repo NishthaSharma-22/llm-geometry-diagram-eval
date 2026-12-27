@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.7]
+\coordinate (P) at (-3,1);
+\coordinate (Q) at (5,7);
+\coordinate (Xleft) at (-4,0);
+\coordinate (Xright) at (7,0);
+\coordinate (Ybottom) at (0,-1);
+\coordinate (Ytop) at (0,9);
+\coordinate (GridBottomLeft) at (-4,-1);
+\coordinate (GridTopRight) at (7,9);
+
+\draw[gray!25, very thin] (GridBottomLeft) grid (GridTopRight);
+\draw[->] (Xleft) -- (Xright) node[right] {$x$};
+\draw[->] (Ybottom) -- (Ytop) node[above] {$y$};
+\draw[thick] (P) -- (Q) node[midway, above left] {$?$};
+\fill (P) circle (2pt) node[above left] {$P(-3,1)$};
+\fill (Q) circle (2pt) node[above right] {$Q(5,7)$};
+\end{tikzpicture}

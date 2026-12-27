@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (5,0);
+  \coordinate (A) at (1.8,2.4);
+  \coordinate (R1) at (1.59,2.12);
+  \coordinate (R2) at (1.87,1.91);
+  \coordinate (R3) at (2.08,2.19);
+
+  \draw[thick] (O) circle (3);
+
+  \draw[thick] (O) -- (A) node[midway, above left] {$3$};
+  \draw[thick] (A) -- (P) node[midway, above right] {$?$};
+  \draw[thick] (O) -- (P) node[midway, below] {$5$};
+
+  \draw (R1) -- (R2) -- (R3);
+
+  \fill (O) circle (1.5pt) node[below left] {$O$};
+  \fill (P) circle (1.5pt) node[right] {$P$};
+  \fill (A) circle (1.5pt) node[above] {$A$};
+\end{tikzpicture}

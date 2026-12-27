@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (6,2.5);
+  \coordinate (D) at (0,2.5);
+  \draw (A) -- node[midway,below] {$12$} (B)
+            -- node[midway,right] {$5$} (C) -- (D) -- cycle;
+  \draw (A) -- node[midway,above] {$x$} (C);
+  \pic[draw,angle radius=4mm] {right angle=C--B--A};
+\end{tikzpicture}

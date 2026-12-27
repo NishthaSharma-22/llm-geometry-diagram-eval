@@ -1,0 +1,39 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (-1.93,2.30);
+\coordinate (B) at (1.5,2.6);
+\coordinate (C) at (2.82,-1.03);
+\coordinate (D) at (-1.93,-2.30);
+\coordinate (P) at (0.23,0.79);
+\coordinate (M1) at (0,3.9);
+\coordinate (M2) at (-3.0,-0.2);
+
+\draw (O) circle (3);
+\draw (A) -- (C);
+\draw (B) -- (D);
+\draw (A) -- (B);
+\draw (A) -- (D);
+\draw (C) -- (D);
+
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (D) circle (1.5pt);
+\fill (P) circle (1.5pt);
+
+\node[above left] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[right] at (0.3,0.62) {$P$};
+
+\node at (-0.2,3.45) {$70^\circ$};
+\node at (0.2,-3.5) {$110^\circ$};
+
+\draw ([shift=(55:0.4)]P) arc (55:145:0.4);
+\node at (0.0,1.45) {?};
+
+\draw ([shift=(55:0.8)]D) arc (55:90:0.8);
+\node at (-1.45,-1.2) {?};
+
+\end{tikzpicture}

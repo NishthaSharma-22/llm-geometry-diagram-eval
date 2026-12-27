@@ -1,0 +1,37 @@
+```latex
+\begin{tikzpicture}
+  % Points on the circle
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-1.5,-2.6);
+  \coordinate (B) at (0,3);
+  \coordinate (C) at (2.43,-1.76);
+  \coordinate (L84) at (0.73,-3.48);
+  \coordinate (Q1) at (0.10,2.0);
+
+  % Circle
+  \draw (O) circle (3);
+
+  % Triangle sides and radii
+  \draw (A) -- (B) -- (C);
+  \draw (O) -- (A);
+  \draw (O) -- (C);
+
+  % Center and vertices
+  \fill (O) circle (1.2pt) node[below left] {$O$};
+  \fill (A) circle (1.2pt) node[below left] {$A$};
+  \fill (B) circle (1.2pt) node[above] {$B$};
+  \fill (C) circle (1.2pt) node[right] {$C$};
+
+  % Given: arc AC (not containing B) is 84 degrees
+  \draw[very thick] (O) ++(240:3) arc (240:324:3);
+  \node at (L84) {$84^\circ$};
+
+  % Unknown angle AOC: angle mark at O with question mark
+  \draw (O) ++(240:0.8) arc (240:324:0.8);
+  \node at (282:1.25) {$?$};
+
+  % Unknown angle ABC: angle mark at B with question mark
+  \draw (B) ++(255:0.6) arc (255:297:0.6);
+  \node at (Q1) {$?$};
+\end{tikzpicture}
+```

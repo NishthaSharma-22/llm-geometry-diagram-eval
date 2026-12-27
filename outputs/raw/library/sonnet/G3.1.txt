@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+\coordinate (B) at (0,0);
+\coordinate (C) at (4.2,0);
+\coordinate (A) at (2.3,1.93);
+\coordinate (E) at (6,0);
+\coordinate (F) at (10.2,0);
+\coordinate (D) at (8.3,1.93);
+
+\draw[thick] (A)--(B)--(C)--cycle;
+\draw[thick] (D)--(E)--(F)--cycle;
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+
+\node[above left] at ($(A)!0.5!(B)$) {$5$};
+\node[below] at ($(B)!0.5!(C)$) {$7$};
+\node[above left] at ($(D)!0.5!(E)$) {$5$};
+\node[below] at ($(E)!0.5!(F)$) {$7$};
+
+\draw pic[draw, angle radius=0.8cm, "$40^\circ$", angle eccentricity=1.6] {angle = C--B--A};
+\draw pic[draw, angle radius=0.8cm, "$40^\circ$", angle eccentricity=1.6] {angle = F--E--D};
+\end{tikzpicture}

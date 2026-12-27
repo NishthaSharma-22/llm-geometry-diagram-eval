@@ -1,0 +1,34 @@
+```latex
+\begin{tikzpicture}
+  % Points
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (5,0);
+  \coordinate (A) at (1.8,2.4);
+
+  % Circle with center O and radius 3
+  \draw (O) circle (3);
+
+  % Segments: radius OA, line OP, tangent PA
+  \draw (O) -- (A);
+  \draw (O) -- (P);
+  \draw (P) -- (A);
+
+  % Right angle mark at A (tangent perpendicular to radius)
+  \draw (1.62,2.16) -- (1.86,1.98) -- (2.04,2.22);
+
+  % Points and labels
+  \fill (O) circle (1.5pt);
+  \fill (P) circle (1.5pt);
+  \fill (A) circle (1.5pt);
+  \node[below left] at (O) {$O$};
+  \node[below right] at (P) {$P$};
+  \node[above left] at (A) {$A$};
+
+  % Given lengths
+  \node at (0.5,1.5) {$3$};
+  \node at (2.5,-0.5) {$5$};
+
+  % Unknown length
+  \node at (3.9,1.7) {$PA=\,?$};
+\end{tikzpicture}
+```

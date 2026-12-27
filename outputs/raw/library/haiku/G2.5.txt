@@ -1,0 +1,21 @@
+```latex
+\begin{tikzpicture}[thick, scale=1.2]
+  \coordinate (A) at (1,3);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4,0);
+  \coordinate (D) at (6,0);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (C) -- (D);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+
+  \pic [draw, angle radius=0.7cm, "$2x+15^\circ$"] {angle=B--A--C};
+  \pic [draw, angle radius=0.7cm, "$x+35^\circ$"] {angle=A--B--C};
+  \pic [draw, angle radius=0.9cm, "$5x-10^\circ$"] {angle=A--C--D};
+  \pic [draw, angle radius=0.5cm, "$?$"] {angle=B--C--A};
+\end{tikzpicture}
+```

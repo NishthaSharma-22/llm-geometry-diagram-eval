@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  % Coordinates of the vertices
+  \coordinate (A) at (1.2, 0.5);
+  \coordinate (B) at (4.8, 0.5);
+  \coordinate (C) at (5.8, 3.0);
+  \coordinate (D) at (3.2, 5.2);
+  \coordinate (E) at (0.5, 3.2);
+
+  % Draw the pentagon
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+
+  % Vertex labels
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[left] at (E) {$E$};
+
+  % Angle arcs
+  \draw (1.7, 0.5) arc (0:105:0.5);
+  \draw (4.3, 0.5) arc (180:68:0.5);
+  \draw (5.61, 2.54) arc (248:140:0.5);
+  \draw (3.58, 4.88) arc

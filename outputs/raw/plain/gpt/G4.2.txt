@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,3);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4,0);
+\coordinate (D) at (6,4.5);
+\coordinate (E) at (6,0);
+\coordinate (F) at (12,0);
+\draw (A) -- node[left] {$6$} (B) -- node[below] {$8$} (C) -- cycle;
+\draw (D) -- node[left] {$9$} (E) -- node[below] {$?$} (F) -- cycle;
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+\node at (6,-1.2) {$\triangle ABC \sim \triangle DEF$};
+\end{tikzpicture}

@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.8]
+\coordinate (A) at (3,6);
+\coordinate (B) at (0,0);
+\coordinate (C) at (7.5,0);
+\coordinate (D) at (1,2);
+\coordinate (E) at (6,2);
+
+\draw[thick] (A)--(B)--(C)--cycle;
+\draw[thick] (D)--(E);
+
+% parallel marks
+\node[sloped,font=\scriptsize] at ($(D)!0.5!(E)$) {$>$};
+\node[sloped,font=\scriptsize] at ($(B)!0.5!(C)$) {$>$};
+
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (D) circle (1.5pt);
+\fill (E) circle (1.5pt);
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[right] at (E) {$E$};
+
+% lengths
+\node[left] at ($(A)!0.5!(D)$) {$4$};
+\node[left] at ($(D)!0.5!(B)$) {$2$};
+\node[above] at ($(D)!0.5!(E)$) {$5$};
+\node[below] at ($(B)!0.5!(C)$) {$?$};
+\end{tikzpicture}

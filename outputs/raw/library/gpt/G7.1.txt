@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (2.007392,2.229434);
+  \coordinate (B) at (0,-3);
+  \coordinate (C) at (-2.007392,2.229434);
+  \coordinate (ArcLabel) at (0,3.35);
+
+  \draw (O) circle[radius=3];
+  \draw[very thick,blue] (A) arc[start angle=48,end angle=132,radius=3];
+  \node[blue] at (ArcLabel) {$84^\circ$};
+
+  \draw (A) -- (O) -- (C);
+  \draw (A) -- (B) -- (C);
+  \pic[draw,"$x$",angle radius=9mm,angle eccentricity=1.35] {angle=A--O--C};
+  \pic[draw,"$y$",angle radius=9mm,angle eccentricity=1.35] {angle=A--B--C};
+
+  \fill (A) circle[radius=1.5pt] node[above right] {$A$};
+  \fill (B) circle[radius=1.5pt] node[below] {$B$};
+  \fill (C) circle[radius=1.5pt] node[above left] {$C$};
+  \fill (O) circle[radius=1.5pt] node[below] {$O$};
+\end{tikzpicture}

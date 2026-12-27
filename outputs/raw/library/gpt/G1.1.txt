@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-3,0);
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (3,0);
+  \coordinate (B) at (1.27,2.72);
+
+  \draw (A) -- (O) -- (C);
+  \draw (O) -- (B);
+  \fill (A) circle (1.4pt) node[below] {$A$};
+  \fill (O) circle (1.4pt) node[below] {$O$};
+  \fill (C) circle (1.4pt) node[below] {$C$};
+  \fill (B) circle (1.4pt) node[above] {$B$};
+
+  \pic[draw, angle radius=9mm, angle eccentricity=1.45, "$115^\circ$"] {angle=B--O--A};
+  \pic[draw, angle radius=9mm, angle eccentricity=1.45, "$x$"] {angle=C--O--B};
+\end{tikzpicture}

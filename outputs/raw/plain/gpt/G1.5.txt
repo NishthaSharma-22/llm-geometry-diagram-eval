@@ -1,0 +1,54 @@
+\begin{tikzpicture}[scale=1.4]
+  \coordinate (A) at (-1.35,3);
+  \coordinate (B) at (3.35,3);
+  \coordinate (C) at (-1.35,0);
+  \coordinate (D) at (3.35,0);
+  \coordinate (E) at (0,3);
+  \coordinate (F) at (1.092,0);
+  \coordinate (G) at (2.142,1.5);
+  \coordinate (P) at (-0.95,3);
+  \coordinate (Q) at (-0.65,3);
+  \coordinate (R) at (-0.95,0);
+  \coordinate (S) at (-0.65,0);
+  \coordinate (ETop) at (-0.22,3.604);
+  \coordinate (FBottom) at (1.312,-0.604);
+  \coordinate (EOuter) at (0.94,3);
+  \coordinate (EFirst) at (0.489,2.974);
+  \coordinate (ESecond) at (0.386,2.698);
+  \coordinate (FOuter) at (1.812,0);
+  \coordinate (FFirst) at (1.521,0.023);
+  \coordinate (FFirstDouble) at (1.591,0.026);
+  \coordinate (FSecond) at (1.320,0.365);
+  \coordinate (FSecondDouble) at (1.357,0.424);
+  \coordinate (GArc) at (1.855,1.701);
+  \coordinate (GivenLabel) at (1.19,2.69);
+  \coordinate (EUnknown) at (0.46,2.32);
+  \coordinate (FUnknown) at (1.97,0.52);
+  \coordinate (GUnknown) at (1.62,1.41);
+
+  \draw (A) -- (B) (C) -- (D);
+  \draw[->] (P) -- (Q);
+  \draw[->] (R) -- (S);
+  \draw (ETop) -- (FBottom);
+  \draw (E) -- (G) -- (F);
+
+  \draw (EOuter) arc[start angle=0,end angle=-70,radius=0.94];
+  \draw (EFirst) arc[start angle=-3,end angle=-32,radius=0.49];
+  \draw (ESecond) arc[start angle=-38,end angle=-67,radius=0.49];
+
+  \draw (FOuter) arc[start angle=0,end angle=110,radius=0.72];
+  \draw (FFirst) arc[start angle=3,end angle=52,radius=0.43];
+  \draw (FFirstDouble) arc[start angle=3,end angle=52,radius=0.50];
+  \draw (FSecond) arc[start angle=58,end angle=107,radius=0.43];
+  \draw (FSecondDouble) arc[start angle=58,end angle=107,radius=0.50];
+
+  \draw (GArc) arc[start angle=145,end angle=235,radius=0.35];
+
+  \node at (GivenLabel) {$70^\circ$};
+  \node at (EUnknown) {$?$};
+  \node at (FUnknown) {$?$};
+  \node at (GUnknown) {$?$};
+
+  \foreach \pt/\pos in {A/left,B/right,C/left,D/right,E/above right,F/below left,G/right}
+    \fill (\pt) circle (1.1pt) node[\pos] {$\pt$};
+\end{tikzpicture}

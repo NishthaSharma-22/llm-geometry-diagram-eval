@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=0.6]
+\coordinate (O) at (0,0);
+\coordinate (A) at (5,0);
+\coordinate (B) at (3.5355,3.5355);
+\coordinate (C) at (0,5);
+\coordinate (D) at (-3.5355,3.5355);
+\coordinate (E) at (-5,0);
+\coordinate (F) at (-3.5355,-3.5355);
+\coordinate (G) at (0,-5);
+\coordinate (H) at (3.5355,-3.5355);
+
+\draw (O) circle (5);
+\draw[thick] (A)--(B)--(C)--(D)--(E)--(F)--(G)--(H)--cycle;
+\draw (O)--(A) node[midway,above] {5};
+
+\fill (O) circle (2pt);
+\foreach \p in {A,B,C,D,E,F,G,H} \fill (\p) circle (2pt);
+
+\node[below left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[above left] at (D) {$D$};
+\node[left] at (E) {$E$};
+\node[below left] at (F) {$F$};
+\node[below] at (G) {$G$};
+\node[below right] at (H) {$H$};
+\end{tikzpicture}

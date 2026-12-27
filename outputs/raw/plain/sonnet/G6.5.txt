@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=0.7]
+\coordinate (A) at (0,0);
+\coordinate (B) at (14,0);
+\coordinate (C) at (11,4);
+\coordinate (D) at (3,4);
+\coordinate (H) at (3,0);
+\coordinate (R1) at (3,0.5);
+\coordinate (R2) at (3.5,0.5);
+\coordinate (R3) at (3.5,0);
+\coordinate (LAB) at (7,-0.8);
+\coordinate (LCD) at (7,4.8);
+\coordinate (LAD) at (0.9,2.2);
+\coordinate (LBC) at (13.1,2.2);
+\coordinate (LH) at (2.4,2);
+
+\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+\draw[dashed] (D) -- (H);
+\draw (R1) -- (R2) -- (R3);
+
+\node[below left] at (A) {A};
+\node[below right] at (B) {B};
+\node[above right] at (C) {C};
+\node[above left] at (D) {D};
+
+\node at (LAB) {14};
+\node at (LCD) {8};
+\node at (LAD) {5};
+\node at (LBC) {5};
+\node at (LH) {?};
+\end{tikzpicture}

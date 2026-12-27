@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,3);
+\coordinate (A) at (0,0);
+\coordinate (P) at (4,0);
+\coordinate (R) at (0,0.25);
+\coordinate (S) at (0.25,0.25);
+\coordinate (T) at (0.25,0);
+\draw (O) circle (3);
+\draw (O) -- node[midway,left] {$3$} (A)
+          -- node[midway,below] {$?$} (P)
+          -- node[midway,above right] {$5$} (O);
+\draw (R) -- (S) -- (T);
+\fill (O) circle (1.5pt) node[above] {$O$};
+\fill (A) circle (1.5pt) node[below] {$A$};
+\fill (P) circle (1.5pt) node[right] {$P$};
+\end{tikzpicture}

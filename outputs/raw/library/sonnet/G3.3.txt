@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.5]
+\coordinate (B) at (0,0);
+\coordinate (A) at (0,5);
+\coordinate (C) at (12,0);
+\coordinate (E) at (15,0);
+\coordinate (D) at (15,5);
+\coordinate (F) at (27,0);
+
+\draw[thick] (A)--(B)--(C)--cycle;
+\draw[thick] (D)--(E)--(F)--cycle;
+
+\pic[draw, angle radius=4mm] {right angle=C--B--A};
+\pic[draw, angle radius=4mm] {right angle=F--E--D};
+
+\node[above left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+
+\node[left] at ($(A)!0.5!(B)$) {$5$};
+\node[above right] at ($(A)!0.5!(C)$) {$13$};
+\node[left] at ($(D)!0.5!(E)$) {$5$};
+\node[above right] at ($(D)!0.5!(F)$) {$13$};
+\node[below] at ($(E)!0.5!(F)$) {$EF=\,?$};
+\end{tikzpicture}

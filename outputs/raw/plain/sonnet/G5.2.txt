@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+\coordinate (C) at (0,0);
+\coordinate (B) at (5,0);
+\coordinate (A) at (0,8.66);
+\coordinate (G1) at (-1,0);
+\coordinate (G2) at (6.5,0);
+\coordinate (W2) at (0,9.5);
+\coordinate (R1) at (0.4,0);
+\coordinate (R2) at (0.4,0.4);
+\coordinate (R3) at (0,0.4);
+\coordinate (P1) at (4.2,0);
+\coordinate (P2) at (4.6,0.69);
+\coordinate (M) at (3.3,4.6);
+\coordinate (H) at (-0.6,4.33);
+\coordinate (L60) at (3.9,0.6);
+
+\draw[thick] (G1) -- (G2);
+\draw[thick] (C) -- (W2);
+\draw[very thick] (A) -- (B);
+\draw (R1) -- (R2) -- (R3);
+\draw (P1) arc (180:120:0.8);
+
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+
+\node[above right] at (A) {A};
+\node[below right] at (B) {B};
+\node[below left] at (C) {C};
+\node at (M) {10 ft};
+\node at (H) {?};
+\node at (L60) {$60^\circ$};
+\end{tikzpicture}

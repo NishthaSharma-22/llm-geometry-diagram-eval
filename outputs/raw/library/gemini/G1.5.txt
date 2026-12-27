@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-0.5, 3);
+  \coordinate (B) at (5.5, 3);
+  \coordinate (C) at (0.5, 0);
+  \coordinate (D) at (6.5, 0);
+  \coordinate (E) at (2, 3);
+  \coordinate (F) at (3.09, 0);
+  \coordinate (G) at (4.14, 1.5);
+
+  \draw[thick] (A) -- (B);
+  \draw[thick] (C) -- (D);
+  \draw[thick] (E) -- (F);
+  \draw[thick] (E) -- (G);
+  \draw[thick] (F) -- (G);
+
+  \node[above] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above] at (E) {$E$};
+  \node[below] at (F) {$F$};
+  \node[right] at (G) {$G$};
+
+  \pic ["$70^\circ$", draw, angle radius=12mm] {angle=F--E--B};
+  \pic ["?", draw, angle radius=6mm] {angle=F--E--G};
+  \pic ["?", draw, angle radius=11mm] {angle=D--F--E};
+  \pic ["?", draw, angle radius=6mm] {angle=E--G--F};
+\end{tikzpicture}

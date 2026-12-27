@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (3, 0);
+  \coordinate (B) at (1.5, 2.598);
+  \coordinate (C) at (-1.5, 2.598);
+  \coordinate (D) at (-3, 0);
+  \coordinate (E) at (-1.5, -2.598);
+  \coordinate (F) at (1.5, -2.598);
+  \coordinate (T) at (0, 2.8);
+  \coordinate (L) at (0.5, 3.6);
+
+  \fill[gray!25] (O) circle (3);
+  \fill[white] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+
+  \draw[thick] (O) circle (3);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+
+  \draw[dashed, thick] (O) -- (A) node[midway, below] {$6$};
+
+  \fill (O) circle (1.5pt) node[above left] {$O$};
+  \node[right] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[above left] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+
+  \draw[->, thick] (L) -- (T);
+  \node[above] at (L) {Area = ?};
+\end{tikzpicture}

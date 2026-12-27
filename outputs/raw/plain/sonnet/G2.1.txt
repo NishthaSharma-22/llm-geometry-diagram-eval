@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (6,0);
+\coordinate (C) at (4.19,4.49);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+
+\draw (0.8,0) arc (0:47:0.8);
+\draw (5.2,0) arc (180:112:0.8);
+\draw (3.64,3.90) arc (227:292:0.8);
+
+\node at (1.25,0.3) {$47^\circ$};
+\node at (5.0,0.4) {$68^\circ$};
+\node at (4.2,3.5) {?};
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\end{tikzpicture}

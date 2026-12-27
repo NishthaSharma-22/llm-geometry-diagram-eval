@@ -1,0 +1,34 @@
+```latex
+\begin{tikzpicture}[scale=0.45, thick]
+  % Circle
+  \coordinate (O) at (0,0);
+  \draw (O) circle (6);
+  \fill (O) circle (1.5pt);
+
+  % Points on the circle and intersection point
+  \coordinate (A) at (-5.92,-1);
+  \coordinate (B) at (5.92,-1);
+  \coordinate (C) at (3,5.2);
+  \coordinate (D) at (-4.45,-4.03);
+  \coordinate (P) at (-2,-1);
+
+  % Chords
+  \draw (A) -- (B);
+  \draw (C) -- (D);
+
+  % Points
+  \foreach \X/\Lab/\pos in {A/A/left, B/B/right, C/C/above right, D/D/below left, P/P/below} {
+    \fill (\X) circle (2pt);
+    \node[\pos] at (\X) {$\Lab$};
+  }
+
+  % Segment labels
+  \node[below] at ($(A)!0.5!(P)$) {$x = \ ?$};
+  \node[below] at ($(P)!0.5!(B)$) {$x+5$};
+  \node[above right] at ($(P)!0.5!(C)$) {$6$};
+  \node[below left] at ($(P)!0.5!(D)$) {$4$};
+
+  % Unknown chord length
+  \node[above] at (0,-1) {$AB = \ ?$};
+\end{tikzpicture}
+```

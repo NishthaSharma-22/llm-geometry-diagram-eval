@@ -1,0 +1,50 @@
+\begin{tikzpicture}
+  % Define coordinates for lines
+  \coordinate (L1) at (-1, 3);
+  \coordinate (L2) at (6, 3);
+  \coordinate (M1) at (-1, 0);
+  \coordinate (M2) at (6, 0);
+
+  % Define transversal points
+  \coordinate (T1) at (3.5, 4);
+  \coordinate (T2) at (1.1, -1);
+
+  % Intersections
+  \coordinate (X) at (3, 3);
+  \coordinate (Y) at (1.6, 0);
+
+  % Points on line l
+  \coordinate (P) at (0.8, 3);
+  \coordinate (Q) at (4.8, 3);
+
+  % Points on line m
+  \coordinate (R) at (0, 0);
+  \coordinate (S) at (4, 0);
+
+  % Draw parallel lines l and m
+  \draw[thick, <->] (L1) -- (L2) node[right] {$l$};
+  \draw[thick, <->] (M1) -- (M2) node[right] {$m$};
+
+  % Draw transversal line t
+  \draw[thick, <->] (T2) -- (T1) node[above] {$t$};
+
+  % Draw points
+  \fill (P) circle (1.5pt) node[above] {$P$};
+  \fill (Q) circle (1.5pt) node[above] {$Q$};
+  \fill (X) circle (1.5pt) node[above right] {$X$};
+  \fill (R) circle (1.5pt) node[below] {$R$};
+  \fill (S) circle (1.5pt) node[below] {$S$};
+  \fill (Y) circle (1.5pt) node[below left] {$Y$};
+
+  % Angle 1 at X (angle PXY = 65 deg)
+  \draw[thick] (2.4, 3) arc (180:245:0.6);
+  \node at (2.1, 2.4) {$65^\circ$};
+
+  % Angle 2 at Y (alternate interior, angle XYS)
+  \draw[thick] (2.2, 0) arc (0:65:0.6);
+  \node at (2.6, 0.5) {$\angle 2 = ?$};
+
+  % Angle 3 at Y (co-interior, angle XYR)
+  \draw[thick] (1.1, 0) arc (180:65:0.5);
+  \node at (1.0, 0.7) {$\angle 3 = ?$};
+\end{tikzpicture}

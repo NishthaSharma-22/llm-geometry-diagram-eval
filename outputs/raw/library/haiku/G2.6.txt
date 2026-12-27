@@ -1,0 +1,19 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (C) at (0,0);
+  \coordinate (A) at (0,6);
+  \coordinate (B) at (8,0);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+
+  \pic[draw] {right angle=A--C--B};
+
+  \node[below left] at (C) {$C$};
+  \node[above left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+
+  \node[left] at (0,3) {$6$};
+  \node[below] at (4,0) {$8$};
+  \node[above right] at (4,3) {$?$};
+\end{tikzpicture}
+```

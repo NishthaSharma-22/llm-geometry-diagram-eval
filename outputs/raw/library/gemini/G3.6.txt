@@ -1,0 +1,42 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (A) at (0, 4);
+  \coordinate (B) at (-2.5, 0);
+  \coordinate (C) at (2.5, 0);
+  \coordinate (D) at (-1, 2.4);
+  \coordinate (E) at (1, 2.4);
+  \coordinate (P) at (0, 1.71);
+
+  % Triangle ABC
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % Segments BE and CD
+  \draw[thick] (B) -- (E);
+  \draw[thick] (C) -- (D);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+  \node[below=2pt] at (P) {$P$};
+
+  % Equal segment tick marks (AD = AE)
+  \draw[thick] (-0.6, 3.26) -- (-0.4, 3.14);
+  \draw[thick] (0.4, 3.14) -- (0.6, 3.26);
+
+  % Equal segment tick marks (DB = EC, showing AB = AC)
+  \draw[thick] (-1.93, 1.31) -- (-1.73, 1.19);
+  \draw[thick] (-1.77, 1.21) -- (-1.57, 1.09);
+  \draw[thick] (1.57, 1.09) -- (1.77, 1.21);
+  \draw[thick] (1.73, 1.19) -- (1.93, 1.31);
+
+  % Segment length expressions
+  \node[rotate=34, fill=white, inner sep=1.5pt, font=\small] at (-1.35, 0.85) {$BE = 2x+3$};
+  \node[rotate=-34, fill=white, inner sep=1.5pt, font=\small] at (1.35, 0.85) {$CD = 4x-5$};
+
+  % Unknown quantities
+  \node[below=8pt] at (0, 0) {$x = ? \qquad CD = ?$};
+\end{tikzpicture}
+```

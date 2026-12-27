@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (6, 0);
+  \coordinate (C) at (8, 4);
+  \coordinate (D) at (2, 4);
+  \coordinate (E) at (4, 2);
+  \coordinate (ArrA1) at (2.8, 0);
+  \coordinate (ArrA2) at (3.3, 0);
+  \coordinate (ArrC1) at (4.8, 4);
+  \coordinate (ArrC2) at (5.3, 4);
+  \coordinate (TkA1) at (2.3, -0.2);
+  \coordinate (TkA2) at (2.3, 0.2);
+  \coordinate (TkC1) at (4.3, 3.8);
+  \coordinate (TkC2) at (4.3, 4.2);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (A) -- (C);
+  \draw[thick] (B) -- (D);
+
+  \draw[thick, -latex] (ArrA1) -- (ArrA2);
+  \draw[thick, -latex] (ArrC1) -- (ArrC2);
+
+  \draw[thick] (TkA1) -- (TkA2);
+  \draw[thick] (TkC1) -- (TkC2);
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below=3pt] at (E) {$E$};
+
+  \path (A) -- (E) node[midway, above left] {$7$};
+  \path (B) -- (E) node[midway, below right] {$4x - 1$};
+  \path (D) -- (E) node[midway, above left] {$3x + 2$};
+\end{tikzpicture}

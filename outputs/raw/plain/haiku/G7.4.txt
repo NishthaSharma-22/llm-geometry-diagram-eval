@@ -1,0 +1,49 @@
+```latex
+\begin{tikzpicture}[scale=1.0, font=\small]
+  % Circle
+  \draw[thick] (0,0) circle (3);
+
+  % Points on the circle
+  \coordinate (A) at (-0.52,2.95);
+  \coordinate (B) at (2.60,1.50);
+  \coordinate (C) at (1.03,-2.82);
+  \coordinate (D) at (-3.00,0.00);
+
+  % Intersection point of the chords
+  \coordinate (P) at (0.05,0.82);
+
+  % Chords
+  \draw[thick] (A) -- (C);
+  \draw[thick] (B) -- (D);
+
+  % Point labels
+  \node[above left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[above right=1pt] at (P) {$P$};
+  \fill (P) circle (1.2pt);
+
+  % Arc AB = 70 degrees (label outside the circle)
+  \node at (65:3.5) {$70^\circ$};
+
+  % Arc CD = 110 degrees
+  \node at (235:3.6) {$110^\circ$};
+
+  % Unknown arcs BC and DA
+  \node at (-20:3.4) {$?$};
+  \node at (140:3.4) {$?$};
+
+  % Angle APB at P (unknown)
+  \begin{scope}[shift={(P)}]
+    \draw (15:0.5) arc (15:105:0.5);
+    \node at (60:0.85) {$?$};
+  \end{scope}
+
+  % Inscribed angle ADB at D (unknown)
+  \begin{scope}[shift={(D)}]
+    \draw (15:0.5) arc (15:50:0.5);
+    \node at (32:0.9) {$?$};
+  \end{scope}
+\end{tikzpicture}
+```

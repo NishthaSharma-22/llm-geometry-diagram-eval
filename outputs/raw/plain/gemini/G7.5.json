@@ -1,0 +1,8 @@
+{
+  "problem": "G7.5",
+  "model": "google/gemini-3.8-flash",
+  "condition": "plain",
+  "prompt": "You are helping a math teacher prepare a worksheet. Draw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity or variable with a question mark.\n- Do not show the answer or anything the student is asked to find.\n- Do not use the angles or quotes TikZ libraries. Draw angle marks and labels with basic commands such as \\draw and \\node.\n\nProblem:\nChords AB and CD of a circle intersect at point P inside the circle. AP = x, PB = (x + 5), CP = 6 and PD = 4. Find x and the length of chord AB.",
+  "prompt_tokens": 200,
+  "completion_tokens": 4842
+}

@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (5,2.8);
+\coordinate (D) at (3.1,5.1);
+\coordinate (E) at (-0.35,2);
+\coordinate (LA) at (0.9,0.45);
+\coordinate (LB) at (3.1,0.5);
+\coordinate (LC) at (4.0,2.5);
+\coordinate (LD) at (3.0,4.2);
+\coordinate (LE) at (0.8,2.1);
+\coordinate (NA) at (-0.3,-0.3);
+\coordinate (NB) at (4.3,-0.3);
+\coordinate (NC) at (5.35,2.8);
+\coordinate (ND) at (3.2,5.45);
+\coordinate (NE) at (-0.75,2.1);
+\coordinate (Q) at (7,2.5);
+\draw[thick] (A)--(B)--(C)--(D)--(E)--cycle;
+\node at (NA) {$A$};
+\node at (NB) {$B$};
+\node at (NC) {$C$};
+\node at (ND) {$D$};
+\node at (NE) {$E$};
+\node[font=\scriptsize] at (LA) {$100^\circ$};
+\node[font=\scriptsize] at (LB) {$110^\circ$};
+\node[font=\scriptsize] at (LC) {$120^\circ$};
+\node[font=\scriptsize] at (LD) {$(2x)^\circ$};
+\node[font=\scriptsize] at (LE) {$(3x-10)^\circ$};
+\node at (Q) {$x=\,?,\ \angle E=\,?$};
+\end{tikzpicture}

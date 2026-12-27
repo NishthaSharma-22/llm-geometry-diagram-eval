@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-3,0);
+\coordinate (B) at (3,0);
+\coordinate (C) at (-0.52,2.95);
+\coordinate (D) at (0.52,-2.95);
+\coordinate (E) at (1.93,2.30);
+
+\draw (A) -- (B);
+\draw (C) -- (D);
+\draw (O) -- (E);
+
+\fill (O) circle (1.5pt);
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node[above right] at (E) {$E$};
+\node[below right] at (O) {$O$};
+
+% angle AOC
+\pic[draw, angle radius=0.9cm, angle eccentricity=1.45, "$(5x-20)^\circ$"] {angle = C--O--A};
+
+% angle BOC (outer arc, manual label)
+\pic[draw, angle radius=1.7cm] {angle = B--O--C};
+\node[fill=white, inner sep=1pt] at (50:1.7) {\small $(3x+40)^\circ$};
+
+% bisector marks
+\pic[draw, angle radius=0.5cm] {angle = B--O--E};
+\pic[draw, angle radius=0.6cm] {angle = B--O--E};
+\pic[draw, angle radius=0.5cm] {angle = E--O--C};
+\pic[draw, angle radius=0.6cm] {angle = E--O--C};
+
+% question
+\node at (-1.9,-1.2) {$\angle AOE=\,?$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,3);
+  \coordinate (B) at (5,3);
+  \coordinate (C) at (6,0);
+  \coordinate (D) at (1,0);
+  \coordinate (E) at (3,1.5);
+  \coordinate (TopTickLow) at (1.9,2.85);
+  \coordinate (TopTickHigh) at (2.1,3.15);
+  \coordinate (BottomTickLow) at (2.9,-0.15);
+  \coordinate (BottomTickHigh) at (3.1,0.15);
+  \coordinate (TopArrowLow) at (3.2,2.86);
+  \coordinate (TopArrowTip) at (3.45,3);
+  \coordinate (TopArrowHigh) at (3.2,3.14);
+  \coordinate (BottomArrowLow) at (4.2,-0.14);
+  \coordinate (BottomArrowTip) at (4.45,0);
+  \coordinate (BottomArrowHigh) at (4.2,0.14);
+  \coordinate (Unknowns) at (3,-0.85);
+
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- node[midway,above right] {$7$} (E) -- (C);
+  \draw (B) -- node[midway,below right] {$4x-1$} (E)
+            -- node[midway,above left] {$3x+2$} (D);
+  \draw (TopTickLow) -- (TopTickHigh);
+  \draw (BottomTickLow) -- (BottomTickHigh);
+  \draw (TopArrowLow) -- (TopArrowTip) -- (TopArrowHigh);
+  \draw (BottomArrowLow) -- (BottomArrowTip) -- (BottomArrowHigh);
+
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \fill (E) circle[radius=1.4pt];
+  \node[below] at (E) {$E$};
+  \node at (Unknowns) {$x=\;?,\qquad BD=\;?$};
+\end{tikzpicture}

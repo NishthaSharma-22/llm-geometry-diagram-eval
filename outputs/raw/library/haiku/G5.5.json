@@ -1,0 +1,8 @@
+{
+  "problem": "G5.5",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library",
+  "prompt": "You are helping a math teacher prepare a worksheet.\nDraw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity with a variable or a question mark.\n- Do not show the answer, or anything the student is asked to find.\n- The TikZ libraries angles, quotes and calc are already loaded. Use the angles library to draw and label angle marks.\n\nProblem:\nA hill rises at a constant 20 degrees above the horizontal. A vertical pole PT stands on the hillside (P is its base on the hill, T is its top). From a point O on the hill 30 meters down the slope from P (measured along the slope), the angle of elevation of T is 45 degrees, measured from the horizontal. How tall is the pole?",
+  "prompt_tokens": 355,
+  "completion_tokens": 2244
+}

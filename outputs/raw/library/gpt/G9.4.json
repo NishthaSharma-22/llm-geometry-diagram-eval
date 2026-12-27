@@ -1,0 +1,8 @@
+{
+  "problem": "G9.4",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "library",
+  "prompt": "You are helping a math teacher prepare a worksheet.\nDraw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity with a variable or a question mark.\n- Do not show the answer, or anything the student is asked to find.\n- The TikZ libraries angles, quotes and calc are already loaded. Use the angles library to draw and label angle marks.\n\nProblem:\nTriangle ABC has vertices A(-2, -1), B(4, -1) and C(1, 5). Show that the triangle is isosceles, then find its area and the coordinates of its centroid.",
+  "prompt_tokens": 199,
+  "completion_tokens": 338
+}

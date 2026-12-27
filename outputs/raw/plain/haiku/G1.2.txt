@@ -1,0 +1,38 @@
+```latex
+\begin{tikzpicture}[scale=1, line cap=round, font=\small]
+  % Points
+  \coordinate (X) at (3,2);
+  \coordinate (Y) at (2,0);
+  \coordinate (P) at (1,2);
+  \coordinate (Q) at (5,2);
+  \coordinate (R) at (0.5,0);
+  \coordinate (S) at (4,0);
+  \coordinate (T1) at (3.5,3);
+  \coordinate (T2) at (1.5,-1);
+
+  % Lines
+  \draw[thick] (0.5,2) -- (5.5,2) node[right] {$l$};
+  \draw[thick] (0,0) -- (4.5,0) node[right] {$m$};
+  \draw[thick] (T1) -- (T2) node[below left] {$t$};
+
+  % Points and labels
+  \fill (X) circle (1.5pt) node[above right] {$X$};
+  \fill (Y) circle (1.5pt) node[below left] {$Y$};
+  \fill (P) circle (1.5pt) node[above] {$P$};
+  \fill (Q) circle (1.5pt) node[above] {$Q$};
+  \fill (R) circle (1.5pt) node[below] {$R$};
+  \fill (S) circle (1.5pt) node[below] {$S$};
+
+  % Angle 1 = angle PXY (given, 65 degrees)
+  \draw (3,2) ++(180:0.5) arc (180:245:0.5);
+  \node at (2.24,1.51) {$65^\circ$};
+
+  % Angle 2 = alternate interior angle at Y (unknown)
+  \draw (2,0) ++(0:0.5) arc (0:63.4:0.5);
+  \node at (2.75,0.45) {$?$};
+
+  % Angle 3 = co-interior angle at Y (unknown)
+  \draw (2,0) ++(63.4:0.7) arc (63.4:180:0.7);
+  \node at (1.5,0.8) {$?$};
+\end{tikzpicture}
+```

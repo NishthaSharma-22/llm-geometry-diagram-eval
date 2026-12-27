@@ -1,0 +1,48 @@
+```latex
+\begin{tikzpicture}[thick, scale=1.2]
+  % Points
+  \coordinate (A) at (-3,2);
+  \coordinate (B) at (3,2);
+  \coordinate (C) at (-3,0);
+  \coordinate (D) at (3,0);
+  \coordinate (E) at (-1,2);
+  \coordinate (F) at (-0.27,0);
+  \coordinate (G) at (0.43,1);
+  \coordinate (T1) at (-1.11,2.3);
+  \coordinate (T2) at (-0.12,-0.4);
+
+  % Parallel lines
+  \draw (A) -- (B);
+  \draw (C) -- (D);
+  \draw[-{Stealth}] (-0.4,2) -- (-0.2,2);
+  \draw[-{Stealth}] (-0.4,0) -- (-0.2,0);
+
+  % Transversal
+  \draw (T1) -- (T2);
+
+  % Bisectors
+  \draw (E) -- (G);
+  \draw (F) -- (G);
+
+  % Point labels
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+  \node[above left] at (E) {$E$};
+  \node[below] at (F) {$F$};
+  \node[above right] at (G) {$G$};
+
+  % Given angle BEF
+  \draw pic["$70^\circ$", draw, angle radius=0.8cm, angle eccentricity=1.4] {angle = B--E--F};
+
+  % Unknown angle EFD
+  \draw pic["$?$", draw, angle radius=0.8cm, angle eccentricity=1.4] {angle = E--F--D};
+
+  % Unknown angle GEF
+  \draw pic["$?$", draw, angle radius=0.6cm, angle eccentricity=1.5] {angle = G--E--F};
+
+  % Unknown angle EGF
+  \draw pic["$?$", draw, angle radius=0.5cm, angle eccentricity=1.4] {angle = E--G--F};
+\end{tikzpicture}
+```

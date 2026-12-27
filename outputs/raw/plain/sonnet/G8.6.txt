@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (1.5,2.598);
+\coordinate (C) at (-1.5,2.598);
+\coordinate (D) at (-3,0);
+\coordinate (E) at (-1.5,-2.598);
+\coordinate (F) at (1.5,-2.598);
+\coordinate (M) at (1.5,-0.0);
+
+\fill[gray!25, even odd rule] (O) circle (3) (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+\draw (O) circle (3);
+\draw (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+\draw (O) -- (A);
+
+\fill (O) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (D) circle (1.5pt);
+\fill (E) circle (1.5pt);
+\fill (F) circle (1.5pt);
+
+\node[below left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[above left] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+
+\node[above] at (1.5,0) {$6$};
+\node at (0,1.7) {?};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (6,0);
+\coordinate (C) at (6,6);
+\coordinate (D) at (0,6);
+\coordinate (O) at (3,3);
+\coordinate (M) at (3,0);
+\coordinate (Q) at (0.7,5.3);
+\fill[gray!30,even odd rule] (A) rectangle (C) (O) circle[radius=3cm];
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw (O) circle[radius=3cm];
+\draw (O) -- node[midway,right] {$4$} (M);
+\fill (O) circle[radius=1.5pt] node[above] {$O$};
+\fill (M) circle[radius=1.5pt] node[below] {$M$};
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+\node at (Q) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,45 @@
+```latex
+\begin{tikzpicture}[scale=1.2, line cap=round]
+  % Points (1 unit = 10 m)
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (2.82,1.03);
+  \coordinate (T) at (2.82,2.82);
+  \coordinate (H) at (4.0,0);
+  \coordinate (Q) at (2.82,0);
+
+  % Hillside (slope line through O and P)
+  \draw[very thick] (-0.8,-0.29) -- (4.0,1.46);
+  \fill[gray!20] (-0.8,-0.29) -- (4.0,1.46) -- (4.0,-0.6) -- (-0.8,-0.6) -- cycle;
+
+  % Horizontal reference lines
+  \draw[dashed] (O) -- (H);
+  \draw[dashed] (P) -- ++(1.2,0);
+
+  % Pole PT (vertical)
+  \draw[very thick,red!70!black] (P) -- (T);
+  \draw (2.82,1.03) ++(0.18,0) -- ++(0,0.18) -- ++(-0.18,0);
+
+  % Line of sight from O to T
+  \draw[dotted,thick] (O) -- (T);
+
+  % Angle of hill at O (20 degrees)
+  \draw (0.9,0) arc (0:20:0.9);
+  \node at (1.15,0.22) {$20^\circ$};
+
+  % Angle of elevation at O (45 degrees)
+  \draw (0.6,0) arc (0:45:0.6);
+  \node at (0.85,0.62) {$45^\circ$};
+
+  % Length OP = 30 m along slope
+  \draw[<->] (0.05,-0.18) -- (2.6,0.87);
+  \node[below right] at (1.4,0.18) {$30$ m};
+
+  % Unknown pole height
+  \node[right] at (2.95,1.93) {$?$};
+
+  % Labels for points
+  \node[below left] at (O) {$O$};
+  \node[below right] at (P) {$P$};
+  \node[above left] at (T) {$T$};
+\end{tikzpicture}
+```

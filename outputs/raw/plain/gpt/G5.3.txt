@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\coordinate (C) at (0,0);
+\coordinate (T) at (0,2.8);
+\coordinate (B) at (6,0);
+\coordinate (H) at (3.4,2.8);
+\coordinate (A) at (1.2,2.8);
+\coordinate (D) at (1.8,2.42);
+\coordinate (L) at (0,1.4);
+\coordinate (M) at (3,0);
+\coordinate (R1) at (0,0.22);
+\coordinate (R2) at (0.22,0.22);
+\coordinate (R3) at (0.22,0);
+\draw[thick] (T) -- (C) -- (B);
+\draw (T) -- (B);
+\draw[dashed] (T) -- (H);
+\draw (R1) -- (R2) -- (R3);
+\draw (A) arc (0:-25:1.2);
+\node at (D) {$25^\circ$};
+\node[above left] at (T) {$T$};
+\node[below left] at (C) {$C$};
+\node[below right] at (B) {$B$};
+\node[left] at (L) {$40\,\mathrm{m}$};
+\node[below] at (M) {$?$};
+\end{tikzpicture}

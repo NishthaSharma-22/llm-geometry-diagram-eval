@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-2,-1);
+  \coordinate (B) at (4,-1);
+  \coordinate (C) at (1,5);
+  \draw (A) -- (B) -- (C) -- cycle;
+  \node[below left] at (A) {$A(-2,-1)$};
+  \node[below right] at (B) {$B(4,-1)$};
+  \node[above] at (C) {$C(1,5)$};
+  \node[below=16pt] at (B) {$\text{Area}=?\qquad \text{Centroid}=(?,?)$};
+\end{tikzpicture}

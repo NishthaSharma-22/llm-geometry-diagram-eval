@@ -1,0 +1,51 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (P) at (9.4,3.42);
+\coordinate (T) at (9.4,9.4);
+\coordinate (H) at (11,0);
+\coordinate (A) at (-1,-0.364);
+\coordinate (B) at (12,4.37);
+
+\draw[thick] (A) -- (B);
+\draw[dashed] (O) -- (H);
+\draw[thick] (O) -- (T);
+\draw[very thick] (P) -- (T);
+
+\fill (O) circle (2pt) node[below left] {$O$};
+\fill (P) circle (2pt) node[below right] {$P$};
+\fill (T) circle (2pt) node[above] {$T$};
+
+\pic[draw, "$20^\circ$", angle radius=1.6cm, angle eccentricity=1.5] {angle=H--O--P};
+\pic[draw, "$45^\circ$", angle radius=3.4cm, angle eccentricity=1.12] {angle=P--O--T};
+
+\draw[<->] ($(O)+(0.25,-0.7)$) -- ($(P)+(0.25,-0.7)$) node[midway, below, sloped] {$30$ m};
+
+\node[right] at ($(P)!0.5!(T)$) {$?$};
+\end{tikzpicture}
+
+Wait — the 45° arc should be measured from the horizontal. Here is the corrected version:
+
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (P) at (9.4,3.42);
+\coordinate (T) at (9.4,9.4);
+\coordinate (H) at (11,0);
+\coordinate (A) at (-1,-0.364);
+\coordinate (B) at (12,4.37);
+
+\draw[thick] (A) -- (B);
+\draw[dashed] (O) -- (H);
+\draw[thick] (O) -- (T);
+\draw[very thick] (P) -- (T);
+
+\fill (O) circle (2pt) node[below left] {$O$};
+\fill (P) circle (2pt) node[below right] {$P$};
+\fill (T) circle (2pt) node[above] {$T$};
+
+\pic[draw, "$20^\circ$", angle radius=1.6cm, angle eccentricity=1.5] {angle=H--O--P};
+\pic[draw, "$45^\circ$", angle radius=3.4cm, angle eccentricity=1.12] {angle=H--O--T};
+
+\draw[<->] ($(O)+(0.25,-0.7)$) -- ($(P)+(0.25,-0.7)$) node[midway, below, sloped] {$30$ m};
+
+\node[right] at ($(P)!0.5!(T)$) {$?$};
+\end{tikzpicture}

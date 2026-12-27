@@ -1,0 +1,35 @@
+```latex
+\begin{tikzpicture}[scale=1, font=\small]
+  % Points
+  \coordinate (A) at (2,4);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (6,0);
+  \coordinate (D) at (3.2,0);
+
+  % Triangle and bisector
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (D);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  % Angle A arc (split by bisector) and label
+  \draw (A) ++(243:0.6) arc (243:315:0.6);
+  \node[above=12pt] at (A) {$(2x+10)^\circ$};
+
+  % Angle B arc and label
+  \draw (B) ++(0.6,0) arc (0:63:0.6);
+  \node at (0.9,0.6) {$(3x-5)^\circ$};
+
+  % Angle C arc and label
+  \draw (C) ++(-0.6,0) arc (180:135:0.6);
+  \node at (5.1,0.6) {$(x+25)^\circ$};
+
+  % Angle ADB arc and unknown
+  \draw (D) ++(-0.5,0) arc (180:107:0.5);
+  \node at (2.6,0.6) {$?$};
+\end{tikzpicture}
+```

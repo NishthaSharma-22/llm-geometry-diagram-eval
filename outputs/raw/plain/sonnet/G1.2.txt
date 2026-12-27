@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.2]
+\coordinate (P) at (-1,3);
+\coordinate (Q) at (5,3);
+\coordinate (R) at (-1,0);
+\coordinate (S) at (5,0);
+\coordinate (X) at (2,3);
+\coordinate (Y) at (0.6,0);
+\coordinate (T1) at (2.47,4);
+\coordinate (T2) at (0.13,-1);
+\coordinate (A1) at (1.5,2.35);
+\coordinate (A2) at (1.25,0.85);
+\coordinate (A3) at (-0.1,0.9);
+
+\draw (P) -- (Q);
+\draw (R) -- (S);
+\draw (T2) -- (T1);
+
+\fill (X) circle (1.5pt);
+\fill (Y) circle (1.5pt);
+
+\node[left] at (P) {$P$};
+\node[right] at (Q) {$Q$};
+\node[left] at (R) {$R$};
+\node[right] at (S) {$S$};
+\node[above right] at (X) {$X$};
+\node[below right] at (Y) {$Y$};
+\node[above] at (T1) {$t$};
+\node[right] at (5.3,3) {$l$};
+\node[right] at (5.3,0) {$m$};
+
+\draw (2,3)+(180:0.6) arc (180:245:0.6);
+\draw (0.6,0)+(0:0.6) arc (0:65:0.6);
+\draw (0.6,0)+(65:0.6) arc (65:180:0.6);
+
+\node[anchor=east] at (A1) {$\angle 1=65^\circ$};
+\node[anchor=west] at (A2) {$\angle 2=\,?$};
+\node[anchor=east] at (A3) {$\angle 3=\,?$};
+
+\draw (3.6,3) -- ++(0.12,0.1);
+\draw (3.6,3) -- ++(0.12,-0.1);
+\draw (3.6,0) -- ++(0.12,0.1);
+\draw (3.6,0) -- ++(0.12,-0.1);
+\end{tikzpicture}

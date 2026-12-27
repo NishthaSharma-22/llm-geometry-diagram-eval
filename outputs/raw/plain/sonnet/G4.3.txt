@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+\coordinate (Q) at (0,0);
+\coordinate (P) at (0,1.2);
+\coordinate (R) at (0.8,0);
+\coordinate (T) at (3,0);
+\coordinate (S) at (3,6);
+\coordinate (U) at (7,0);
+\coordinate (G1) at (-1,0);
+\coordinate (G2) at (8,0);
+
+\draw (G1) -- (G2);
+\draw[very thick] (P) -- (Q);
+\draw[very thick] (S) -- (T);
+\draw[dashed] (P) -- (R);
+\draw[dashed] (S) -- (U);
+
+\draw (0,0.15) -- (0.15,0.15) -- (0.15,0);
+\draw (3,0.15) -- (3.15,0.15) -- (3.15,0);
+
+\fill (P) circle (1pt);
+\fill (Q) circle (1pt);
+\fill (R) circle (1pt);
+\fill (S) circle (1pt);
+\fill (T) circle (1pt);
+\fill (U) circle (1pt);
+
+\node[above] at (P) {P};
+\node[below left] at (Q) {Q};
+\node[below right] at (R) {R};
+\node[above] at (S) {S};
+\node[below left] at (T) {T};
+\node[below right] at (U) {U};
+
+\node[left] at (-0.1,0.6) {6 ft};
+\node at (0.4,-0.7) {4 ft};
+\node at (5,-0.7) {20 ft};
+\node[left] at (2.9,3) {?};
+\end{tikzpicture}

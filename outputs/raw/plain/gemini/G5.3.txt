@@ -1,0 +1,44 @@
+```tikzpicture
+\coordinate (C) at (0, 0);
+\coordinate (T) at (0, 3.5);
+\coordinate (B) at (7.5, 0);
+\coordinate (H) at (3.5, 3.5);
+\coordinate (W1) at (-1, 0);
+\coordinate (W2) at (8.5, 0);
+
+% Sea level
+\draw[blue!70!black, thick] (W1) -- (W2);
+
+% Cliff
+\draw[very thick, brown!50!black] (T) -- (C);
+\fill[brown!20, opacity=0.6] (-1.2, 0) -- (0, 0) -- (0, 3.5) -- (-1.2, 3.5) -- cycle;
+\draw[thick, brown!50!black] (-1.2, 3.5) -- (T) -- (C) -- (-1.2, 0);
+
+% Line of sight and horizontal reference
+\draw[dashed, thick] (T) -- (H);
+\draw[thick] (T) -- (B);
+
+% Right angle mark at C
+\draw (0, 0.35) -- (0.35, 0.35) -- (0.35, 0);
+
+% Angle of depression at T
+\draw (1.4, 3.5) arc (0:-25:1.4);
+\node at (1.8, 3.2) {$25^\circ$};
+
+% Labels for points
+\node[above left] at (T) {$T$};
+\node[below left] at (C) {$C$};
+\node[below] at (B) {$B$};
+
+% Boat representation at B
+\draw[fill=brown!60!black] (7.2, 0) -- (7.8, 0) -- (7.6, -0.2) -- (7.4, -0.2) -- cycle;
+\draw[thick] (7.5, 0) -- (7.5, 0.4);
+\draw[fill=white] (7.5, 0.1) -- (7.8, 0.2) -- (7.5, 0.35) -- cycle;
+
+% Dimension for cliff height
+\draw[<->] (-0.4, 0) -- (-0.4, 3.5) node[midway, left] {$40\text{ m}$};
+
+% Dimension for unknown distance
+\draw[<->] (0, -0.6) -- (7.5, -0.6) node[midway, below] {$?$};
+\end{tikzpicture}
+```

@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (B) at (0,0);
+\coordinate (C) at (6,0);
+\coordinate (A) at (1.82,4.99);
+\coordinate (D) at (2.69,0);
+
+\draw (A)--(B)--(C)--cycle;
+\draw (A)--(D);
+
+\fill (A) circle (1pt) (B) circle (1pt) (C) circle (1pt) (D) circle (1pt);
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+
+\draw pic[draw, angle radius=0.9cm, "$(3x-5)^\circ$", angle eccentricity=1.9] {angle=C--B--A};
+\draw pic[draw, angle radius=0.8cm, "$(x+25)^\circ$", angle eccentricity=1.9] {angle=A--C--B};
+
+\draw pic[draw, angle radius=0.8cm] {angle=B--A--D};
+\draw pic[draw, angle radius=0.9cm] {angle=B--A--D};
+\draw pic[draw, angle radius=0.8cm] {angle=D--A--C};
+\draw pic[draw, angle radius=0.9cm] {angle=D--A--C};
+\draw pic[draw, angle radius=1.6cm, "$(2x+10)^\circ$", angle eccentricity=1.25] {angle=B--A--C};
+
+\draw pic[draw, angle radius=0.6cm, "$?$", angle eccentricity=1.6] {angle=A--D--B};
+\end{tikzpicture}

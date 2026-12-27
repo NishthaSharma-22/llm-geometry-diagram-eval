@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (6.5,0);
+\coordinate (C) at (2,3);
+\coordinate (D) at (2,0);
+\coordinate (E) at (1.88,2.82);
+\coordinate (F) at (2.06,2.70);
+\coordinate (G) at (2.18,2.88);
+\coordinate (H) at (2,0.22);
+\coordinate (I) at (2.22,0.22);
+\coordinate (J) at (2.22,0);
+\draw (A) -- node[above left] {$?$} (C) -- (B) -- cycle;
+\draw (C) -- node[right] {$?$} (D);
+\draw (E) -- (F) -- (G);
+\draw (H) -- (I) -- (J);
+\path (A) -- node[below] {$4$} (D) -- node[below] {$9$} (B);
+\node[left] at (A) {$A$};
+\node[right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+\end{tikzpicture}

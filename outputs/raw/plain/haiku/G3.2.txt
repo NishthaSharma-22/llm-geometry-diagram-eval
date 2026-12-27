@@ -1,0 +1,51 @@
+```latex
+\begin{tikzpicture}[scale=0.6, thick]
+  % Vertices
+  \coordinate (P) at (0,0);
+  \coordinate (Q) at (8,0);
+  \coordinate (R) at (4.74,5.65);
+  \coordinate (X) at (11,0);
+  \coordinate (Y) at (19,0);
+  \coordinate (Z) at (15.74,5.65);
+
+  % Triangle PQR
+  \draw (P) -- (Q) -- (R) -- cycle;
+  % Triangle XYZ
+  \draw (X) -- (Y) -- (Z) -- cycle;
+
+  % Vertex labels
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  \node[above] at (R) {$R$};
+  \node[below left] at (X) {$X$};
+  \node[below right] at (Y) {$Y$};
+  \node[above] at (Z) {$Z$};
+
+  % Angle P = 50 degrees
+  \draw (1,0) arc (0:50:1);
+  \node at (0.95,0.5) {$50^\circ$};
+
+  % Angle Q = 60 degrees
+  \draw ($(Q)+(120:1)$) arc (120:180:1);
+  \node at ($(Q)+(150:1.6)$) {$60^\circ$};
+
+  % Angle R unknown
+  \node[above=4pt] at (R) {$?$};
+
+  % Angle X = 50 degrees
+  \draw ($(X)+(1,0)$) arc (0:50:1);
+  \node at ($(X)+(0.95,0.5)$) {$50^\circ$};
+
+  % Angle Y = 60 degrees
+  \draw ($(Y)+(120:1)$) arc (120:180:1);
+  \node at ($(Y)+(150:1.6)$) {$60^\circ$};
+
+  % Angle Z unknown
+  \node[below=4pt] at (Z) {$?$};
+
+  % Side PQ = XY = 8
+  \node[below] at (4,0) {$8$};
+  \node[below] at (15,0) {$8$};
+  \node[below=10pt] at (4,-0.6) {};
+\end{tikzpicture}
+```

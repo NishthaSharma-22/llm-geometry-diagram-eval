@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (O) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (1.32,2.70);
+\coordinate (C) at (-2.95,0.52);
+\coordinate (D) at (-0.93,-2.85);
+
+\draw[thick] (O) -- (A);
+\draw[thick] (O) -- (B);
+\draw[thick] (O) -- (C);
+\draw[thick] (O) -- (D);
+
+\fill (O) circle (1.5pt);
+\node[right] at (A) {A};
+\node[above right] at (B) {B};
+\node[left] at (C) {C};
+\node[below] at (D) {D};
+\node[below left] at (O) {O};
+
+\pic[draw, angle radius=0.9cm, "$2x^\circ$", angle eccentricity=1.5] {angle=A--O--B};
+\pic[draw, angle radius=0.7cm, "$(3x+10)^\circ$", angle eccentricity=1.9] {angle=B--O--C};
+\pic[draw, angle radius=0.8cm, "$(x+50)^\circ$", angle eccentricity=1.9] {angle=C--O--D};
+\pic[draw, angle radius=0.8cm, "$(4x-20)^\circ$", angle eccentricity=1.8] {angle=D--O--A};
+\end{tikzpicture}

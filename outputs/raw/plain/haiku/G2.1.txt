@@ -1,0 +1,28 @@
+```latex
+\begin{tikzpicture}[scale=1, thick]
+  % Vertices
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (4.19,4.49);
+
+  % Triangle
+  \draw (A) -- (B) -- (C) -- cycle;
+
+  % Vertex labels
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+
+  % Angle A = 47 degrees
+  \draw (0.8,0) arc (0:47:0.8);
+  \node at (1.1,0.35) {$47^\circ$};
+
+  % Angle B = 68 degrees
+  \draw (5.2,0) arc (180:112:0.8);
+  \node at (5.0,0.67) {$68^\circ$};
+
+  % Angle C, unknown
+  \draw (3.65,3.91) arc (227:292:0.8);
+  \node at (3.98,3.31) {$?$};
+\end{tikzpicture}
+```

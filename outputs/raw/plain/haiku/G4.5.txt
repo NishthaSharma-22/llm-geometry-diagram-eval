@@ -1,0 +1,32 @@
+```latex
+\begin{tikzpicture}[scale=0.45]
+  % Points
+  \coordinate (A) at (9,7.94);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (10,0);
+  \coordinate (D) at (6,0);
+
+  % Triangle and bisector
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D);
+
+  % Given side lengths
+  \node[left] at (4.5,3.97) {$AB = 12$};
+  \node[right] at (9.5,3.97) {$AC = 8$};
+  \node[below] at (5,0) {$BC = 10$};
+
+  % Unknown lengths
+  \node[below] at (3,0) {$BD = ?$};
+  \node[below] at (8,0) {$DC = ?$};
+
+  % Equal angle marks at A (bisector splits angle A)
+  \draw (7.88,6.95) -- (8.14,6.71) -- (8.47,6.54);
+  \draw (8.47,6.54) -- (8.83,6.45) -- (9.19,6.45);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+\end{tikzpicture}
+```

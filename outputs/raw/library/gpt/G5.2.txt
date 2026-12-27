@@ -1,0 +1,15 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,5.2);
+\coordinate (B) at (3,0);
+\coordinate (C) at (0,0);
+\coordinate (W) at (0,5.8);
+\coordinate (G) at (3.7,0);
+\draw (W) -- (C) -- (G);
+\draw[thick] (A) -- node[midway, above right] {$10\text{ ft}$} (B);
+\path (C) -- node[midway, left] {$h$} (A);
+\pic[draw, angle radius=4mm] {right angle=B--C--A};
+\pic[draw, "$60^\circ$", angle radius=9mm, angle eccentricity=1.5] {angle=A--B--C};
+\node[left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below left] at (C) {$C$};
+\end{tikzpicture}

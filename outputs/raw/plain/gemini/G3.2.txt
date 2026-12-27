@@ -1,0 +1,37 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0, 0);
+  \coordinate (Q) at (5, 0);
+  \coordinate (R) at (2.96, 3.53);
+  \coordinate (X) at (7, 0);
+  \coordinate (Y) at (12, 0);
+  \coordinate (Z) at (9.96, 3.53);
+
+  \draw[thick] (P) -- (Q) -- (R) -- cycle;
+  \draw[thick] (X) -- (Y) -- (Z) -- cycle;
+
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  \node[above] at (R) {$R$};
+
+  \node[below left] at (X) {$X$};
+  \node[below right] at (Y) {$Y$};
+  \node[above] at (Z) {$Z$};
+
+  \node[below] at (2.5, 0) {$8$};
+  \node[below] at (9.5, 0) {$8$};
+
+  \draw (0.6, 0) arc (0:50:0.6);
+  \node at (0.86, 0.40) {$50^\circ$};
+
+  \draw (4.4, 0) arc (180:120:0.6);
+  \node at (4.18, 0.48) {$60^\circ$};
+
+  \draw (7.6, 0) arc (0:50:0.6);
+  \node at (7.86, 0.40) {$50^\circ$};
+
+  \draw (11.4, 0) arc (180:120:0.6);
+  \node at (11.18, 0.48) {$60^\circ$};
+
+  \draw (9.64, 3.15) arc (230:300:0.5);
+  \node at (9.89, 2.73) {$?$};
+\end{tikzpicture}

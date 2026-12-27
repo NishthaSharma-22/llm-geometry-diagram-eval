@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.7]
+\coordinate (O) at (0,0);
+\coordinate (A) at (6,0);
+\coordinate (B) at (3,5.196152);
+\coordinate (C) at (-3,5.196152);
+\coordinate (D) at (-6,0);
+\coordinate (E) at (-3,-5.196152);
+\coordinate (F) at (3,-5.196152);
+\coordinate (Q) at (0,5.58);
+\fill[gray!25,even odd rule] (O) circle[radius=6]
+  (A)--(B)--(C)--(D)--(E)--(F)--cycle;
+\draw (O) circle[radius=6];
+\draw (A)--(B)--(C)--(D)--(E)--(F)--cycle;
+\draw (O)--node[midway,below] {$6$} (A);
+\fill (O) circle[radius=1.5pt];
+\node[below left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[above left] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+\node at (Q) {$?$};
+\end{tikzpicture}

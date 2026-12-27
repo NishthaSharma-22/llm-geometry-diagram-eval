@@ -1,0 +1,39 @@
+```latex
+\begin{tikzpicture}
+  % Points
+  \coordinate (C) at (0,0);
+  \coordinate (T) at (0,3);
+  \coordinate (B) at (6.4,0);
+  \coordinate (H) at (2.5,3);
+  \coordinate (S) at (-1,0);
+  \coordinate (E) at (7.5,0);
+
+  % Sea level
+  \draw[thick] (S) -- (E);
+  \node[below] at (6.9,0) {\small sea level};
+
+  % Cliff
+  \draw[very thick] (C) -- (T);
+
+  % Horizontal line of sight from T and line of sight to boat
+  \draw[dashed] (T) -- (H);
+  \draw (T) -- (B);
+
+  % Angle of depression at T (arc drawn with basic commands)
+  \draw ($(T)+(1.2,0)$) arc (0:-25:1.2);
+  \node at ($(T)+(1.9,-0.3)$) {$25^\circ$};
+
+  % Right angle at C
+  \draw (0,0.4) -- (0.4,0.4) -- (0.4,0);
+
+  % Boat
+  \fill (6.1,0) -- (6.7,0) -- (6.5,-0.25) -- (6.3,-0.25) -- cycle;
+  \node[above] at (B) {$B$};
+
+  % Labels
+  \node[left] at (0,1.5) {$40$ m};
+  \node[left] at (T) {$T$};
+  \node[below left] at (C) {$C$};
+  \node[below] at (3.2,0) {$?$};
+\end{tikzpicture}
+```

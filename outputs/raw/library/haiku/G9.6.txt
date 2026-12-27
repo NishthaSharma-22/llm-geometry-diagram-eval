@@ -1,0 +1,21 @@
+```latex
+\begin{tikzpicture}[scale=0.5, every node/.style={font=\small}]
+  \draw[step=1, gray!25, thin] (-1,-1) grid (9,7);
+  \draw[->] (-1,0) -- (9.3,0) node[right] {$x$};
+  \draw[->] (0,-1) -- (0,7.3) node[above] {$y$};
+
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,2);
+  \coordinate (C) at (8,6);
+  \coordinate (D) at (2,4);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  \fill (A) circle (2pt) node[below left] {$A(0,0)$};
+  \fill (B) circle (2pt) node[below right] {$B(6,2)$};
+  \fill (C) circle (2pt) node[above right] {$C(8,6)$};
+  \fill (D) circle (2pt) node[above left] {$D(?)$};
+
+  \node at (4,2.6) {Area $=\,?$};
+\end{tikzpicture}
+```

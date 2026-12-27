@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (6,0);
+\coordinate (C) at (6,2.5);
+\coordinate (D) at (0,2.5);
+
+\draw (A) -- (B) -- (C) -- (D) -- cycle;
+\draw[dashed] (A) -- (C);
+
+\draw (0.3,0) -- (0.3,0.3) -- (0,0.3);
+\draw (5.7,0) -- (5.7,0.3) -- (6,0.3);
+\draw (5.7,2.5) -- (5.7,2.2) -- (6,2.2);
+\draw (0.3,2.5) -- (0.3,2.2) -- (0,2.2);
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above right] at (C) {$C$};
+\node[above left] at (D) {$D$};
+
+\node[below] at (3,0) {$12$};
+\node[right] at (6,1.25) {$5$};
+\node[above left] at (3,1.25) {$?$};
+\end{tikzpicture}

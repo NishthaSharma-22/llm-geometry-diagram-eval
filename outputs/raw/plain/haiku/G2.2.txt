@@ -1,0 +1,33 @@
+```latex
+\begin{tikzpicture}[scale=1.2]
+  % Points
+  \coordinate (A) at (1.27,2.72);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4,0);
+  \coordinate (D) at (6,0);
+
+  % Triangle
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % Extension of BC beyond C
+  \draw[thick, dashed] (C) -- (D);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+
+  % Angle B = 65 degrees (arc and label)
+  \draw (0.6,0) arc (0:65:0.6);
+  \node at (0.95,0.4) {$65^\circ$};
+
+  % Angle A = 40 degrees (arc and label)
+  \draw ($(A)+(245:0.6)$) arc (245:315:0.6);
+  \node at ($(A)+(270:0.95)$) {$40^\circ$};
+
+  % Exterior angle ACD (unknown): arc and question mark
+  \draw (C)+(0.6,0) arc (0:135:0.6);
+  \node at ($(C)+(67.5:0.95)$) {$?$};
+\end{tikzpicture}
+```

@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (7, 0);
+  \coordinate (C) at (5.5, 2);
+  \coordinate (D) at (1.5, 2);
+  \coordinate (H) at (1.5, 0);
+  \coordinate (R1) at (1.5, 0.25);
+  \coordinate (R2) at (1.75, 0.25);
+  \coordinate (R3) at (1.75, 0);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  \draw[dashed] (D) -- (H) node[midway, right] {$h = ?$};
+  \draw (R1) -- (R2) -- (R3);
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+
+  \node[below] at (3.5, 0) {$14$};
+  \node[above] at (3.5, 2) {$8$};
+  \node[above left] at (0.75, 1) {$5$};
+  \node[above right] at (6.25, 1) {$5$};
+
+  \node at (3.8, 1) {Area $= ?$};
+\end{tikzpicture}

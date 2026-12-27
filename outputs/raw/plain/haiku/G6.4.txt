@@ -1,0 +1,46 @@
+```latex
+\begin{tikzpicture}[scale=0.5, thick]
+  % Vertices and intersection point
+  \coordinate (A) at (-8,0);
+  \coordinate (B) at (0,6);
+  \coordinate (C) at (8,0);
+  \coordinate (D) at (0,-6);
+  \coordinate (E) at (0,0);
+
+  % Rhombus and diagonals
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw (A) -- (C);
+  \draw (B) -- (D);
+
+  % Right angle mark at E
+  \draw (0.8,0) -- (0.8,0.8) -- (0,0.8);
+
+  % Equal-segment tick marks (AE = EC, BE = ED)
+  \draw (-4,-0.25) -- (-4,0.25);
+  \draw (4,-0.25) -- (4,0.25);
+  \draw (-0.25,3) -- (0.25,3);
+  \draw (-0.25,-3) -- (0.25,-3);
+
+  % Vertex labels
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+
+  % Dimension for diagonal AC
+  \draw[<->] (-8,-8.5) -- (8,-8.5) node[midway, fill=white] {$AC = 16$};
+
+  % Dimension for diagonal BD
+  \draw[<->] (9.5,-6) -- (9.5,6) node[midway, fill=white] {$BD = 12$};
+
+  % Unknown side lengths
+  \node at (-4.8,3.4) {$?$};
+  \node at (4.8,3.4) {$?$};
+  \node at (4.8,-3.4) {$?$};
+  \node at (-4.8,-3.4) {$?$};
+
+  % Unknown area
+  \node at (-3,-2) {Area $=\ ?$};
+\end{tikzpicture}
+```

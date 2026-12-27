@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (6,4);
+  \coordinate (D) at (0,4);
+  \coordinate (E) at (0,-0.5);
+  \coordinate (F) at (6,-0.5);
+  \coordinate (G) at (6.5,0);
+  \coordinate (H) at (6.5,4);
+  \coordinate (Center) at (3,2.5);
+
+  \fill[gray!10] (A) -- (B) -- (C) arc (0:180:3) -- cycle;
+
+  \draw[thick] (A) -- (B) -- (C);
+  \draw[thick] (D) -- (A);
+  \draw[thick, dashed] (D) -- (C);
+  \draw[thick] (C) arc (0:180:3);
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+
+  \draw[<->] (E) -- (F) node[midway, below] {$6$};
+  \draw[<->] (G) -- (H) node[midway, right] {$4$};
+
+  \draw (0,0.3) -- (0.3,0.3) -- (0.3,0);
+  \draw (6,0.3) -- (5.7,0.3) -- (5.7,0);
+
+  \node at (Center) {$\text{Area} = ?$};
+\end{tikzpicture}

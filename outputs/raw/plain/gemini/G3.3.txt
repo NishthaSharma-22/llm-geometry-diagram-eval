@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+  \coordinate (B) at (0,0);
+  \coordinate (A) at (0,2.2);
+  \coordinate (C) at (4.8,0);
+
+  \coordinate (E) at (6.5,0);
+  \coordinate (D) at (6.5,2.2);
+  \coordinate (F) at (11.3,0);
+
+  \coordinate (RB1) at (0,0.3);
+  \coordinate (RB2) at (0.3,0.3);
+  \coordinate (RB3) at (0.3,0);
+
+  \coordinate (RE1) at (6.5,0.3);
+  \coordinate (RE2) at (6.8,0.3);
+  \coordinate (RE3) at (6.8,0);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw (RB1) -- (RB2) -- (RB3);
+
+  \draw[thick] (D) -- (E) -- (F) -- cycle;
+  \draw (RE1) -- (RE2) -- (RE3);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+
+  \node[left] at (0,1.1) {$5$};
+  \node[above right] at (2.4,1.1) {$13$};
+
+  \node[left] at (6.5,1.1) {$5$};
+  \node[above right] at (8.9,1.1) {$13$};
+  \node[below] at (8.9,0) {$?$};
+\end{tikzpicture}

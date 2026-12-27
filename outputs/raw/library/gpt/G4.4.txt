@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.65]
+\coordinate (A) at (0,0);
+\coordinate (B) at (13,0);
+\coordinate (C) at (4,6);
+\coordinate (D) at (4,0);
+
+\draw (A) -- node[below] {$4$} (D) -- node[below] {$9$} (B)
+  -- (C) -- node[above left] {$y$} (A);
+\draw (C) -- node[right] {$x$} (D);
+
+\pic[draw, angle radius=4mm] {right angle=A--C--B};
+\pic[draw, angle radius=4mm] {right angle=B--D--C};
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+\end{tikzpicture}

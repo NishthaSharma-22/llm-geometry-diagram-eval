@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (3,0);
+  \coordinate (B) at (1.5,2.598076211);
+  \coordinate (S) at (1.65,0.95);
+  \coordinate (L) at (2.88,1.68);
+
+  \fill[blue!12] (O) -- (A) arc[start angle=0,end angle=60,radius=3] -- cycle;
+  \draw (O) circle[radius=3];
+  \draw (O) -- node[below] {$6$} (A);
+  \draw (O) -- (B);
+  \draw[very thick,blue!70!black] (A) arc[start angle=0,end angle=60,radius=3];
+  \pic[draw,"$60^\circ$",angle radius=0.85cm,angle eccentricity=1.4] {angle=A--O--B};
+
+  \fill (O) circle[radius=1.4pt] node[below left] {$O$};
+  \node[right] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node at (S) {$\text{Area}=?$};
+  \node[right] at (L) {$\text{Arc length}=?$};
+\end{tikzpicture}

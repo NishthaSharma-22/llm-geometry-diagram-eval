@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (D) at (2.4, 0);
+  \coordinate (B) at (7.8, 0);
+  \coordinate (C) at (2.4, 3.6);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (C) -- (D);
+
+  \pic [draw, angle radius=3.5mm] {right angle = A--C--B};
+  \pic [draw, angle radius=2.5mm] {right angle = C--D--B};
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \path (A) -- (D) node[midway, below] {$4$};
+  \path (D) -- (B) node[midway, below] {$9$};
+  \path (C) -- (D) node[midway, left] {$x$};
+  \path (A) -- (C) node[midway, above left] {$y$};
+\end{tikzpicture}

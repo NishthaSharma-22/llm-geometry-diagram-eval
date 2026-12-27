@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.65]
+  \coordinate (P) at (-3,1);
+  \coordinate (Q) at (5,7);
+  \coordinate (GridMin) at (-4,0);
+  \coordinate (GridMax) at (6,8);
+  \coordinate (XLeft) at (-4.4,0);
+  \coordinate (XRight) at (6.5,0);
+  \coordinate (YBottom) at (0,-0.5);
+  \coordinate (YTop) at (0,8.5);
+  \draw[step=1,gray!25] (GridMin) grid (GridMax);
+  \draw[->] (XLeft) -- (XRight) node[right] {$x$};
+  \draw[->] (YBottom) -- (YTop) node[above] {$y$};
+  \draw[thick] (P) -- node[midway,above left] {$d$} (Q);
+  \fill (P) circle[radius=2pt] node[above left] {$P(-3,1)$};
+  \fill (Q) circle[radius=2pt] node[above left] {$Q(5,7)$};
+\end{tikzpicture}

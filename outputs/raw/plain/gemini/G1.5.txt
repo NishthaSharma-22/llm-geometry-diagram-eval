@@ -1,0 +1,48 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 3);
+  \coordinate (B) at (6.5, 3);
+  \coordinate (C) at (0.5, 0);
+  \coordinate (D) at (7, 0);
+  \coordinate (E) at (2, 3);
+  \coordinate (F) at (3.09, 0);
+  \coordinate (G) at (4.14, 1.5);
+
+  \draw[thick] (A) -- (B);
+  \draw[thick] (C) -- (D);
+  \draw[thick] (E) -- (F);
+  \draw[thick] (E) -- (G);
+  \draw[thick] (F) -- (G);
+
+  % Parallel arrows
+  \draw[->, >=latex, thick] (5.5, 3) -- (5.65, 3);
+  \draw[->, >=latex, thick] (5.5, 0) -- (5.65, 0);
+
+  % Vertices
+  \fill (E) circle (1.5pt);
+  \fill (F) circle (1.5pt);
+  \fill (G) circle (1.5pt);
+
+  \node[above] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[above] at (E) {$E$};
+  \node[below] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[below] at (F) {$F$};
+  \node[right] at (G) {$G$};
+
+  % Angle BEF = 70 degrees
+  \draw (E) + (0:1.4) arc (0:-70:1.4);
+  \node at (3.45, 2.3) {$70^\circ$};
+
+  % Angle GEF = ?
+  \draw (E) + (-35:0.8) arc (-35:-70:0.8);
+  \node at (2.65, 2.15) {$?$};
+
+  % Angle EFD = ?
+  \draw (F) + (0:0.8) arc (0:110:0.8);
+  \node[fill=white, inner sep=1pt] at (3.55, 0.65) {$?$};
+
+  % Angle EGF = ?
+  \draw (G) + (145:0.4) arc (145:235:0.4);
+  \node at (3.5, 1.4) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+```latex
+\begin{tikzpicture}[scale=0.4, thick]
+  \coordinate (A) at (9,7.94);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (10,0);
+  \coordinate (D) at (6,0);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D);
+
+  \draw pic["$\theta$", draw, angle radius=0.8cm, angle eccentricity=1.5] {B--A--D};
+  \draw pic["$\theta$", draw, angle radius=0.8cm, angle eccentricity=1.5] {D--A--C};
+
+  \node[above left] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \node[left] at (4.5,3.97) {$12$};
+  \node[right] at (9.5,3.97) {$8$};
+  \node[below=10pt] at (5,0) {$10$};
+  \node at (3,-0.6) {$?$};
+  \node at (8,-0.6) {$?$};
+\end{tikzpicture}
+```

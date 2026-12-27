@@ -1,0 +1,15 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (5, 0);
+  \coordinate (C) at (3.49, 3.74);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+
+  \pic [draw, angle radius=0.8cm, angle eccentricity=1.5, "$47^\circ$"] {angle = B--A--C};
+  \pic [draw, angle radius=0.8cm, angle eccentricity=1.5, "$68^\circ$"] {angle = C--B--A};
+  \pic [draw, angle radius=0.7cm, angle eccentricity=1.5, "$?$"] {angle = A--C--B};
+\end{tikzpicture}

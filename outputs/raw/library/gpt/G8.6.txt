@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  \coordinate (A) at (3,0);
+  \coordinate (B) at (1.5,2.598076);
+  \coordinate (C) at (-1.5,2.598076);
+  \coordinate (D) at (-3,0);
+  \coordinate (E) at (-1.5,-2.598076);
+  \coordinate (F) at (1.5,-2.598076);
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0,2.8);
+  \coordinate (Q) at (0,3.5);
+
+  \fill[gray!25,even odd rule]
+    (O) circle[radius=3] (A)--(B)--(C)--(D)--(E)--(F)--cycle;
+  \draw (O) circle[radius=3];
+  \draw (A)--(B)--(C)--(D)--(E)--(F)--cycle;
+  \draw (O)--node[below] {$6$} (A);
+  \fill (O) circle[radius=1.2pt] node[below left] {$O$};
+
+  \node[right] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[above left] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+
+  \draw[->] (Q) node[above] {Shaded area: $?$} -- (P);
+\end{tikzpicture}

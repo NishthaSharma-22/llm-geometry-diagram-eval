@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (7,0);
+  \coordinate (C) at (5.5,2);
+  \coordinate (D) at (1.5,2);
+  \coordinate (H) at (1.5,0);
+  \coordinate (P) at (3.35,0.10);
+  \coordinate (Q) at (3.50,0);
+  \coordinate (R) at (3.35,-0.10);
+  \coordinate (S) at (3.35,2.10);
+  \coordinate (T) at (3.50,2);
+  \coordinate (U) at (3.35,1.90);
+
+  \draw (A) -- node[below=4pt,midway] {$14$} (B)
+            -- node[right,midway] {$5$} (C)
+            -- node[above=4pt,midway] {$8$} (D)
+            -- node[left,midway] {$5$} (A);
+  \draw (P) -- (Q) -- (R);
+  \draw (S) -- (T) -- (U);
+  \draw[dashed] (D) -- node[right,midway] {$h$} (H);
+  \pic[draw,angle radius=7pt] {right angle=B--H--D};
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below] at (H) {$H$};
+  \node at (3.8,1) {$\text{Area}={?}$};
+\end{tikzpicture}

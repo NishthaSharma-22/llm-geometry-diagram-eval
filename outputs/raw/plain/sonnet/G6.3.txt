@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.5]
+\coordinate (A) at (-1.176,-1.618);
+\coordinate (B) at (1.176,-1.618);
+\coordinate (C) at (1.902,0.618);
+\coordinate (D) at (0,2);
+\coordinate (E) at (-1.902,0.618);
+\coordinate (F) at (3,-1.618);
+\coordinate (LI) at (0.706,-0.971);
+\coordinate (LE) at (1.95,-1.08);
+
+\draw[thick] (A)--(B)--(C)--(D)--(E)--cycle;
+\draw[thick] (B)--(F);
+
+\draw (B)+(72:0.5) arc[start angle=72,end angle=180,radius=0.5];
+\draw (B)+(0:0.7) arc[start angle=0,end angle=72,radius=0.7];
+
+\node at (LI) {?};
+\node at (LE) {?};
+
+\node[below left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[left] at (E) {$E$};
+\node[below] at (F) {$F$};
+\end{tikzpicture}

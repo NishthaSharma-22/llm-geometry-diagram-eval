@@ -1,0 +1,36 @@
+```latex
+\begin{tikzpicture}
+  % Points
+  \coordinate (C) at (0,0);
+  \coordinate (T) at (0,4);
+  \coordinate (B) at (8.6,0);
+  \coordinate (X) at (2.5,4);
+
+  % Sea
+  \fill[blue!15] (-1.5,-0.6) rectangle (10,0);
+  \draw[thick] (-1.5,0) -- (10,0);
+
+  % Cliff
+  \draw[very thick] (C) -- (T);
+
+  % Horizontal line from top and line of sight
+  \draw[dashed] (T) -- (X);
+  \draw[thick] (T) -- (B);
+
+  % Boat
+  \fill (B) circle (2pt);
+
+  % Angle of depression at T
+  \pic[draw, angle radius=1cm, angle eccentricity=1.4, "$25^\circ$"] {angle = X--T--B};
+
+  % Right angle at C
+  \pic[draw, angle radius=0.4cm] {angle = T--C--B};
+
+  % Labels
+  \node[left] at (0,2) {$40$ m};
+  \node[below] at (4.3,0) {$?$};
+  \node[above left] at (T) {$T$};
+  \node[below left] at (C) {$C$};
+  \node[below] at (B) {$B$};
+\end{tikzpicture}
+```

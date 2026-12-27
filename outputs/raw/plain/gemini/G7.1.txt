@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-1.67, 1.86);
+  \coordinate (C) at (1.67, 1.86);
+  \coordinate (B) at (-0.5, -2.45);
+
+  \draw (O) circle (2.5);
+
+  \draw (A) -- (B) -- (C);
+  \draw (A) -- (O) -- (C);
+
+  \draw (0.33, 0.37) arc (48:132:0.5);
+  \node at (0, 0.8) {$?$};
+
+  \draw (-0.23, -1.92) arc (63:105:0.6);
+  \node at (-0.4, -1.5) {$?$};
+
+  \draw[<->] (1.87, 2.08) arc (48:132:2.8);
+  \node[above] at (0, 2.8) {$84^\circ$};
+
+  \fill (O) circle (1.5pt) node[below] {$O$};
+  \fill (A) circle (1.5pt) node[above left] {$A$};
+  \fill (C) circle (1.5pt) node[above right] {$C$};
+  \fill (B) circle (1.5pt) node[below] {$B$};
+\end{tikzpicture}

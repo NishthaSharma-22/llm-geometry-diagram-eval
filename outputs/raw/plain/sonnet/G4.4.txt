@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (13,0);
+\coordinate (D) at (4,0);
+\coordinate (C) at (4,6);
+\coordinate (P1) at (3.72,5.58);
+\coordinate (P2) at (4.42,5.72);
+\coordinate (P3) at (4.14,5.30);
+\coordinate (Q1) at (4.4,0);
+\coordinate (Q2) at (4.4,0.4);
+\coordinate (Q3) at (4,0.4);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thick] (C) -- (D);
+\draw (P1) -- (P3) -- (P2);
+\draw (Q1) -- (Q2) -- (Q3);
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+
+\node[below] at (2,-0.5) {$4$};
+\node[below] at (8.5,-0.5) {$9$};
+\node[right] at (4,3) {$?$};
+\node[left] at (1.8,3.4) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (6,0);
+\coordinate (C) at (2,5);
+\coordinate (D) at (10,0);
+\coordinate (E) at (19,0);
+\coordinate (F) at (13,7.5);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thick] (D) -- (E) -- (F) -- cycle;
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below left] at (D) {$D$};
+\node[below right] at (E) {$E$};
+\node[above] at (F) {$F$};
+
+\node[below] at (3,0) {$6$};
+\node[above right] at (4,2.5) {$8$};
+\node[below] at (14.5,0) {$9$};
+\node[above right] at (16,3.75) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,38 @@
+```latex
+\begin{tikzpicture}[scale=1.4, font=\small]
+  % Points (1 unit = 20 m)
+  \coordinate (C) at (0,0);
+  \coordinate (W) at (0,3);
+  \coordinate (B) at (4.29,0);
+  \coordinate (A) at (8.24,0);
+  \coordinate (H) at (2.6,3);
+
+  % Sea level and lighthouse height
+  \draw[thick] (-0.6,0) -- (9,0);
+  \draw[thick] (-0.3,0) -- (-0.3,0.15);
+  \draw[very thick] (-0.15,0) rectangle (0.15,3);
+  \draw[dashed] (W) -- (H);
+  \draw (W) -- (C);
+  \draw (W) -- (A);
+  \draw (W) -- (B);
+
+  % Labels for points
+  \node[above left] at (W) {$W$};
+  \node[below left] at (C) {$C$};
+  \node[below] at (B) {$B$};
+  \node[below] at (A) {$A$};
+
+  % Height label
+  \node[left] at (-0.1,1.5) {$60$ m};
+
+  % Right angle at C
+  \pic[draw, angle radius=0.3cm] {right angle=W--C--A};
+
+  % Angles of depression
+  \pic[draw, angle radius=0.8cm, "$35^\circ$"] {angle=H--W--B};
+  \pic[draw, angle radius=1.3cm, "$20^\circ$"] {angle=H--W--A};
+
+  % Unknown distance between boats
+  \draw[<->] (B) -- (A) node[midway, above] {$?$};
+\end{tikzpicture}
+```

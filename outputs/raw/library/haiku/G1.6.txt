@@ -1,0 +1,26 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,3);
+  \coordinate (B) at (2.70,1.31);
+  \coordinate (C) at (0.52,-2.95);
+  \coordinate (D) at (-2.85,-0.93);
+
+  \draw[->] (O) -- (A);
+  \draw[->] (O) -- (B);
+  \draw[->] (O) -- (C);
+  \draw[->] (O) -- (D);
+
+  \node[above] at (3.4,3.4) {};
+  \node[above left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[below left] at (O) {$O$};
+
+  \draw pic["$2x^\circ$", draw, angle radius=0.9cm, angle eccentricity=1.45] {angle=B--O--A};
+  \draw pic["$(3x+10)^\circ$", draw, angle radius=1.2cm, angle eccentricity=1.35] {angle=C--O--B};
+  \draw pic["$(x+50)^\circ$", draw, angle radius=0.9cm, angle eccentricity=1.45] {angle=D--O--C};
+  \draw pic["$(4x-20)^\circ$", draw, angle radius=1.2cm, angle eccentricity=1.35] {angle=A--O--D};
+\end{tikzpicture}
+```

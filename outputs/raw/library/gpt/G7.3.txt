@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (-4,3);
+\coordinate (B) at (4,3);
+\coordinate (M) at (0,3);
+\coordinate (C) at (0,3.6);
+\coordinate (D) at (-4,3.6);
+\coordinate (E) at (4,3.6);
+\coordinate (F) at (-2,2.86);
+\coordinate (G) at (-2,3.14);
+\coordinate (H) at (2,2.86);
+\coordinate (I) at (2,3.14);
+\draw (O) circle[radius=5];
+\draw (A) -- (B);
+\draw (O) -- node[below left] {$5$} (A);
+\draw[dashed] (O) -- node[right] {$x$} (M);
+\draw (F) -- (G) (H) -- (I);
+\draw[thin] (A) -- (D) (B) -- (E);
+\draw[<->] (D) -- (E);
+\node[above] at (C) {$8$};
+\fill (O) circle[radius=1.3pt] node[below] {$O$};
+\fill (A) circle[radius=1.3pt] node[below left] {$A$};
+\fill (B) circle[radius=1.3pt] node[below right] {$B$};
+\fill (M) circle[radius=1.3pt] node[above] {$M$};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 5);
+  \coordinate (B) at (-3.5, 0);
+  \coordinate (C) at (3.5, 0);
+  \coordinate (D) at (0, 0);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (D);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  % Tick marks for AB = AC
+  \draw[thick] (-1.9, 2.6) -- (-1.6, 2.4);
+  \draw[thick] (-1.85, 2.7) -- (-1.55, 2.5);
+  \draw[thick] (1.6, 2.4) -- (1.9, 2.6);
+  \draw[thick] (1.55, 2.5) -- (1.85, 2.7);
+
+  % Tick marks for BD = CD
+  \draw[thick] (-1.75, -0.2) -- (-1.75, 0.2);
+  \draw[thick] (1.75, -0.2) -- (1.75, 0.2);
+
+  % Angle BAD
+  \draw (0, 5) +(-90:1.2) arc (-90:-125:1.2);
+  \node[font=\footnotesize] at (-0.75, 3.5) {$(3x + 4)^\circ$};
+
+  % Angle CAD
+  \draw (0, 5) +(-90:1.5) arc (-90:-55:1.5);
+  \node[font=\footnotesize] at (0.85, 3.1) {$(5x - 12)^\circ$};
+
+  % Angle B (unknown)
+  \draw (-3.5, 0) +(0:0.7) arc (0:55:0.7);
+  \node at (-2.7, 0.4) {$?$};
+\end{tikzpicture}

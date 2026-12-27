@@ -1,0 +1,42 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,4.5);
+\coordinate (B) at (-4.6,0);
+\coordinate (C) at (4.6,0);
+\coordinate (D) at (0,0);
+\coordinate (ABtick1) at (-2.43,2.38);
+\coordinate (ABtick2) at (-2.17,2.12);
+\coordinate (ACtick1) at (2.17,2.12);
+\coordinate (ACtick2) at (2.43,2.38);
+\coordinate (BDtick1) at (-2.4,-0.16);
+\coordinate (BDtick2) at (-2.4,0.16);
+\coordinate (BDtick3) at (-2.2,-0.16);
+\coordinate (BDtick4) at (-2.2,0.16);
+\coordinate (DCtick1) at (2.2,-0.16);
+\coordinate (DCtick2) at (2.2,0.16);
+\coordinate (DCtick3) at (2.4,-0.16);
+\coordinate (DCtick4) at (2.4,0.16);
+\coordinate (Aarc) at (0,3.35);
+\coordinate (Barc) at (-3.9,0);
+\coordinate (BADlabel) at (-0.95,2.65);
+\coordinate (CADlabel) at (0.95,2.65);
+\coordinate (Blabel) at (-3.58,0.36);
+\coordinate (Xlabel) at (0,-0.8);
+
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+\draw (ABtick1) -- (ABtick2) (ACtick1) -- (ACtick2);
+\draw (BDtick1) -- (BDtick2) (BDtick3) -- (BDtick4)
+      (DCtick1) -- (DCtick2) (DCtick3) -- (DCtick4);
+\draw (Aarc) arc[start angle=-90,end angle=-135.6,radius=1.15];
+\draw (Aarc) arc[start angle=-90,end angle=-44.4,radius=1.15];
+\draw (Barc) arc[start angle=0,end angle=44.4,radius=0.7];
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node at (BADlabel) {$(3x+4)^\circ$};
+\node at (CADlabel) {$(5x-12)^\circ$};
+\node at (Blabel) {$?$};
+\node at (Xlabel) {$x={?}$};
+\end{tikzpicture}

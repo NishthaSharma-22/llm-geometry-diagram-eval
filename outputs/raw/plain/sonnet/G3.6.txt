@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (A) at (0,5);
+\coordinate (B) at (-3,0);
+\coordinate (C) at (3,0);
+\coordinate (D) at (-1.8,2);
+\coordinate (E) at (1.8,2);
+\coordinate (P) at (0,1.25);
+
+\draw (A)--(B)--(C)--cycle;
+\draw (B)--(E);
+\draw (C)--(D);
+
+% tick marks AB = AC (single)
+\draw (-2.5,1.06)--(-2.3,0.94);
+\draw (2.5,1.06)--(2.3,0.94);
+
+% tick marks AD = AE (double)
+\draw (-0.85,3.354)--(-1.05,3.474);
+\draw (-0.75,3.526)--(-0.95,3.646);
+\draw (0.85,3.354)--(1.05,3.474);
+\draw (0.75,3.526)--(0.95,3.646);
+
+% points
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (D) circle (1.5pt);
+\fill (E) circle (1.5pt);
+\fill (P) circle (1.5pt);
+
+\node[above] at (A) {A};
+\node[below left] at (B) {B};
+\node[below right] at (C) {C};
+\node[left] at (D) {D};
+\node[right] at (E) {E};
+\node[above] at (0,1.3) {P};
+
+% given lengths
+\draw[draw=none] (B)--(E) node[pos=0.25, sloped, below] {\small $BE=2x+3$};
+\draw[draw=none] (D)--(C) node[pos=0.78, sloped, below] {\small $CD=4x-5$};
+
+% unknown
+\node at (0,-0.8) {$x=\,?$\quad $CD=\,?$};
+\end{tikzpicture}

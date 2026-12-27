@@ -1,0 +1,47 @@
+\begin{tikzpicture}
+  % Define all coordinates first
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (4.70, 1.71);
+  \coordinate (T) at (4.70, 4.70);
+  \coordinate (H1) at (-1.20, -0.44);
+  \coordinate (H2) at (5.80, 2.11);
+  \coordinate (X) at (5.50, 0);
+  \coordinate (Phoriz) at (5.40, 1.71);
+  \coordinate (D1) at (5.20, 1.71);
+  \coordinate (D2) at (5.20, 4.70);
+
+  % Hill surface
+  \draw[thick] (H1) -- (H2) node[right] {Hill};
+
+  % Horizontal reference line from O
+  \draw[dashed] (O) -- (X) node[right] {Horizontal};
+
+  % Line of sight from O to T
+  \draw[dashed, blue!70!black] (O) -- (T);
+
+  % Vertical pole PT
+  \draw[very thick, line cap=round] (P) -- (T);
+
+  % Horizontal guide at P to indicate pole is vertical
+  \draw[dashed, gray] (P) -- (Phoriz);
+  \draw (4.70, 1.96) -- (4.95, 1.96) -- (4.95, 1.71);
+
+  % Points
+  \fill (O) circle (2pt) node[below left] {$O$};
+  \fill (P) circle (2pt) node[below right] {$P$};
+  \fill (T) circle (2pt) node[above] {$T$};
+
+  % Angle of hill (20 degrees)
+  \draw (1.6, 0) arc (0:20:1.6);
+  \node at (2.0, 0.35) {$20^\circ$};
+
+  % Angle of elevation to T (45 degrees)
+  \draw[blue!70!black] (2.4, 0) arc (0:45:2.4);
+  \node[blue!70!black] at (2.8, 1.3) {$45^\circ$};
+
+  % Distance along slope OP
+  \node[above left] at (2.35, 0.85) {$30\text{ m}$};
+
+  % Height of pole marker (?)
+  \draw[<->] (D1) -- (D2) node[midway, right] {$?$};
+\end{tikzpicture}

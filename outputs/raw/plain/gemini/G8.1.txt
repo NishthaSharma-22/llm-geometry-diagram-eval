@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (3, 0);
+  \coordinate (B) at (1.5, 2.6);
+  \coordinate (M) at (1.5, 0);
+  \coordinate (S) at (1.4, 0.8);
+  \coordinate (P) at (2.6, 1.5);
+  \coordinate (L) at (3.3, 1.9);
+
+  \draw[dashed, gray!50] (O) circle (3);
+
+  \fill[blue!10] (O) -- (A) arc (0:60:3) -- cycle;
+  \draw[thick] (O) -- (A) arc (0:60:3) -- cycle;
+
+  \draw (0.6, 0) arc (0:60:0.6);
+  \node at (0.9, 0.45) {$60^\circ$};
+
+  \fill (O) circle (1.5pt) node[below left] {$O$};
+  \fill (A) circle (1.5pt) node[right] {$A$};
+  \fill (B) circle (1.5pt) node[above right] {$B$};
+
+  \node[below] at (M) {$r = 6$};
+  \node at (S) {$\text{Area} = ?$};
+
+  \draw[->, >=stealth] (L) -- (P);
+  \node[right] at (L) {Arc length $= ?$};
+\end{tikzpicture}

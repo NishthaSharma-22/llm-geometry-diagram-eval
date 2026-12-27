@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+  \coordinate (A) at (2,3);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (5,0);
+  \coordinate (D) at (7,0);
+  \coordinate (arcA) at (1.7504,2.6256);
+  \coordinate (arcB) at (0.65,0);
+  \coordinate (arcCinside) at (4.45,0);
+  \coordinate (arcCoutside) at (5.75,0);
+  \coordinate (labelA) at (2.08,2.16);
+  \coordinate (labelB) at (1.32,0.49);
+  \coordinate (labelCinside) at (4.19,0.31);
+  \coordinate (labelCoutside) at (5.98,0.91);
+  \coordinate (labelX) at (3.5,-0.65);
+
+  \draw (A) -- (B) -- (C) -- (D);
+  \draw (A) -- (C);
+  \node[above] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \draw (arcA) arc[start angle=236.31,end angle=315,radius=0.45cm];
+  \draw (arcB) arc[start angle=0,end angle=56.31,radius=0.65cm];
+  \draw (arcCinside) arc[start angle=180,end angle=135,radius=0.55cm];
+  \draw (arcCoutside) arc[start angle=0,end angle=135,radius=0.75cm];
+
+  \node at (labelA) {$ (2x+15)^\circ $};
+  \node at (labelB) {$ (x+35)^\circ $};
+  \node at (labelCinside) {$?$};
+  \node at (labelCoutside) {$ (5x-10)^\circ $};
+  \node at (labelX) {$x=?$};
+\end{tikzpicture}

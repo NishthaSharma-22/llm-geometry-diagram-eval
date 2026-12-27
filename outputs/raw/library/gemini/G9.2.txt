@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=0.8]
+  \coordinate (P) at (-3, 1);
+  \coordinate (Q) at (5, 7);
+  \coordinate (Px) at (-3, 0);
+  \coordinate (Py) at (0, 1);
+  \coordinate (Qx) at (5, 0);
+  \coordinate (Qy) at (0, 7);
+  \coordinate (Xmin) at (-4.5, 0);
+  \coordinate (Xmax) at (6.5, 0);
+  \coordinate (Ymin) at (0, -1);
+  \coordinate (Ymax) at (0, 8.2);
+
+  \draw[step=1, gray!25, very thin] (-4.2, -0.8) grid (6.2, 8);
+
+  \draw[->, thick] (Xmin) -- (Xmax) node[right] {$x$};
+  \draw[->, thick] (Ymin) -- (Ymax) node[above] {$y$};
+
+  \draw[dashed, gray] (Px) -- (P) -- (Py);
+  \draw[dashed, gray] (Qx) -- (Q) -- (Qy);
+
+  \node[below, font=\small] at (Px) {$-3$};
+  \node[below, font=\small] at (Qx) {$5$};
+  \node[left, font=\small] at (Py) {$1$};
+  \node[left, font=\small] at (Qy) {$7$};
+
+  \draw[thick] (P) -- (Q) node[midway, above left] {$d = ?$};
+
+  \filldraw (P) circle (2pt) node[above left] {$P(-3, 1)$};
+  \filldraw (Q) circle (2pt) node[above right] {$Q(5, 7)$};
+\end{tikzpicture}

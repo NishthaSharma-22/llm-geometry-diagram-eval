@@ -1,0 +1,30 @@
+```latex
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (P) at (0,4.73);
+\coordinate (A) at (0.85,1.81);
+\coordinate (B) at (-0.85,1.81);
+
+\draw (O) circle (2);
+\draw (P) -- (A);
+\draw (P) -- (B);
+\draw (O) -- (A);
+\draw (O) -- (B);
+\draw (A) -- (B);
+\draw[dashed] (O) -- (P);
+
+\fill (O) circle (1.5pt);
+\fill (P) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+
+\node[above] at (P) {$P$};
+\node[right] at (A) {$A$};
+\node[left] at (B) {$B$};
+\node[below left] at (O) {$O$};
+
+\draw pic["$50^\circ$", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=A--P--B};
+\draw pic["$?$", draw, angle radius=0.6cm, angle eccentricity=1.5] {angle=A--O--B};
+\draw pic["$?$", draw, angle radius=0.5cm, angle eccentricity=1.5] {angle=O--A--B};
+\end{tikzpicture}
+```

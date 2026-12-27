@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,6);
+  \coordinate (B) at (-4,0);
+  \coordinate (C) at (4,0);
+  \coordinate (D) at (-2,3);
+  \coordinate (E) at (2,3);
+  \coordinate (P) at (0,2);
+  \coordinate (T1) at (-1.15,4.6);
+  \coordinate (T2) at (-0.85,4.4);
+  \coordinate (T3) at (0.85,4.4);
+  \coordinate (T4) at (1.15,4.6);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (B) -- node[pos=0.33,below,sloped] {$2x+3$} (E);
+  \draw (C) -- node[pos=0.33,below,sloped] {$4x-5$} (D);
+  \draw (T1) -- (T2) (T3) -- (T4);
+
+  \fill (P) circle[radius=1.2pt];
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node[right] at (E) {$E$};
+  \node[below] at (P) {$P$};
+  \node[below,yshift=-3pt] at (B -| A) {$AB=AC$};
+\end{tikzpicture}

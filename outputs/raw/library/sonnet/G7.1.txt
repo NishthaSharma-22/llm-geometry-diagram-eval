@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (O) at (0,0);
+\coordinate (A) at (2.007,2.229);
+\coordinate (C) at (-2.007,2.229);
+\coordinate (B) at (0,-3);
+\coordinate (M) at (0,3.45);
+
+\draw (O) circle (3);
+\draw[very thick,blue] (A) arc (48:132:3);
+\draw (O) -- (A);
+\draw (O) -- (C);
+\draw (B) -- (A);
+\draw (B) -- (C);
+
+\pic["$?$", draw, angle radius=0.9cm, angle eccentricity=1.5] {angle=A--O--C};
+\pic["$?$", draw, angle radius=1.2cm, angle eccentricity=1.4] {angle=A--B--C};
+
+\node[blue] at (M) {$84^\circ$};
+
+\fill (O) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+
+\node[right] at (A) {$A$};
+\node[left] at (C) {$C$};
+\node[below] at (B) {$B$};
+\node[below] at (O) {$O$};
+\end{tikzpicture}

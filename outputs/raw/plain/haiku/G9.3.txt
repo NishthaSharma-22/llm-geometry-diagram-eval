@@ -1,0 +1,29 @@
+```latex
+\begin{tikzpicture}[scale=0.5]
+  % Light grid and axes
+  \draw[step=1, gray!20, very thin] (-2,-2) grid (8,13);
+  \draw[->] (-2,0) -- (8,0) node[right] {$x$};
+  \draw[->] (0,-2) -- (0,13) node[above] {$y$};
+
+  % Points
+  \coordinate (P) at (1,2);
+  \coordinate (Q) at (5,10);
+
+  % Line PQ
+  \draw[thick] (0,0) -- (6,12);
+  \node[above left] at (3.2,6.5) {slope $=$ ?};
+
+  % Perpendicular line through P
+  \draw[thick, dashed] (-1,3) -- (4,0.5);
+  \node[below right] at (3.6,0.7) {slope $=$ ?};
+
+  % Right angle mark at P
+  \draw (1.36,2.72) -- (2.07,2.36) -- (1.72,1.64);
+
+  % Dots and labels for given points
+  \fill (P) circle (0.12);
+  \fill (Q) circle (0.12);
+  \node[below left] at (P) {$P(1,2)$};
+  \node[above right] at (Q) {$Q(5,10)$};
+\end{tikzpicture}
+```

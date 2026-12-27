@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=0.25]
+\coordinate (O) at (0,0);
+\coordinate (P) at (28.19,10.26);
+\coordinate (T) at (28.19,28.19);
+\coordinate (H) at (34,0);
+\coordinate (A) at (-4,-1.46);
+\coordinate (B) at (34,12.38);
+\coordinate (F) at (28.19,0);
+
+% hill surface
+\draw[thick] (A) -- (B);
+% horizontal reference
+\draw[dashed] (O) -- (H);
+% line of sight
+\draw[thick] (O) -- (T);
+% pole
+\draw[very thick] (P) -- (T);
+
+% angle marks
+\draw (6,0) arc (0:20:6);
+\draw (14,0) arc (0:45:14);
+\node at (9.2,1.4) {$20^\circ$};
+\node at (17.5,8.8) {$45^\circ$};
+
+% points
+\fill (O) circle (0.35);
+\fill (P) circle (0.35);
+\fill (T) circle (0.35);
+\node[left] at (O) {$O$};
+\node[below right] at (P) {$P$};
+\node[above] at (T) {$T$};
+
+% labels
+\node[below right] at (15,5.2) {$30$ m};
+\node[left] at (28,19) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,39 @@
+```latex
+\begin{tikzpicture}[scale=1.2, thick]
+  % Vertices of regular pentagon ABCDE (center at origin, circumradius 2)
+  \coordinate (A) at (0,2);
+  \coordinate (B) at (-1.902,0.618);
+  \coordinate (C) at (-1.176,-1.618);
+  \coordinate (D) at (1.176,-1.618);
+  \coordinate (E) at (1.902,0.618);
+  % Point F on the extension of AB beyond B
+  \coordinate (F) at (-2.853,-0.073);
+
+  % Pentagon sides
+  \draw (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+  % Extension of side AB beyond B
+  \draw[dashed] (B) -- (F);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[left] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+  \node[right] at (E) {$E$};
+  \node[left] at (F) {$F$};
+
+  % Interior angle marks and unknowns at A, C, D, E
+  \node at (0,1.2) {$?$};
+  \node at (-0.706,-0.971) {$?$};
+  \node at (0.706,-0.971) {$?$};
+  \node at (1.141,0.371) {$?$};
+
+  % Interior angle at B: between BA and BC
+  \draw ($(B)+(288:0.6)$) arc (288:396:0.6);
+  \node at ($(B)+(-18:0.95)$) {$?$};
+
+  % Exterior angle at B: between BC and extension BF
+  \draw ($(B)+(216:0.6)$) arc (216:288:0.6);
+  \node at ($(B)+(252:0.95)$) {$?$};
+\end{tikzpicture}
+```

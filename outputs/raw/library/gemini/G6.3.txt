@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (2.5, 0);
+  \coordinate (C) at (3.27, 2.38);
+  \coordinate (D) at (1.25, 3.85);
+  \coordinate (E) at (-0.77, 2.38);
+  \coordinate (F) at (4.2, 0);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+  \draw[dashed, thick] (B) -- (F);
+
+  \fill (F) circle (1.5pt);
+
+  \node[below left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[left] at (E) {$E$};
+  \node[below] at (F) {$F$};
+
+  \pic [draw, angle radius=0.6cm, "$x$"] {angle = C--B--A};
+  \pic [draw, angle radius=0.7cm, "$y$"] {angle = F--B--C};
+\end{tikzpicture}

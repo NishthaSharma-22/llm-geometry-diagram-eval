@@ -1,0 +1,33 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (2.5, 0);
+  \coordinate (B) at (1.77, 1.77);
+  \coordinate (C) at (0, 2.5);
+  \coordinate (D) at (-1.77, 1.77);
+  \coordinate (E) at (-2.5, 0);
+  \coordinate (F) at (-1.77, -1.77);
+  \coordinate (G) at (0, -2.5);
+  \coordinate (H) at (1.77, -1.77);
+  \coordinate (T) at (0, -3.2);
+
+  \draw[thick] (O) circle (2.5);
+
+  \draw[thick, fill=blue!10] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- (G) -- (H) -- cycle;
+
+  \draw[dashed, thick] (O) -- (A) node[midway, below] {$5$};
+  \draw[dashed] (O) -- (B);
+
+  \filldraw (O) circle (1.5pt) node[below left] {$O$};
+  \filldraw (A) circle (1.5pt) node[right] {$A$};
+  \filldraw (B) circle (1.5pt) node[above right] {$B$};
+  \filldraw (C) circle (1.5pt) node[above] {$C$};
+  \filldraw (D) circle (1.5pt) node[above left] {$D$};
+  \filldraw (E) circle (1.5pt) node[left] {$E$};
+  \filldraw (F) circle (1.5pt) node[below left] {$F$};
+  \filldraw (G) circle (1.5pt) node[below] {$G$};
+  \filldraw (H) circle (1.5pt) node[below right] {$H$};
+
+  \node at (T) {$\text{Area} = {?}$};
+\end{tikzpicture}
+```

@@ -1,0 +1,38 @@
+```latex
+\begin{tikzpicture}[scale=1, line cap=round, line join=round]
+  % Points
+  \coordinate (C) at (0,0);
+  \coordinate (A) at (0,4);
+  \coordinate (B) at (2.31,0);
+
+  % Wall and ground
+  \draw[very thick] (0,0) -- (0,4.8);
+  \draw[very thick] (-0.8,0) -- (3.2,0);
+
+  % Ladder
+  \draw[thick] (A) -- (B);
+
+  % Right angle mark at C
+  \draw (0.35,0) -- (0.35,0.35) -- (0,0.35);
+
+  % 60 degree angle mark at B
+  \draw ($(B)+(120:0.6)$) arc (120:180:0.6);
+  \node at ($(B)+(150:0.95)$) {$60^\circ$};
+
+  % Length of ladder
+  \node[above right] at ($(A)!0.5!(B)$) {$10$ ft};
+
+  % Unknown height on the wall
+  \node[left] at ($(A)!0.5!(C)$) {$?$};
+
+  % Point labels
+  \node[above left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+
+  % Fill points
+  \fill (A) circle (1.5pt);
+  \fill (B) circle (1.5pt);
+  \fill (C) circle (1.5pt);
+\end{tikzpicture}
+```

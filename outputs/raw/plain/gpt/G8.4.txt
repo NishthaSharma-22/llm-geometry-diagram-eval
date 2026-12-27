@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (3,0);
+  \coordinate (B) at (0,3);
+  \coordinate (P) at (0.4,0);
+  \coordinate (Q) at (0.4,0.4);
+  \coordinate (R) at (0,0.4);
+  \coordinate (Theta) at (0.78,0.69);
+  \coordinate (S) at (1.9,1.9);
+
+  \fill[gray!35] (A) arc[start angle=0,end angle=90,radius=3] -- cycle;
+  \draw (O) circle[radius=3];
+  \draw (A) -- (B);
+  \draw (B) -- (O) -- node[midway,below] {$8$} (A);
+  \draw (P) -- (Q) -- (R);
+  \node at (Theta) {$90^\circ$};
+  \node at (S) {$?$};
+  \fill (O) circle[radius=1pt];
+  \node[below left] at (O) {$O$};
+  \node[right] at (A) {$A$};
+  \node[above] at (B) {$B$};
+\end{tikzpicture}

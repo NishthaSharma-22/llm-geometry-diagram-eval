@@ -1,0 +1,39 @@
+```latex
+\begin{tikzpicture}[thick, scale=1.2]
+  % Vertices and midpoints
+  \coordinate (A) at (2,5);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (6,0);
+  \coordinate (D) at (3,0);
+  \coordinate (E) at (4,2.5);
+  \coordinate (F) at (1,2.5);
+  \coordinate (G) at (2.67,1.67);
+
+  % Triangle
+  \draw (A) -- (B) -- (C) -- cycle;
+
+  % Medians
+  \draw[dashed] (A) -- (D);
+  \draw[dashed] (B) -- (E);
+  \draw[dashed] (C) -- (F);
+
+  % Centroid
+  \fill (G) circle (1.5pt);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[right] at (E) {$E$};
+  \node[left] at (F) {$F$};
+  \node[above right] at (G) {$G$};
+
+  % Given length AG = 12
+  \node[left] at (2.33,3.33) {$12$};
+
+  % Unknown lengths GD and AD
+  \node[right] at (2.9,0.85) {$?$};
+  \node[left] at (2.45,2.5) {$?$};
+\end{tikzpicture}
+```

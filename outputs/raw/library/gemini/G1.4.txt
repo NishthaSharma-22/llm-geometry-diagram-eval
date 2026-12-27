@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-4, 0);
+  \coordinate (B) at (4, 0);
+  \coordinate (C) at (-0.61, 3.45);
+  \coordinate (D) at (0.61, -3.45);
+  \coordinate (E) at (2.25, 2.68);
+
+  \draw [<->, thick] (A) -- (B);
+  \draw [<->, thick] (D) -- (C);
+  \draw [->, thick] (O) -- (E);
+
+  \node [left] at (A) {$A$};
+  \node [right] at (B) {$B$};
+  \node [above] at (C) {$C$};
+  \node [below] at (D) {$D$};
+  \node [above right] at (E) {$E$};
+  \node [below left] at (O) {$O$};
+
+  \pic [draw, angle radius=0.6cm] {angle=B--O--E};
+  \pic [draw, angle radius=0.6cm] {angle=E--O--C};
+
+  \pic [draw, angle radius=1.1cm, "$\scriptstyle 5x - 20^\circ$"] {angle=C--O--A};
+  \pic [draw, angle radius=1.6cm, "$\scriptstyle 3x + 40^\circ$"{fill=white, inner sep=1pt}] {angle=B--O--C};
+  \pic [draw, dashed, angle radius=2.2cm, "$?$" {font=\small}] {angle=E--O--A};
+\end{tikzpicture}

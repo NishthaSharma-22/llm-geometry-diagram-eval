@@ -1,0 +1,43 @@
+\begin{tikzpicture}
+  \coordinate (A) at (2, 0);
+  \coordinate (B) at (4.5, 0);
+  \coordinate (C) at (8, 0);
+  \coordinate (T) at (8, 4.2);
+  \coordinate (G1) at (1, 0);
+  \coordinate (G2) at (9, 0);
+
+  % Ground and building
+  \draw[thick] (G1) -- (G2);
+  \draw[very thick] (C) -- (T);
+
+  % Lines of sight
+  \draw (A) -- (T);
+  \draw (B) -- (T);
+
+  % Right angle mark at C
+  \draw (7.6, 0) -- (7.6, 0.4) -- (8, 0.4);
+
+  % Angle of elevation at A (35 degrees)
+  \draw (2.9, 0) arc (0:35:0.9);
+  \node at (3.3, 0.3) {$35^\circ$};
+
+  % Angle of elevation at B (50 degrees)
+  \draw (5.2, 0) arc (0:50:0.7);
+  \node at (5.6, 0.4) {$50^\circ$};
+
+  % Distance AB = 40 m
+  \draw (2, -0.1) -- (2, -0.6);
+  \draw (4.5, -0.1) -- (4.5, -0.6);
+  \draw[<->] (2, -0.5) -- (4.5, -0.5) node[midway, below] {$40\text{ m}$};
+
+  % Unknown height of building
+  \draw (8.1, 0) -- (8.8, 0);
+  \draw (8.1, 4.2) -- (8.8, 4.2);
+  \draw[<->] (8.6, 0) -- (8.6, 4.2) node[midway, right] {$?$};
+
+  % Vertex labels
+  \node[below] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[above] at (T) {$T$};
+\end{tikzpicture}

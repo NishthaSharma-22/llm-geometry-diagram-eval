@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (2.229435,2.007392);
+\coordinate (B) at (-3,0);
+\coordinate (C) at (2.229435,-2.007392);
+\coordinate (M) at (3,0);
+\coordinate (P) at (0.445887,-0.401478);
+\coordinate (Q) at (-2.346494,-0.250858);
+\coordinate (U) at (0.92,0);
+\coordinate (V) at (-1.98,0);
+\draw (O) circle (3);
+\draw (A) -- (O) -- (C);
+\draw (A) -- (B) -- (C);
+\draw[very thick] (C) arc[start angle=-42,end angle=42,radius=3];
+\draw (P) arc[start angle=-42,end angle=42,radius=0.6];
+\draw (Q) arc[start angle=-21,end angle=21,radius=0.7];
+\node at (U) {$?$};
+\node at (V) {$?$};
+\node[right] at (M) {$84^\circ$};
+\fill (O) circle (1.3pt) node[below left] {$O$};
+\fill (A) circle (1.3pt) node[above right] {$A$};
+\fill (B) circle (1.3pt) node[left] {$B$};
+\fill (C) circle (1.3pt) node[below right] {$C$};
+\end{tikzpicture}

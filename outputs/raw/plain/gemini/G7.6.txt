@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (4.73,0);
+  \coordinate (A) at (0.85,1.81);
+  \coordinate (B) at (0.85,-1.81);
+
+  \draw (O) circle (2);
+
+  \draw (P) -- (A);
+  \draw (P) -- (B);
+  \draw (O) -- (A);
+  \draw (O) -- (B);
+  \draw (A) -- (B);
+
+  \fill (O) circle (1.5pt) node[left] {$O$};
+  \fill (P) circle (1.5pt) node[right] {$P$};
+  \fill (A) circle (1.5pt) node[above] {$A$};
+  \fill (B) circle (1.5pt) node[below] {$B$};
+
+  % Angle APB = 50 degrees
+  \draw (3.82,0.42) arc (155:205:1);
+  \node at (3.25,0) {$50^\circ$};
+
+  % Angle AOB = ?
+  \draw (0.19,-0.41) arc (-65:65:0.45);
+  \node at (0.68,0) {$?$};
+
+  % Angle OAB = ?
+  \draw (0.60,1.27) arc (245:270:0.6);
+  \node at (0.62,1.0) {$?$};
+\end{tikzpicture}

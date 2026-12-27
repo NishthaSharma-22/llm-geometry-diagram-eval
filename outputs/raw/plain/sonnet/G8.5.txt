@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=0.6]
+\coordinate (O) at (0,0);
+\coordinate (A) at (5,0);
+\coordinate (B) at (3.536,3.536);
+\coordinate (C) at (0,5);
+\coordinate (D) at (-3.536,3.536);
+\coordinate (E) at (-5,0);
+\coordinate (F) at (-3.536,-3.536);
+\coordinate (G) at (0,-5);
+\coordinate (H) at (3.536,-3.536);
+
+\draw (O) circle (5);
+\draw[thick] (A)--(B)--(C)--(D)--(E)--(F)--(G)--(H)--cycle;
+\draw (O)--(A);
+
+\fill (O) circle (0.07);
+\fill (A) circle (0.07);
+\fill (B) circle (0.07);
+\fill (C) circle (0.07);
+\fill (D) circle (0.07);
+\fill (E) circle (0.07);
+\fill (F) circle (0.07);
+\fill (G) circle (0.07);
+\fill (H) circle (0.07);
+
+\node[right] at (A) {A};
+\node[above right] at (B) {B};
+\node[above] at (C) {C};
+\node[above left] at (D) {D};
+\node[left] at (E) {E};
+\node[below left] at (F) {F};
+\node[below] at (G) {G};
+\node[below right] at (H) {H};
+\node[below left] at (O) {O};
+\node[above] at (2.5,0) {5};
+\end{tikzpicture}

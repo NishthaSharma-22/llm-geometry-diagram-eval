@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+\coordinate (A) at (-4,0);
+\coordinate (B) at (0,3);
+\coordinate (C) at (4,0);
+\coordinate (D) at (0,-3);
+\coordinate (E) at (0,0);
+
+\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+\draw[dashed] (A) -- (C);
+\draw[dashed] (B) -- (D);
+
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (D) circle (1.5pt);
+\fill (E) circle (1.5pt);
+
+\node[left] at (A) {A};
+\node[above] at (B) {B};
+\node[right] at (C) {C};
+\node[below] at (D) {D};
+\node[above right] at (E) {E};
+
+\node[above] at (-2,0) {AC = 16};
+\node[right] at (0,-1.6) {BD = 12};
+\node[above left] at (-2,1.5) {$s=?$};
+\node at (2,-1.5) {Area $=\,?$};
+\end{tikzpicture}

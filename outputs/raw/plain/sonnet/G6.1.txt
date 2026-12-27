@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (5,0);
+\coordinate (C) at (6,2.8);
+\coordinate (D) at (1,2.8);
+
+\draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+\node[below left] at (A) {A};
+\node[below right] at (B) {B};
+\node[above right] at (C) {C};
+\node[above left] at (D) {D};
+
+\draw (0.7,0) arc (0:70:0.7);
+\node at (1.25,0.35) {$70^\circ$};
+
+\draw (5.2,0.56) arc (70:180:0.6);
+\node at (4.5,0.7) {?};
+
+\draw (5.4,2.8) arc (180:250:0.6);
+\node at (5.0,2.2) {?};
+
+\draw (0.8,2.24) arc (250:360:0.6);
+\node at (1.6,2.2) {?};
+\end{tikzpicture}

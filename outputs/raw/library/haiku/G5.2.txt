@@ -1,0 +1,29 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (C) at (0,0);
+  \coordinate (A) at (0,8.66);
+  \coordinate (B) at (5,0);
+
+  % Wall and ground
+  \draw[thick] (C) -- (A);
+  \draw[thick] (C) -- (B);
+
+  % Ladder
+  \draw[very thick] (A) -- (B);
+  \node[above right] at ($(A)!0.5!(B)$) {$10$ ft};
+
+  % Right angle at C
+  \draw (0,0.5) -- (0.5,0.5) -- (0.5,0);
+
+  % 60 degree angle at B
+  \pic[draw, angle radius=0.9cm, angle eccentricity=1.4, "$60^\circ$"] {angle=C--B--A};
+
+  % Unknown height on the wall
+  \node[left] at (0,4.33) {$h$};
+
+  % Vertex labels
+  \node[above left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+\end{tikzpicture}
+```

@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (P) at (5,1.81985);
+\coordinate (T) at (5,5);
+\coordinate (H) at (5.8,0);
+\coordinate (A) at (0.8,0);
+\coordinate (B) at (1.6,0);
+\coordinate (C) at (1.13,0.19);
+\coordinate (D) at (1.67,1.01);
+
+\draw[dashed] (O) -- (H);
+\draw[thick] (O) -- node[midway,below right] {$30\,\mathrm{m}$} (P);
+\draw (O) -- (T);
+\draw[very thick] (P) -- node[midway,right] {$?$} (T);
+
+\draw (A) arc (0:20:0.8);
+\draw (B) arc (0:45:1.6);
+\node at (C) {$20^\circ$};
+\node at (D) {$45^\circ$};
+
+\fill (O) circle (1.4pt) node[below left] {$O$};
+\fill (P) circle (1.4pt) node[below right] {$P$};
+\fill (T) circle (1.4pt) node[above] {$T$};
+\end{tikzpicture}

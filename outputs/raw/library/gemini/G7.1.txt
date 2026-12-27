@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (1.86, -1.67);
+  \coordinate (C) at (1.86, 1.67);
+  \coordinate (B) at (-2.35, 0.86);
+
+  \draw (O) circle (2.5);
+
+  \draw (B) -- (A);
+  \draw (B) -- (C);
+  \draw (O) -- (A);
+  \draw (O) -- (C);
+
+  \fill (O) circle (1.5pt) node[left] {$O$};
+  \fill (A) circle (1.5pt) node[below right] {$A$};
+  \fill (B) circle (1.5pt) node[left] {$B$};
+  \fill (C) circle (1.5pt) node[above right] {$C$};
+
+  \pic["$?$", draw, angle radius=0.6cm] {angle = A--O--C};
+  \pic["$?$", draw, angle radius=0.8cm] {angle = A--B--C};
+
+  \draw[<->] (2.12, -1.91) arc (-42:42:2.85) node[midway, right] {$84^\circ$};
+\end{tikzpicture}

@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (5,2.75);
+  \coordinate (D) at (2.8,5.37);
+  \coordinate (E) at (-0.43,2.44);
+  \coordinate (ArcA) at (0.48,0);
+  \coordinate (ArcB) at (4.164,0.451);
+  \coordinate (ArcC) at (4.691,3.118);
+  \coordinate (ArcD) at (2.443,5.049);
+  \coordinate (ArcE) at (-0.347,1.967);
+  \coordinate (LabelA) at (0.65,0.78);
+  \coordinate (LabelB) at (3.43,0.82);
+  \coordinate (LabelC) at (3.98,2.57);
+  \coordinate (LabelD) at (2.72,4.43);
+  \coordinate (LabelE) at (0.97,2.11);
+  \coordinate (Unknowns) at (2,-0.85);
+
+  \draw (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[left] at (E) {$E$};
+
+  \draw (ArcA) arc (0:100:0.48);
+  \draw (ArcB) arc (70:180:0.48);
+  \draw (ArcC) arc (130:250:0.48);
+  \draw (ArcD) arc (222:310:0.48);
+  \draw (ArcE) arc (280:402:0.48);
+
+  \node at (LabelA) {$100^\circ$};
+  \node at (LabelB) {$110^\circ$};
+  \node at (LabelC) {$120^\circ$};
+  \node at (LabelD) {$2x^\circ$};
+  \node at (LabelE) {$(3x-10)^\circ$};
+  \node at (Unknowns) {$x=?\qquad \angle E=?$};
+\end{tikzpicture}

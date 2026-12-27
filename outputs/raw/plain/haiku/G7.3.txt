@@ -1,0 +1,41 @@
+```latex
+\begin{tikzpicture}[scale=0.4]
+  % Points
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-4,-3);
+  \coordinate (B) at (4,-3);
+  \coordinate (M) at (0,-3);
+
+  % Circle
+  \draw (O) circle (5);
+
+  % Chord AB
+  \draw (A) -- (B);
+
+  % Radii OA and OB
+  \draw (O) -- (A);
+  \draw (O) -- (B);
+
+  % Distance OM (unknown, dashed)
+  \draw[dashed] (O) -- (M);
+
+  % Tick marks showing AM = MB (M is midpoint)
+  \draw (-2,-2.6) -- (-2,-3.4);
+  \draw (2,-2.6) -- (2,-3.4);
+
+  % Labels
+  \node[above left] at (-2,-1.5) {$5$};
+  \node[right] at (0,-1.5) {$?$};
+  \node[below] at (0,-3.6) {$8$};
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below right] at (M) {$M$};
+  \node[above] at (O) {$O$};
+
+  % Point markers
+  \fill (O) circle (0.15);
+  \fill (A) circle (0.15);
+  \fill (B) circle (0.15);
+  \fill (M) circle (0.15);
+\end{tikzpicture}
+```

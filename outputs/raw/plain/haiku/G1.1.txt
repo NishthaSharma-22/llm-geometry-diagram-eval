@@ -1,0 +1,28 @@
+```latex
+\begin{tikzpicture}[scale=1, line cap=round]
+  % Points
+  \coordinate (A) at (-3,0);
+  \coordinate (O) at (0,0);
+  \coordinate (C) at (3,0);
+  \coordinate (B) at (1.27,2.72);
+
+  % Line through A, O, C and segment OB
+  \draw[thick] (A) -- (C);
+  \draw[thick] (O) -- (B);
+
+  % Points
+  \fill (A) circle (2pt) node[below left=2pt] {$A$};
+  \fill (O) circle (2pt) node[below=3pt] {$O$};
+  \fill (C) circle (2pt) node[below right=2pt] {$C$};
+  \fill (B) circle (2pt) node[above right=2pt] {$B$};
+
+  % Given angle AOB = 115 degrees (arc from OB to OA)
+  \draw (O) ++(0.6,0) arc[start angle=0, end angle=65, radius=0.6] ;
+  \draw (O) ++(-0.6,0) arc[start angle=180, end angle=65, radius=0.6];
+  \node at ($(O)+(122.5:0.95)$) {$115^\circ$};
+
+  % Unknown angle BOC marked with a question mark
+  \draw (O) ++(0.6,0) arc[start angle=0, end angle=65, radius=0.6];
+  \node at ($(O)+(32.5:0.95)$) {$?$};
+\end{tikzpicture}
+```

@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (-4,0);
+\coordinate (C) at (4,0);
+\coordinate (B) at (-1.27,2.72);
+\coordinate (S1) at (-0.34,0.72);
+\coordinate (S2) at (1.1,0);
+\coordinate (L1) at (-1.4,0.85);
+\coordinate (L2) at (0.85,1.35);
+\coordinate (LA) at (-4.3,0);
+\coordinate (LC) at (4.3,0);
+\coordinate (LB) at (-1.4,3.0);
+\coordinate (LO) at (0.1,-0.35);
+
+\draw (A) -- (C);
+\draw (O) -- (B);
+\draw (S1) arc (115:180:0.8);
+\draw (S2) arc (0:115:1.1);
+
+\fill (A) circle (1.5pt);
+\fill (O) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (B) circle (1.5pt);
+
+\node at (LA) {A};
+\node at (LC) {C};
+\node at (LB) {B};
+\node at (LO) {O};
+\node at (L1) {$115^\circ$};
+\node at (L2) {?};
+\end{tikzpicture}

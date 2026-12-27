@@ -1,0 +1,20 @@
+```latex
+\begin{tikzpicture}[thick, scale=1]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (5.4,3.8);
+  \coordinate (D) at (1.4,3.8);
+
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$70^\circ$"] {angle = B--A--D};
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$?$"] {angle = A--B--C};
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$?$"] {angle = B--C--D};
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.4, "$?$"] {angle = C--D--A};
+\end{tikzpicture}
+```

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.6]
+  \coordinate (P) at (1,2);
+  \coordinate (Q) at (5,10);
+  \coordinate (A) at (0.4,0.8);
+  \coordinate (B) at (5.7,11.4);
+  \coordinate (C) at (-1,3);
+  \coordinate (D) at (7,-1);
+  \coordinate (Xleft) at (-1.5,0);
+  \coordinate (Xright) at (8,0);
+  \coordinate (Ybottom) at (0,-1.5);
+  \coordinate (Ytop) at (0,12);
+  \draw[->,gray] (Xleft) -- (Xright) node[right] {$x$};
+  \draw[->,gray] (Ybottom) -- (Ytop) node[above] {$y$};
+  \draw[thick,blue] (A) -- (B) node[above right] {$m_{PQ}=?$};
+  \draw[thick,teal] (C) -- (D) node[below right] {$m_{\perp}=?$};
+  \pic[draw] {right angle=D--P--Q};
+  \fill (P) circle[radius=2pt] node[above left] {$P(1,2)$};
+  \fill (Q) circle[radius=2pt] node[left] {$Q(5,10)$};
+\end{tikzpicture}

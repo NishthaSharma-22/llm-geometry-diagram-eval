@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (5, 0);
+  \coordinate (C) at (3.49, 3.74);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+
+  \draw (A) ++(0:0.8) arc (0:47:0.8);
+  \path (A) ++(23.5:1.25) node {$47^\circ$};
+
+  \draw (B) ++(180:0.8) arc (180:112:0.8);
+  \path (B) ++(146:1.25) node {$68^\circ$};
+
+  \draw (C) ++(227:0.6) arc (227:292:0.6);
+  \path (C) ++(259.5:0.9) node {$?$};
+\end{tikzpicture}

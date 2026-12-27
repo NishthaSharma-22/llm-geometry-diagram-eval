@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (O) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (1.31,2.70);
+\coordinate (C) at (-2.95,0.52);
+\coordinate (D) at (-0.93,-2.85);
+\coordinate (LAB) at (1.45,0.9);
+\coordinate (LBC) at (-0.8,1.6);
+\coordinate (LCD) at (-1.75,-1.0);
+\coordinate (LDA) at (1.0,-1.45);
+\coordinate (Q) at (0,-3.6);
+
+\draw[thick] (O) -- (A);
+\draw[thick] (O) -- (B);
+\draw[thick] (O) -- (C);
+\draw[thick] (O) -- (D);
+
+\draw (0.7,0) arc (0:64:0.7);
+\draw (0.7,0.0) ++ (-0.7,0) ++ (64:0.55) arc (64:170:0.55);
+\draw (170:0.7) arc (170:252:0.7);
+\draw (252:0.55) arc (252:360:0.55);
+
+\node at (LAB) {$2x^\circ$};
+\node at (LBC) {$(3x+10)^\circ$};
+\node at (LCD) {$(x+50)^\circ$};
+\node at (LDA) {$(4x-20)^\circ$};
+
+\fill (O) circle (1.5pt);
+\node[below left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above right] at (B) {$B$};
+\node[left] at (C) {$C$};
+\node[below] at (D) {$D$};
+\node at (Q) {$x=\,?$};
+\end{tikzpicture}

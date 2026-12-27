@@ -1,0 +1,31 @@
+```latex
+\begin{tikzpicture}
+  \coordinate (P) at (0,0);
+  \coordinate (A) at (3,0);
+  \coordinate (B) at (-1.5,2.6);
+  \coordinate (C) at (-2.3,-1.9);
+
+  % rays from P
+  \draw[thick] (P) -- (A);
+  \draw[thick] (P) -- (B);
+  \draw[thick] (P) -- (C);
+
+  % points
+  \fill (P) circle (1.5pt) node[below left] {$P$};
+  \node[right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node[left] at (C) {$C$};
+
+  % angle APB = 120 degrees
+  \draw (0.8,0) arc (0:120:0.8);
+  \node at (60:1.2) {$120^\circ$};
+
+  % angle BPC = 100 degrees
+  \draw (120:0.8) arc (120:220:0.8);
+  \node at (170:1.25) {$100^\circ$};
+
+  % angle CPA = x (unknown)
+  \draw (220:0.8) arc (220:360:0.8);
+  \node at (290:1.25) {$x=\,?$};
+\end{tikzpicture}
+```

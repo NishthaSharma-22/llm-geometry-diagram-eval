@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  \coordinate (A) at (-4,0);
+  \coordinate (B) at (0,3);
+  \coordinate (C) at (4,0);
+  \coordinate (D) at (0,-3);
+  \coordinate (E) at (0,0);
+  \coordinate (H1) at (-4,-4);
+  \coordinate (H2) at (4,-4);
+  \coordinate (V1) at (5,-3);
+  \coordinate (V2) at (5,3);
+  \coordinate (F) at (1.5,-0.8);
+
+  \draw[thick] (A) -- (B) -- node[above right] {$?$} (C) -- (D) -- cycle;
+  \draw (A) -- (C) (B) -- (D);
+
+  \node[left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+  \node at (F) {$\text{Area} = {}?$};
+
+  \draw[gray, densely dotted] (A) -- (H1) (C) -- (H2)
+    (B) -- (V2) (D) -- (V1);
+  \draw[<->] (H1) -- node[below] {$16$} (H2);
+  \draw[<->] (V1) -- node[right] {$12$} (V2);
+\end{tikzpicture}

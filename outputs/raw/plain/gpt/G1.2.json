@@ -1,0 +1,8 @@
+{
+  "problem": "G1.2",
+  "model": "openai/gpt-6.2-sol",
+  "condition": "plain",
+  "prompt": "You are helping a math teacher prepare a worksheet. Draw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity or variable with a question mark.\n- Do not show the answer or anything the student is asked to find.\n- Do not use the angles or quotes TikZ libraries. Draw angle marks and labels with basic commands such as \\draw and \\node.\n\nProblem:\nLines l and m are parallel and are cut by transversal t. Line l contains points P and Q, line m contains points R and S, and t meets l at X and m at Y, with P and R on the left of t and Q and S on the right of t. Angle 1 = angle PXY = 65 degrees (an interior angle on the left side of t at line l). Angle 2 is the alternate interior angle to angle 1 at line m, and angle 3 is the co-interior (same-side interior) angle to angle 1 at line m. Find angle 2 and angle 3.",
+  "prompt_tokens": 285,
+  "completion_tokens": 931
+}

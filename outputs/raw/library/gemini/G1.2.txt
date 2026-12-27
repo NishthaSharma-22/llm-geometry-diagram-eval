@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0.5, 2.5);
+  \coordinate (X) at (3.2, 2.5);
+  \coordinate (Q) at (5.5, 2.5);
+  \coordinate (R) at (0.5, 0);
+  \coordinate (Y) at (2.0, 0);
+  \coordinate (S) at (5.5, 0);
+  \coordinate (T1) at (3.9, 4.0);
+  \coordinate (T2) at (1.5, -1.0);
+
+  \draw[<->, thick] (0.2, 2.5) -- (5.8, 2.5) node[right] {$l$};
+  \draw[<->, thick] (0.2, 0) -- (5.8, 0) node[right] {$m$};
+  \draw[<->, thick] (T2) -- (T1) node[above right] {$t$};
+
+  \fill (P) circle (1.5pt) node[above] {$P$};
+  \fill (X) circle (1.5pt) node[above right] {$X$};
+  \fill (Q) circle (1.5pt) node[above] {$Q$};
+  \fill (R) circle (1.5pt) node[below] {$R$};
+  \fill (Y) circle (1.5pt) node[below right] {$Y$};
+  \fill (S) circle (1.5pt) node[below] {$S$};
+
+  \pic [draw, thick, angle radius=7mm, "$65^\circ$"] {angle = P--X--Y};
+  \pic [draw, thick, angle radius=7mm, "$\angle 2$"] {angle = S--Y--X};
+  \pic [draw, thick, angle radius=6mm, "$\angle 3$"] {angle = X--Y--R};
+\end{tikzpicture}

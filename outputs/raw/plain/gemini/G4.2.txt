@@ -1,0 +1,18 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0.6, 2.4);
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (3.2, 0);
+  \coordinate (D) at (5.9, 3.6);
+  \coordinate (E) at (5, 0);
+  \coordinate (F) at (9.8, 0);
+
+  \draw[thick] (A) -- (B) node[midway, above left] {6} -- (C) node[midway, below] {8} -- cycle;
+  \draw[thick] (D) -- (E) node[midway, above left] {9} -- (F) node[midway, below] {?} -- cycle;
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+\end{tikzpicture}

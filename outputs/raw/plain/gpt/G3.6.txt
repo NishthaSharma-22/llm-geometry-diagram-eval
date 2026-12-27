@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0,6);
+  \coordinate (B) at (-4,0);
+  \coordinate (C) at (4,0);
+  \coordinate (D) at (-2,3);
+  \coordinate (E) at (2,3);
+  \coordinate (P) at (0,2);
+  \coordinate (G) at (0,4.3);
+  \coordinate (X) at (0,-0.7);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (B) -- node[pos=0.34,above,sloped] {$2x+3$} (E);
+  \draw (C) -- node[pos=0.34,above,sloped] {$4x-5\;(?)$} (D);
+
+  \node at (G) {$AB=AC,\quad AD=AE$};
+  \node at (X) {$x=?$};
+
+  \fill (A) circle (1.4pt) node[above] {$A$};
+  \fill (B) circle (1.4pt) node[below left] {$B$};
+  \fill (C) circle (1.4pt) node[below right] {$C$};
+  \fill (D) circle (1.4pt) node[left] {$D$};
+  \fill (E) circle (1.4pt) node[right] {$E$};
+  \fill (P) circle (1.4pt) node[below=3pt] {$P$};
+\end{tikzpicture}

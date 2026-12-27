@@ -1,0 +1,38 @@
+```latex
+\begin{tikzpicture}
+  % Vertices of the convex pentagon
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4,0);
+  \coordinate (C) at (5.2,2.6);
+  \coordinate (D) at (2.4,4.2);
+  \coordinate (E) at (-0.8,2.4);
+
+  % Sides
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+
+  % Vertex labels
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[left] at (E) {$E$};
+
+  % Angle arcs (interior angles)
+  \draw ($(A)+(0:0.6)$) arc (0:108:0.6);
+  \draw ($(B)+(65:0.6)$) arc (65:180:0.6);
+  \draw ($(C)+(245:0.6)$) arc (245:150:0.6);
+  \draw ($(D)+(209:0.6)$) arc (209:330:0.6);
+  \draw ($(E)+(288:0.6)$) arc (288:389:0.6);
+
+  % Given angle values
+  \node at ($(A)+(54:1.0)$) {$100^\circ$};
+  \node at ($(B)+(122:1.0)$) {$110^\circ$};
+  \node at ($(C)+(198:1.1)$) {$120^\circ$};
+  \node at ($(D)+(270:1.1)$) {$2x^\circ$};
+  \node at ($(E)+(352:1.2)$) {$(3x-10)^\circ$};
+
+  % Unknowns
+  \node[red] at ($(E)+(150:1.3)$) {$\angle E = ?$};
+  \node[red] at (2,-1.2) {$x = ?$};
+\end{tikzpicture}
+```

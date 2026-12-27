@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (XL) at (-4,0);
+\coordinate (XR) at (6,0);
+\coordinate (YB) at (0,-1);
+\coordinate (YT) at (0,8);
+\coordinate (P) at (-3,1);
+\coordinate (Q) at (5,7);
+
+\draw[->] (XL) -- (XR) node[right] {$x$};
+\draw[->] (YB) -- (YT) node[above] {$y$};
+\node[below left] at (O) {$O$};
+
+\draw[dashed, gray] (P) -- (-3,0);
+\draw[dashed, gray] (P) -- (0,1);
+\draw[dashed, gray] (Q) -- (5,0);
+\draw[dashed, gray] (Q) -- (0,7);
+
+\draw[thick] (P) -- (Q) node[midway, above left] {$d=\,?$};
+
+\fill (P) circle (2pt) node[below left] {$P(-3,\,1)$};
+\fill (Q) circle (2pt) node[above right] {$Q(5,\,7)$};
+\end{tikzpicture}

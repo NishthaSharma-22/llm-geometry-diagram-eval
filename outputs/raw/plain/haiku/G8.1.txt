@@ -1,0 +1,37 @@
+```latex
+\begin{tikzpicture}[scale=0.5, thick]
+  % Points
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (6,0);
+  \coordinate (B) at (3,5.2);
+
+  % Circle
+  \draw (O) circle (6);
+
+  % Sector OAB
+  \draw[fill=gray!15] (O) -- (A) arc (0:60:6) -- cycle;
+
+  % Radii
+  \draw (O) -- (A);
+  \draw (O) -- (B);
+
+  % Points
+  \fill (O) circle (3pt);
+  \fill (A) circle (3pt);
+  \fill (B) circle (3pt);
+  \node[below left] at (O) {$O$};
+  \node[below right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+
+  % Radius label
+  \node[above left] at (1.5,2.6) {$6$};
+
+  % Central angle mark (60 degrees)
+  \draw (1.5,0) arc (0:60:1.5);
+  \node at (2.3,1.1) {$60^\circ$};
+
+  % Unknown quantities
+  \node at (6.6,3.8) {$?$};
+  \node at (3.6,1.4) {$?$};
+\end{tikzpicture}
+```

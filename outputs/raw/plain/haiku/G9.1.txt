@@ -1,0 +1,23 @@
+```latex
+\begin{tikzpicture}[scale=0.8, thick]
+  % Vertices
+  \coordinate (A) at (1,2);
+  \coordinate (B) at (7,2);
+  \coordinate (C) at (4,6);
+
+  % Triangle
+  \draw (A) -- (B) -- (C) -- cycle;
+
+  % Vertex labels with given coordinates
+  \node[below left] at (A) {$A(1,2)$};
+  \node[below right] at (B) {$B(7,2)$};
+  \node[above] at (C) {$C(4,6)$};
+
+  % Unknown midpoint of AB (marked with a question mark)
+  \draw (4,1.8) -- (4,2.2);
+  \node[below] at (4,1.8) {$M=\,?$};
+
+  % Unknown length AC (marked with a question mark)
+  \node[above left] at (2.5,4) {$AC=\,?$};
+\end{tikzpicture}
+```

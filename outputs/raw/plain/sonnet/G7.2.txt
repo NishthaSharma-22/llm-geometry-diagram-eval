@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (0,3);
+\coordinate (P) at (4,3);
+\coordinate (R1) at (0,2.7);
+\coordinate (R2) at (0.3,2.7);
+\coordinate (R3) at (0.3,3);
+\coordinate (MOA) at (0,1.5);
+\coordinate (MOP) at (2,1.5);
+\coordinate (MAP) at (2,3);
+
+\draw (O) circle (3);
+\draw (O) -- (A);
+\draw (A) -- (P);
+\draw (O) -- (P);
+\draw (R1) -- (R2) -- (R3);
+
+\fill (O) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (P) circle (1.5pt);
+
+\node[below left] at (O) {$O$};
+\node[above left] at (A) {$A$};
+\node[above right] at (P) {$P$};
+
+\node[left] at (MOA) {$3$};
+\node[below right] at (MOP) {$5$};
+\node[above] at (MAP) {?};
+\end{tikzpicture}

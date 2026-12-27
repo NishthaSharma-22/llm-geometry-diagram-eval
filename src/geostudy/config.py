@@ -20,7 +20,7 @@ OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 MODELS = {
     "sonnet": "anthropic/claude-sonnet-5.5",
     "haiku":  "anthropic/claude-haiku-5.5",
-    "gpt":    "openai/gpt-6-luna",
+    "gpt":    "openai/gpt-6.2-sol",
     "gemini": "google/gemini-3.8-flash",
 }
 

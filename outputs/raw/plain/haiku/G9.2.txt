@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.5, line cap=round]
+  % Coordinate axes
+  \draw[->, gray] (-5,0) -- (7.5,0) node[right] {$x$};
+  \draw[->, gray] (0,-1) -- (0,8.5) node[above] {$y$};
+  % Grid ticks
+  \foreach \x in {-4,-2,2,4,6} {
+    \draw[gray] (\x,0.15) -- (\x,-0.15) node[below] {\small $\x$};
+  }
+  \foreach \y in {2,4,6,8} {
+    \draw[gray] (0.15,\y) -- (-0.15,\y) node[left] {\small $\y$};
+  }
+  \node[below left] at (0,0) {\small $0$};
+
+  % Points
+  \coordinate (P) at (-3,1);
+  \coordinate (Q) at (5,7);
+  \fill (P) circle (3pt) node[below left] {$P(-3,\,1)$};
+  \fill (Q) circle (3pt) node[above right] {$Q(5,\,7)$};
+
+  % Segment whose length is unknown
+  \draw[thick] (P) -- (Q);
+  \node[above left, sep=4pt] at ($(P)!0.5!(Q)$) {$d = ?$};
+\end{tikzpicture}

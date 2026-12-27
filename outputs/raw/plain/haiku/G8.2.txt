@@ -1,0 +1,35 @@
+```latex
+\begin{tikzpicture}[thick, scale=0.6]
+  % Points
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (6,0);
+  \coordinate (C) at (6,4);
+  \coordinate (D) at (0,4);
+  \coordinate (O) at (3,4);
+
+  % Rectangle
+  \draw (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % Semicircle on DC (drawn clockwise from D over the top to C)
+  \draw (D) arc (180:0:3);
+
+  % Right-angle marks
+  \draw (0,0.4) -- (0.4,0.4) -- (0.4,0);
+  \draw (5.6,0) -- (5.6,0.4) -- (6,0.4);
+  \draw (5.6,4) -- (5.6,3.6) -- (6,3.6);
+  \draw (0,3.6) -- (0.4,3.6) -- (0.4,4);
+
+  % Vertex labels
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+
+  % Given lengths
+  \node[below] at (3,0) {$6$};
+  \node[right] at (6,2) {$4$};
+
+  % Unknown area
+  \node at (3,2) {$?$};
+\end{tikzpicture}
+```

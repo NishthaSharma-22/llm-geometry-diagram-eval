@@ -1,0 +1,30 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (1.5,2.598);
+\coordinate (M) at (2.5,1.45);
+\coordinate (L) at (3.5,2.0);
+\coordinate (R1) at (1.5,-0.3);
+\coordinate (R2) at (0.55,1.65);
+\coordinate (T) at (1.0,0.55);
+
+\draw[dashed, gray] (O) circle (3);
+\fill[blue!15] (O) -- (A) arc (0:60:3) -- cycle;
+\draw[thick] (O) -- (A);
+\draw[thick] (O) -- (B);
+\draw[thick] (A) arc (0:60:3);
+\draw (0.6,0) arc (0:60:0.6);
+
+\fill (O) circle (1.5pt);
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+
+\node[below left] at (O) {$O$};
+\node[right] at (A) {$A$};
+\node[above] at (B) {$B$};
+\node at (R1) {$6$};
+\node at (R2) {$6$};
+\node at (T) {$60^\circ$};
+\node at (M) {?};
+\node at (L) {arc $AB=\,?$};
+\end{tikzpicture}

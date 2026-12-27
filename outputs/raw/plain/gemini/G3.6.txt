@@ -1,0 +1,48 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 4);
+  \coordinate (B) at (-3, 0);
+  \coordinate (C) at (3, 0);
+  \coordinate (D) at (-1.2, 2.4);
+  \coordinate (E) at (1.2, 2.4);
+  \coordinate (P) at (0, 1.71);
+
+  \coordinate (T1A) at (-0.72, 3.29);
+  \coordinate (T1B) at (-0.48, 3.11);
+  \coordinate (T2A) at (0.48, 3.11);
+  \coordinate (T2B) at (0.72, 3.29);
+
+  \coordinate (T3A) at (-2.27, 1.23);
+  \coordinate (T3B) at (-2.03, 1.05);
+  \coordinate (T4A) at (-2.17, 1.35);
+  \coordinate (T4B) at (-1.93, 1.17);
+
+  \coordinate (T5A) at (2.03, 1.05);
+  \coordinate (T5B) at (2.27, 1.23);
+  \coordinate (T6A) at (1.93, 1.17);
+  \coordinate (T6B) at (2.17, 1.35);
+
+  \draw[thick] (B) -- (A) -- (C) -- cycle;
+  \draw[thick] (B) -- (E);
+  \draw[thick] (C) -- (D);
+
+  \draw (T1A) -- (T1B);
+  \draw (T2A) -- (T2B);
+  \draw (T3A) -- (T3B);
+  \draw (T4A) -- (T4B);
+  \draw (T5A) -- (T5B);
+  \draw (T6A) -- (T6B);
+
+  \fill (D) circle (1.5pt);
+  \fill (E) circle (1.5pt);
+  \fill (P) circle (1.5pt);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+  \node[above=2pt] at (P) {$P$};
+
+  \node[above left] at (-1.2, 0.9) {$BE = 2x + 3$};
+  \node[above right] at (1.2, 0.9) {$CD = 4x - 5 = ?$};
+\end{tikzpicture}

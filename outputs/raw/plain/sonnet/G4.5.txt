@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=0.8]
+\coordinate (B) at (0,0);
+\coordinate (C) at (10,0);
+\coordinate (A) at (9,7.94);
+\coordinate (D) at (6,0);
+\coordinate (L1) at (4.5,4.3);
+\coordinate (L2) at (9.8,3.8);
+\coordinate (L3) at (3,-0.6);
+\coordinate (L4) at (8,-0.6);
+\coordinate (L5) at (5,-1.6);
+
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+
+% equal angle marks at A
+\draw (A) ++(221.4:1.5) arc(221.4:249.3:1.5);
+\draw (A) ++(221.4:1.7) arc(221.4:249.3:1.7);
+\draw (A) ++(249.3:1.5) arc(249.3:277.2:1.5);
+\draw (A) ++(249.3:1.7) arc(249.3:277.2:1.7);
+
+% BC dimension line
+\draw[<->] (0,-1.1) -- (10,-1.1);
+\draw (0,-0.9) -- (0,-1.3);
+\draw (10,-0.9) -- (10,-1.3);
+
+\node[left] at (L1) {12};
+\node[right] at (L2) {8};
+\node at (L3) {BD = ?};
+\node at (L4) {DC = ?};
+\node[fill=white] at (L5) {10};
+
+\node[above] at (A) {A};
+\node[below left] at (B) {B};
+\node[below right] at (C) {C};
+\node[above right] at (D) {D};
+
+\fill (D) circle (1.5pt);
+\end{tikzpicture}

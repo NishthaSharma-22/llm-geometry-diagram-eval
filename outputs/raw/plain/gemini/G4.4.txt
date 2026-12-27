@@ -1,0 +1,33 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (A) at (0,0);
+  \coordinate (D) at (2.4,0);
+  \coordinate (B) at (7.8,0);
+  \coordinate (C) at (2.4,3.6);
+
+  \coordinate (RC1) at (2.21,3.31);
+  \coordinate (RC2) at (2.50,3.12);
+  \coordinate (RC3) at (2.69,3.41);
+
+  \coordinate (RD1) at (2.05,0);
+  \coordinate (RD2) at (2.05,0.35);
+  \coordinate (RD3) at (2.4,0.35);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (C) -- (D);
+
+  \draw (RC1) -- (RC2) -- (RC3);
+  \draw (RD1) -- (RD2) -- (RD3);
+
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \node[below] at (1.2,0) {$4$};
+  \node[below] at (5.1,0) {$9$};
+
+  \node[above left] at (1.1,1.9) {$?$};
+  \node[right] at (2.4,1.8) {$?$};
+\end{tikzpicture}
+```

@@ -1,0 +1,15 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (0,3);
+\coordinate (P) at (4,3);
+
+\draw (O) circle (3);
+\draw (O) -- node[left] {$3$} (A)
+          -- node[above] {$x$} (P)
+          -- node[pos=0.4, below right] {$5$} (O);
+\pic[draw, angle radius=5mm] {right angle=P--A--O};
+
+\fill (O) circle (2pt) node[below] {$O$};
+\fill (A) circle (2pt) node[above left] {$A$};
+\fill (P) circle (2pt) node[right] {$P$};
+\end{tikzpicture}

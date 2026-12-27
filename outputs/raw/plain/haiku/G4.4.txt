@@ -1,0 +1,33 @@
+```latex
+\begin{tikzpicture}
+  % Points
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (13,0);
+  \coordinate (C) at (4,6);
+  \coordinate (D) at (4,0);
+
+  % Triangle and altitude
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick, dashed] (C) -- (D);
+
+  % Right angle mark at C
+  \draw ($(C)+(-0.22,-0.33)$) -- ($(C)+(0.11,-0.55)$) -- ($(C)+(0.33,-0.22)$);
+
+  % Right angle mark at D (altitude foot)
+  \draw ($(D)+(-0.4,0)$) -- ($(D)+(-0.4,0.4)$) -- ($(D)+(0,0.4)$);
+
+  % Vertex labels
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  % Given segment lengths on AB
+  \node[below] at (2,-0.35) {$AD = 4$};
+  \node[below] at (8.5,-0.35) {$DB = 9$};
+
+  % Unknowns
+  \node[right] at (4.15,3) {$CD = ?$};
+  \node[left] at (1.85,3.2) {$AC = ?$};
+\end{tikzpicture}
+```

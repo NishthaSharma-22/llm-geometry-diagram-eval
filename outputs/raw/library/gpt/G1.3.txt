@@ -1,0 +1,15 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0,0);
+  \coordinate (A) at (4,0);
+  \coordinate (B) at (-2,3.4641);
+  \coordinate (C) at (-3.0642,-2.5712);
+
+  \draw (P) -- (A) node[right] {$A$};
+  \draw (P) -- (B) node[above left] {$B$};
+  \draw (P) -- (C) node[below left] {$C$};
+  \fill (P) circle (1.2pt) node[below right] {$P$};
+
+  \pic[draw, "$120^\circ$", angle radius=10mm, angle eccentricity=1.5] {angle=A--P--B};
+  \pic[draw, "$100^\circ$", angle radius=10mm, angle eccentricity=1.5] {angle=B--P--C};
+  \pic[draw, "$x$", angle radius=10mm, angle eccentricity=1.4] {angle=C--P--A};
+\end{tikzpicture}

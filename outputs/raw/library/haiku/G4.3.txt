@@ -1,0 +1,46 @@
+```latex
+\begin{tikzpicture}[scale=0.25, thick]
+  % Points
+  \coordinate (Q) at (0,0);
+  \coordinate (P) at (0,6);
+  \coordinate (R) at (-4,0);
+  \coordinate (T) at (12,0);
+  \coordinate (S) at (12,24);
+  \coordinate (U) at (-8,0);
+
+  % Ground
+  \draw (-10,0) -- (14,0);
+
+  % Person and tree
+  \draw (Q) -- (P);
+  \draw (T) -- (S);
+
+  % Shadows on the ground
+  \draw[very thick] (R) -- (Q);
+  \draw[very thick] (U) -- (T);
+
+  % Sun rays (parallel)
+  \draw[dashed, ->] (P) -- (R);
+  \draw[dashed, ->] (S) -- (U);
+
+  % Right angles at base of person and tree
+  \pic[draw, angle radius=0.6cm] {angle=R--Q--P};
+  \pic[draw, angle radius=0.6cm] {angle=U--T--S};
+
+  % Point labels
+  \node[above left] at (P) {$P$};
+  \node[below] at (Q) {$Q$};
+  \node[below] at (R) {$R$};
+  \node[above right] at (S) {$S$};
+  \node[below] at (T) {$T$};
+  \node[below] at (U) {$U$};
+
+  % Given lengths
+  \node[left] at (0,3) {$6$ ft};
+  \node[below] at (-2,-0.1) {$4$ ft};
+  \node[below] at (2,-0.1) {$20$ ft};
+
+  % Unknown height
+  \node[right] at (12,12) {$?$};
+\end{tikzpicture}
+```

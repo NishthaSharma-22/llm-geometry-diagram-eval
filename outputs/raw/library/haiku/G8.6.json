@@ -1,0 +1,8 @@
+{
+  "problem": "G8.6",
+  "model": "anthropic/claude-haiku-5.5",
+  "condition": "library",
+  "prompt": "You are helping a math teacher prepare a worksheet.\nDraw a diagram for the problem below as TikZ code.\n\nRules:\n- Output exactly one tikzpicture environment, from \\begin{tikzpicture} to \\end{tikzpicture}. No explanation.\n- First define every point with \\coordinate (NAME) at (x,y); using plain numbers. No calculations and no units.\n- Show the information given in the problem on the diagram.\n- Mark any unknown quantity with a variable or a question mark.\n- Do not show the answer, or anything the student is asked to find.\n- The TikZ libraries angles, quotes and calc are already loaded. Use the angles library to draw and label angle marks.\n\nProblem:\nA regular hexagon ABCDEF is inscribed in a circle with center O and radius 6. Find the area of the region inside the circle but outside the hexagon.",
+  "prompt_tokens": 294,
+  "completion_tokens": 1145
+}

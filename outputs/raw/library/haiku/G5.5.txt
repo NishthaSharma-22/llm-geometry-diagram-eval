@@ -1,0 +1,43 @@
+```latex
+\begin{tikzpicture}[scale=1.2, thick]
+  % Points
+  \coordinate (P) at (0,0);
+  \coordinate (O) at (-2.82,-1.03);
+  \coordinate (T) at (0,1.79);
+  \coordinate (A) at (-4,-1.46);
+  \coordinate (B) at (3.5,1.27);
+  \coordinate (HP) at (1.5,0);
+  \coordinate (HO) at (-1,-1.03);
+
+  % Hill surface
+  \draw[thick] (A) -- (B);
+
+  % Horizontal reference lines
+  \draw[dashed] (P) -- (HP);
+  \draw[dashed] (O) -- (HO);
+
+  % Pole PT (vertical, height unknown)
+  \draw[very thick] (P) -- (T);
+
+  % Line of sight from O to T
+  \draw[dashed] (O) -- (T);
+
+  % Distance 30 m along the slope between O and P
+  \draw[|<->|] (O) -- node[below right=2pt] {$30$ m} (P);
+
+  % Angle of 20 degrees at P between horizontal and hill
+  \pic[draw, angle radius=0.6cm, "$20^\circ$"] {angle=HP--P--B};
+
+  % Right angle at P between pole and horizontal
+  \pic[draw, angle radius=0.25cm] {angle=T--P--HP};
+
+  % Angle of elevation 45 degrees at O
+  \pic[draw, angle radius=0.9cm, "$45^\circ$"] {angle=HO--O--T};
+
+  % Labels
+  \node[below left] at (P) {$P$};
+  \node[above right] at (T) {$T$};
+  \node[below left] at (O) {$O$};
+  \node[left] at (-0.1,0.9) {$h$};
+\end{tikzpicture}
+```

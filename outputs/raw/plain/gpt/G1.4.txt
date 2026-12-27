@@ -1,0 +1,46 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (4.2,0);
+  \coordinate (B) at (-4.2,0);
+  \coordinate (C) at (0.68,3.85);
+  \coordinate (D) at (-0.48,-2.72);
+  \coordinate (E) at (-2.06,2.45);
+  \coordinate (P) at (1.15,0);
+  \coordinate (Q) at (-1.15,0);
+  \coordinate (R) at (-0.6,0);
+  \coordinate (S) at (-0.386,0.46);
+  \coordinate (T) at (-0.616,0.287);
+  \coordinate (U) at (-0.471,0.22);
+  \coordinate (V) at (-0.176,0.657);
+  \coordinate (W) at (-0.135,0.502);
+  \coordinate (X) at (2.55,0);
+  \coordinate (L) at (1.72,0.86);
+  \coordinate (M) at (-1.85,0.79);
+  \coordinate (N) at (1.08,2.31);
+  \coordinate (K) at (0,-1.65);
+
+  \draw[<->] (B) -- (A);
+  \draw[<->] (D) -- (C);
+  \draw[->] (O) -- (E);
+  \node[right] at (A) {$A$};
+  \node[left] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above left] at (E) {$E$};
+  \fill (O) circle[radius=1.4pt];
+  \node[below right] at (O) {$O$};
+
+  \draw (P) arc[start angle=0,end angle=80,radius=1.15cm];
+  \draw (Q) arc[start angle=180,end angle=80,radius=1.15cm];
+  \node[fill=white,inner sep=2pt] at (L) {$(5x-20)^\circ$};
+  \node[fill=white,inner sep=2pt] at (M) {$(3x+40)^\circ$};
+
+  \draw (R) arc[start angle=180,end angle=130,radius=0.6cm];
+  \draw (S) arc[start angle=130,end angle=80,radius=0.6cm];
+  \draw (T) -- (U);
+  \draw (V) -- (W);
+
+  \draw[dashed] (X) arc[start angle=0,end angle=130,radius=2.55cm];
+  \node[fill=white,inner sep=2pt] at (N) {$?$};
+  \node at (K) {$x\,=\,?$};
+\end{tikzpicture}

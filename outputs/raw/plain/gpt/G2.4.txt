@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  \coordinate (A) at (2,4);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (7,0);
+  \coordinate (D) at (2.879,0);
+  \coordinate (Aarc) at (1.687,3.374);
+  \coordinate (Barc) at (0.65,0);
+  \coordinate (Carc) at (6.35,0);
+  \coordinate (Darc) at (2.359,0);
+  \coordinate (Blabel) at (1.19,0.49);
+  \coordinate (Clabel) at (5.56,0.36);
+  \coordinate (Dlabel) at (2.27,0.47);
+  \coordinate (Xlabel) at (4.8,-0.55);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D);
+
+  \node[above] at (A) {$A\quad \angle A=(2x+10)^\circ$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \draw (Aarc) arc[start angle=243.435,end angle=321.340,radius=0.7];
+  \draw (1.924,3.392) -- (1.902,3.217);
+  \draw (2.327,3.482) -- (2.420,3.333);
+
+  \draw (Barc) arc[start angle=0,end angle=63.435,radius=0.65];
+  \draw (Carc) arc[start angle=180,end angle=141.340,radius=0.65];
+  \draw (Darc) arc[start angle=180,end angle=102.394,radius=0.52];
+
+  \node at (Blabel) {$(3x-5)^\circ$};
+  \node at (Clabel) {$(x+25)^\circ$};
+  \node at (Dlabel) {$?$};
+  \node at (Xlabel) {$x=?$};
+\end{tikzpicture}

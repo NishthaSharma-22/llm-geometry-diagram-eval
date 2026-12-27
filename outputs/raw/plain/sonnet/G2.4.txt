@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.9]
+\coordinate (B) at (0,0);
+\coordinate (C) at (7,0);
+\coordinate (A) at (2.12,5.82);
+\coordinate (D) at (3.14,0);
+
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (A) -- (D);
+
+% angle arcs at A (equal halves)
+\draw (A)++(250:1.2) arc(250:280:1.2);
+\draw (A)++(280:1.2) arc(280:310:1.2);
+\draw (A)++(265:1.1) -- ++(265:0.2);
+\draw (A)++(295:1.1) -- ++(295:0.2);
+
+% angle arcs at B and C
+\draw (B)++(0:0.8) arc(0:70:0.8);
+\draw (C)++(130:0.8) arc(130:180:0.8);
+
+% angle ADB
+\draw (D)++(100:0.5) arc(100:180:0.5);
+
+% labels
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[below] at (D) {$D$};
+
+\node[above] at (2.12,6.5) {\small $(2x+10)^\circ$};
+\node at (1.5,0.9) {\small $(3x-5)^\circ$};
+\node at (5.5,0.7) {\small $(x+25)^\circ$};
+\node at (2.45,0.55) {\small ?};
+\end{tikzpicture}

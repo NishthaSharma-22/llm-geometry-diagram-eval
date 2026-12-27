@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.65]
+  \coordinate (A) at (9,7.9373);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (10,0);
+  \coordinate (D) at (6,0);
+  \coordinate (ArcB) at (8.3526,7.3121);
+  \coordinate (ArcC) at (8.7219,7.0813);
+  \coordinate (DimB) at (0,-0.95);
+  \coordinate (DimC) at (10,-0.95);
+
+  \draw (B) -- node[above left] {$12$} (A)
+            -- node[right] {$8$} (C);
+  \draw (B) -- node[midway,above] {$?$} (D)
+            -- node[midway,above] {$?$} (C);
+  \draw (A) -- (D);
+
+  \draw (ArcB) arc[start angle=224,end angle=246,radius=0.9];
+  \draw (ArcC) arc[start angle=252,end angle=274,radius=0.9];
+
+  \draw[thin] (B) -- (DimB) (C) -- (DimC);
+  \draw[<->] (DimB) -- node[midway,below] {$10$} (DimC);
+
+  \node[above] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+  \node[below] at (D) {$D$};
+\end{tikzpicture}

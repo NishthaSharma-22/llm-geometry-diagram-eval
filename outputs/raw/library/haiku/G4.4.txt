@@ -1,0 +1,24 @@
+```latex
+\begin{tikzpicture}
+\coordinate (A) at (0,0);
+\coordinate (B) at (13,0);
+\coordinate (C) at (4,5);
+\coordinate (D) at (4,0);
+
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (C) -- (D);
+
+\pic[draw, angle radius=0.3cm] {right angle=B--C--A};
+\pic[draw, angle radius=0.25cm] {right angle=C--D--A};
+
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[above] at (C) {$C$};
+\node[below] at (D) {$D$};
+
+\node[below] at (2,0) {$4$};
+\node[below] at (8.5,0) {$9$};
+\node[right] at (4.1,2.5) {$?$};
+\node[left] at (2,2.5) {$?$};
+\end{tikzpicture}
+```

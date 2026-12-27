@@ -1,0 +1,21 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (5, 0);
+  \coordinate (D) at (7, 0);
+  \coordinate (A) at (1.4, 3);
+
+  \draw [thick] (A) -- (B) -- (D);
+  \draw [thick] (A) -- (C);
+
+  \node [above] at (A) {$A$};
+  \node [below left] at (B) {$B$};
+  \node [below] at (C) {$C$};
+  \node [below] at (D) {$D$};
+
+  \pic [draw, angle radius=0.8cm, angle eccentricity=1.6, "$(x + 35)^\circ$"] {angle = C--B--A};
+  \pic [draw, angle radius=0.8cm, angle eccentricity=1.5, "$(2x + 15)^\circ$"] {angle = B--A--C};
+  \pic [draw, angle radius=1cm, angle eccentricity=1.4, "$?$"] {angle = A--C--B};
+  \pic [draw, angle radius=0.7cm, angle eccentricity=1.8, "$(5x - 10)^\circ$"] {angle = D--C--A};
+\end{tikzpicture}
+```

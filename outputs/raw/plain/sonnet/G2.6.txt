@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+\coordinate (C) at (0,0);
+\coordinate (A) at (0,3);
+\coordinate (B) at (4,0);
+\coordinate (RA) at (0,0.3);
+\coordinate (RB) at (0.3,0.3);
+\coordinate (RC) at (0.3,0);
+
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (RA) -- (RB) -- (RC);
+
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+
+\node[above left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[below left] at (C) {$C$};
+
+\node[left] at (0,1.5) {$6$};
+\node[below] at (2,0) {$8$};
+
+\node at (2.6,2.0) {$?$};
+\node[align=left, anchor=west] at (5,2.2) {circumradius $R=\,?$};
+\node[align=left, anchor=west] at (5,1.5) {inradius $r=\,?$};
+\node[align=left, anchor=west] at (5,0.8) {circumcenter: where?};
+\node[align=left, anchor=west] at (5,0.1) {orthocenter: where?};
+\end{tikzpicture}

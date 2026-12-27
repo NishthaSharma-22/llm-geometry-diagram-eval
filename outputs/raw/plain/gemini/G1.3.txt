@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0, 0);
+  \coordinate (A) at (3.2, 0);
+  \coordinate (B) at (-1.6, 2.77);
+  \coordinate (C) at (-2.45, -2.06);
+
+  \draw[thick] (P) -- (A);
+  \draw[thick] (P) -- (B);
+  \draw[thick] (P) -- (C);
+
+  \filldraw (P) circle (1.5pt);
+  \filldraw (A) circle (1.5pt);
+  \filldraw (B) circle (1.5pt);
+  \filldraw (C) circle (1.5pt);
+
+  \node[below right] at (P) {$P$};
+  \node[right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+
+  \draw (0.8, 0) arc (0:120:0.8);
+  \node at (0.6, 1.04) {$120^\circ$};
+
+  \draw (-0.45, 0.78) arc (120:220:0.9);
+  \node at (-1.28, 0.23) {$100^\circ$};
+
+  \draw (-0.54, -0.45) arc (220:360:0.7);
+  \node at (0.38, -1.03) {$?$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+```latex
+\begin{tikzpicture}[scale=0.4, thick]
+  % Axes and light grid
+  \draw[step=2, gray!25, very thin] (-3,-1) grid (7,12);
+  \draw[->] (-3,0) -- (7,0) node[right] {$x$};
+  \draw[->] (0,-1) -- (0,12) node[above] {$y$};
+
+  % Points
+  \coordinate (P) at (1,2);
+  \coordinate (Q) at (5,10);
+  \coordinate (A) at (-1,3);
+  \coordinate (B) at (3,1);
+
+  % Given line through P and Q
+  \draw[blue!70!black] ($(P)!-0.3!(Q)$) -- ($(Q)!1.2!(P)$) node[above left] {$PQ$};
+
+  % Unknown perpendicular line (slope to be found)
+  \draw[dashed, red!70!black] ($(A)!-0.3!(B)$) -- ($(B)!1.4!(A)$) node[below right] {$\ell$: slope $= ?$};
+
+  % Right angle mark at P
+  \draw pic[draw, angle radius=0.6cm] {right angle=Q--P--B};
+
+  % Mark given points
+  \fill (P) circle (4pt) node[below left] {$P(1,2)$};
+  \fill (Q) circle (4pt) node[above right] {$Q(5,10)$};
+\end{tikzpicture}
+```

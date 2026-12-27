@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.5]
+\coordinate (A) at (0,5);
+\coordinate (B) at (0,0);
+\coordinate (C) at (12,0);
+\coordinate (D) at (16,5);
+\coordinate (E) at (16,0);
+\coordinate (F) at (28,0);
+\coordinate (B1) at (0.8,0);
+\coordinate (B2) at (0.8,0.8);
+\coordinate (B3) at (0,0.8);
+\coordinate (E1) at (16.8,0);
+\coordinate (E2) at (16.8,0.8);
+\coordinate (E3) at (16,0.8);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thick] (D) -- (E) -- (F) -- cycle;
+\draw (B1) -- (B2) -- (B3);
+\draw (E1) -- (E2) -- (E3);
+
+\node[left] at (0,2.5) {5};
+\node[above right] at (6,2.5) {13};
+\node[left] at (16,2.5) {5};
+\node[above right] at (22,2.5) {13};
+\node[below] at (22,0) {?};
+
+\node[above left] at (A) {A};
+\node[below left] at (B) {B};
+\node[below right] at (C) {C};
+\node[above left] at (D) {D};
+\node[below left] at (E) {E};
+\node[below right] at (F) {F};
+\end{tikzpicture}

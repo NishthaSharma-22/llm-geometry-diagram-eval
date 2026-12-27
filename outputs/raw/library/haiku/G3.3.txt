@@ -1,0 +1,36 @@
+```latex
+\begin{tikzpicture}[scale=0.3, thick]
+  % Triangle ABC
+  \coordinate (A) at (0,5);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (12,0);
+  % Triangle DEF
+  \coordinate (D) at (16,5);
+  \coordinate (E) at (16,0);
+  \coordinate (F) at (27,0);
+
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (D) -- (E) -- (F) -- cycle;
+
+  % Right angle marks
+  \pic[draw, angle radius=0.6cm] {right angle=A--B--C};
+  \pic[draw, angle radius=0.6cm] {right angle=D--E--F};
+
+  % Vertex labels
+  \node[above left] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+
+  % Given lengths
+  \node[left] at (0,2.5) {$5$};
+  \node[above right] at (6,2.5) {$13$};
+  \node[left] at (16,2.5) {$5$};
+  \node[above right] at (21.5,2.5) {$13$};
+
+  % Unknown length
+  \node[below] at (21.5,0) {$EF=\,?$};
+\end{tikzpicture}
+```

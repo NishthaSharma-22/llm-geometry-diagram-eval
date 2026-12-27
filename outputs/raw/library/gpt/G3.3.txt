@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+\coordinate (A) at (0,1.5);
+\coordinate (B) at (0,0);
+\coordinate (C) at (3.6,0);
+\coordinate (D) at (5,1.5);
+\coordinate (E) at (5,0);
+\coordinate (F) at (8.6,0);
+
+\draw (A) -- node[left] {$5$} (B) -- (C) -- node[above right] {$13$} (A);
+\draw (D) -- node[left] {$5$} (E) -- node[below] {$x$} (F) -- node[above right] {$13$} (D);
+
+\pic[draw,angle radius=3mm] {right angle=C--B--A};
+\pic[draw,angle radius=3mm] {right angle=F--E--D};
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above] at (D) {$D$};
+\node[below left] at (E) {$E$};
+\node[below right] at (F) {$F$};
+\end{tikzpicture}

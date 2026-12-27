@@ -1,0 +1,29 @@
+```latex
+\begin{tikzpicture}[scale=0.5, thick]
+  % Vertices
+  \coordinate (C) at (0,0);
+  \coordinate (A) at (6,0);
+  \coordinate (B) at (0,8);
+
+  % Triangle
+  \draw (C) -- (A) -- (B) -- cycle;
+
+  % Right angle mark at C
+  \draw (0.6,0) -- (0.6,0.6) -- (0,0.6);
+
+  % Vertex labels
+  \node[below left] at (C) {$C$};
+  \node[below right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+
+  % Given side lengths
+  \node[below] at (3,0) {$AC = 6$};
+  \node[left] at (0,4) {$BC = 8$};
+
+  % Unknown quantities
+  \node[above right] at (3,4) {$AB = ?$};
+  \node at (2,1.8) {$r = ?$};
+  \node at (5.5,5.5) {$R = ?$};
+  \node[above right] at (1.2,1.2) {};
+\end{tikzpicture}
+```

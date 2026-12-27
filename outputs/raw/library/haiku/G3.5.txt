@@ -1,0 +1,38 @@
+```latex
+\begin{tikzpicture}[thick, scale=1.2]
+  % Points
+  \coordinate (A) at (0,3);
+  \coordinate (B) at (-2,0);
+  \coordinate (C) at (2,0);
+  \coordinate (D) at (0,0);
+
+  % Triangle and median
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D);
+
+  % Tick marks: AB = AC
+  \draw (-1.12,1.58) -- (-0.88,1.42);
+  \draw (1.12,1.58) -- (0.88,1.42);
+  \draw (-1.12,1.42) -- (-0.88,1.58) ; % placeholder removed below
+  \draw[white] (-1.12,1.42) -- (-0.88,1.58);
+
+  % Tick marks: BD = DC
+  \draw (-1,-0.15) -- (-1,0.15);
+  \draw (1,-0.15) -- (1,0.15);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  % Angle BAD
+  \draw pic["$(3x+4)^\circ$", draw, angle radius=0.7cm, angle eccentricity=1.4] {angle=B--A--D};
+
+  % Angle CAD
+  \draw pic["$(5x-12)^\circ$", draw, angle radius=0.9cm, angle eccentricity=1.4] {angle=D--A--C};
+
+  % Angle B (unknown)
+  \draw pic["$?$", draw, angle radius=0.8cm, angle eccentricity=1.5] {angle=C--B--A};
+\end{tikzpicture}
+```

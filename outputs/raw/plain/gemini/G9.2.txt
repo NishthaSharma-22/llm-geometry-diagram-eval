@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.75]
+  \coordinate (P) at (-3, 1);
+  \coordinate (Q) at (5, 7);
+
+  \draw[help lines, color=gray!30] (-4,-1) grid (6,8);
+  \draw[->, thick] (-4.5, 0) -- (6.5, 0) node[right] {$x$};
+  \draw[->, thick] (0, -1.5) -- (0, 8.5) node[above] {$y$};
+
+  \foreach \x in {-4,-3,-2,-1,1,2,3,4,5,6}
+    \draw (\x, 0.1) -- (\x, -0.1) node[below, font=\footnotesize] {$\x$};
+  \foreach \y in {-1,1,2,3,4,5,6,7,8}
+    \draw (0.1, \y) -- (-0.1, \y) node[left, font=\footnotesize] {$\y$};
+  \node[below left, font=\footnotesize] at (0,0) {$0$};
+
+  \draw[thick, blue] (P) -- (Q) node[midway, above left, text=black] {$?$};
+
+  \filldraw[blue] (P) circle (2.5pt) node[below left, text=black] {$P(-3, 1)$};
+  \filldraw[blue] (Q) circle (2.5pt) node[above right, text=black] {$Q(5, 7)$};
+\end{tikzpicture}

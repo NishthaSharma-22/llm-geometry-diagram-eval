@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+\coordinate (P) at (0,0);
+\coordinate (A) at (3,0);
+\coordinate (B) at (-1.5,2.598076);
+\coordinate (C) at (-2.298133,-1.928363);
+\coordinate (D) at (0.7,0);
+\coordinate (E) at (-0.35,0.606218);
+\coordinate (F) at (-0.536231,-0.449951);
+\coordinate (G) at (0.65,1.13);
+\coordinate (H) at (-1.28,0.23);
+\coordinate (I) at (0.44,-1.22);
+\draw (A) -- (P) -- (B) (P) -- (C);
+\draw (D) arc (0:120:0.7);
+\draw (E) arc (120:220:0.7);
+\draw (F) arc (220:360:0.7);
+\fill (P) circle (1.2pt);
+\node[right] at (A) {$A$};
+\node[above left] at (B) {$B$};
+\node[below left] at (C) {$C$};
+\node[below right] at (P) {$P$};
+\node at (G) {$120^\circ$};
+\node at (H) {$100^\circ$};
+\node at (I) {$?$};
+\end{tikzpicture}

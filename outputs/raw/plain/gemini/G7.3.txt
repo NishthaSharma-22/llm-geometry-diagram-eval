@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (M) at (0, -3);
+  \coordinate (A) at (-4, -3);
+  \coordinate (B) at (4, -3);
+  \coordinate (R1) at (0.35, -3);
+  \coordinate (R2) at (0.35, -2.65);
+  \coordinate (R3) at (0, -2.65);
+  \coordinate (D1) at (-4, -3.7);
+  \coordinate (D2) at (4, -3.7);
+
+  \draw[thick] (O) circle (5);
+
+  \draw[thick] (A) -- (B);
+  \draw[thick] (O) -- (A) node[midway, above left] {$5$};
+  \draw[thick, dashed] (O) -- (M) node[midway, right] {$?$};
+
+  \draw (R1) -- (R2) -- (R3);
+
+  \draw[|<->|] (D1) -- (D2) node[midway, fill=white] {$8$};
+
+  \fill (O) circle (2pt) node[above right] {$O$};
+  \fill (A) circle (2pt) node[left] {$A$};
+  \fill (B) circle (2pt) node[right] {$B$};
+  \fill (M) circle (2pt) node[above right] {$M$};
+\end{tikzpicture}

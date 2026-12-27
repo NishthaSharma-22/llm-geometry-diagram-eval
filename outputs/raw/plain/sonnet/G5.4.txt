@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=0.9]
+\coordinate (A) at (0,0);
+\coordinate (B) at (4,0);
+\coordinate (C) at (9.7,0);
+\coordinate (T) at (9.7,6.79);
+\coordinate (G1) at (-0.7,0);
+\coordinate (G2) at (11.2,0);
+\coordinate (R1) at (10.5,0);
+\coordinate (R2) at (10.5,6.79);
+\coordinate (Q1) at (9.7,0.4);
+\coordinate (Q2) at (10.1,0.4);
+\coordinate (Q3) at (10.1,0);
+
+\draw (G1) -- (G2);
+\draw[thick] (C) -- (T) -- (R2) -- (R1) -- (C);
+\draw (A) -- (T);
+\draw (B) -- (T);
+
+\draw (Q1) -- (Q2) -- (Q3);
+
+\draw (1.5,0) arc[start angle=0,end angle=35,radius=1.5];
+\node at (2.1,0.4) {$35^\circ$};
+\draw (4.9,0) arc[start angle=0,end angle=50,radius=0.9];
+\node at (5.5,0.55) {$50^\circ$};
+
+\draw[<->] (0,-0.5) -- (4,-0.5);
+\node at (2,-0.9) {$40$ m};
+
+\node[left] at (9.6,3.4) {$?$};
+
+\fill (A) circle (1.5pt);
+\fill (B) circle (1.5pt);
+\fill (C) circle (1.5pt);
+\fill (T) circle (1.5pt);
+\node[below left] at (A) {$A$};
+\node[below] at (4,-0.05) {$B$};
+\node[below] at (C) {$C$};
+\node[above] at (T) {$T$};
+\end{tikzpicture}

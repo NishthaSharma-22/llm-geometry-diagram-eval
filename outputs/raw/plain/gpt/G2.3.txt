@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \coordinate (A) at (1,4.5);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (8,0);
+  \coordinate (D) at (4,0);
+  \coordinate (E) at (4.5,2.25);
+  \coordinate (F) at (0.5,2.25);
+  \coordinate (G) at (3,1.5);
+  \coordinate (ADLabel) at (7.2,2.7);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[gray] (B) -- (E) (C) -- (F);
+  \draw[thick] (A) -- node[midway,right] {$12$} (G)
+                   -- node[midway,right] {$?$} (D);
+
+  \fill (G) circle (1.5pt);
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above right] at (E) {$E$};
+  \node[left] at (F) {$F$};
+  \node[below left] at (G) {$G$};
+  \node at (ADLabel) {$AD = {}?$};
+\end{tikzpicture}

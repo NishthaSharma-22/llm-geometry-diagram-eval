@@ -1,0 +1,54 @@
+\begin{tikzpicture}
+  \coordinate (G1) at (0.5, 0);
+  \coordinate (G2) at (10.0, 0);
+  \coordinate (P) at (1.5, 2.25);
+  \coordinate (Q) at (1.5, 0);
+  \coordinate (R) at (3.0, 0);
+  \coordinate (S) at (5.5, 5.25);
+  \coordinate (T) at (5.5, 0);
+  \coordinate (U) at (9.0, 0);
+
+  \coordinate (Q1) at (1.5, 0.25);
+  \coordinate (Q2) at (1.75, 0.25);
+  \coordinate (Q3) at (1.75, 0);
+
+  \coordinate (T1) at (5.5, 0.25);
+  \coordinate (T2) at (5.75, 0.25);
+  \coordinate (T3) at (5.75, 0);
+
+  \coordinate (RP1) at (0.83, 3.25);
+  \coordinate (SU1) at (4.83, 6.25);
+
+  % Ground
+  \draw[thick] (G1) -- (G2);
+
+  % Person PQ and shadow QR
+  \draw[very thick] (P) -- (Q);
+  \draw[dashed, thick] (RP1) -- (R);
+
+  % Tree ST and shadow TU
+  \draw[very thick] (S) -- (T);
+  \draw[dashed, thick] (SU1) -- (U);
+
+  % Right angle marks
+  \draw (Q1) -- (Q2) -- (Q3);
+  \draw (T1) -- (T2) -- (T3);
+
+  % Labels for points
+  \node[above left] at (P) {$P$};
+  \node[below] at (Q) {$Q$};
+  \node[below] at (R) {$R$};
+  \node[above left] at (S) {$S$};
+  \node[below] at (T) {$T$};
+  \node[below] at (U) {$U$};
+
+  % Dimension labels
+  \node[left] at (1.5, 1.125) {$6\text{ ft}$};
+  \node[below=6pt] at (2.25, 0) {$4\text{ ft}$};
+  \node[left] at (5.5, 2.625) {$?$};
+  \node[below=6pt] at (7.25, 0) {$20\text{ ft}$};
+
+  % Dimension helper lines under shadows
+  \draw[|<->|] (1.5, -0.4) -- (3.0, -0.4);
+  \draw[|<->|] (5.5, -0.4) -- (9.0, -0.4);
+\end{tikzpicture}

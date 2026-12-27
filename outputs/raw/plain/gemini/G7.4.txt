@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-1.72, 2.46);
+  \coordinate (B) at (1.72, 2.46);
+  \coordinate (C) at (2.30, -1.93);
+  \coordinate (D) at (-2.60, -1.50);
+  \coordinate (P) at (-0.15, 0.75);
+  \coordinate (ArcAB1) at (1.89, 2.70);
+  \coordinate (ArcCD1) at (-2.86, -1.65);
+
+  \draw (O) circle (3);
+
+  \draw[thick] (A) -- (C);
+  \draw[thick] (B) -- (D);
+  \draw[thick] (A) -- (D);
+
+  \filldraw (A) circle (1.5pt) node[above left] {$A$};
+  \filldraw (B) circle (1.5pt) node[above right] {$B$};
+  \filldraw (C) circle (1.5pt) node[below right] {$C$};
+  \filldraw (D) circle (1.5pt) node[below left] {$D$};
+  \filldraw (P) circle (1.5pt) node[below] {$P$};
+
+  \draw[<->] (ArcAB1) arc (55:125:3.3);
+  \node at (0, 3.6) {$70^\circ$};
+
+  \draw[<->] (ArcCD1) arc (210:320:3.3);
+  \node at (-0.31, -3.6) {$110^\circ$};
+
+  \draw (0.15, 1.02) arc (42:133:0.4);
+  \node at (-0.13, 1.35) {$?$};
+
+  \draw (-2.08, -1.03) arc (42.5:77.5:0.7);
+  \node at (-1.95, -0.75) {$?$};
+\end{tikzpicture}

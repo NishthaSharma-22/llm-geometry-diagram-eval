@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+\coordinate (A) at (2.54,5.45);
+\coordinate (B) at (0,0);
+\coordinate (C) at (4,0);
+\coordinate (D) at (6,0);
+\coordinate (Aarc) at (2.3076,4.9515);
+\coordinate (Barc) at (0.55,0);
+\coordinate (Carc) at (4.60,0);
+\coordinate (Alabel) at (2.62,4.54);
+\coordinate (Blabel) at (0.87,0.45);
+\coordinate (Clabel) at (4.54,0.72);
+
+\draw (B) -- (A) -- (C);
+\draw (B) -- (C) -- (D);
+
+\node[above] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below] at (C) {$C$};
+\node[below] at (D) {$D$};
+
+\draw (Aarc) arc[start angle=245,end angle=285,radius=0.55cm];
+\draw (Barc) arc[start angle=0,end angle=65,radius=0.55cm];
+\draw (Carc) arc[start angle=0,end angle=105,radius=0.60cm];
+
+\node at (Alabel) {$40^\circ$};
+\node at (Blabel) {$65^\circ$};
+\node at (Clabel) {$?$};
+\end{tikzpicture}

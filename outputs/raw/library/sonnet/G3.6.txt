@@ -1,0 +1,52 @@
+\begin{tikzpicture}[scale=1.1]
+\coordinate (A) at (0,5);
+\coordinate (B) at (-3,0);
+\coordinate (C) at (3,0);
+\coordinate (D) at (-1.2,3);
+\coordinate (E) at (1.2,3);
+\coordinate (P) at (0,2.14);
+\coordinate (L1) at (-1.9,1.5);
+\coordinate (L2) at (1.9,1.5);
+
+\coordinate (t1a) at (-1.4,2.44);
+\coordinate (t1b) at (-1.6,2.56);
+\coordinate (t2a) at (1.4,2.44);
+\coordinate (t2b) at (1.6,2.56);
+
+\coordinate (d1a) at (-0.47,4.02);
+\coordinate (d1b) at (-0.65,4.12);
+\coordinate (d2a) at (-0.55,3.88);
+\coordinate (d2b) at (-0.73,3.98);
+\coordinate (e1a) at (0.47,4.02);
+\coordinate (e1b) at (0.65,4.12);
+\coordinate (e2a) at (0.55,3.88);
+\coordinate (e2b) at (0.73,3.98);
+
+\draw[thick] (A) -- (B) -- (C) -- cycle;
+\draw[thick] (B) -- (E);
+\draw[thick] (C) -- (D);
+
+\draw (t1a) -- (t1b);
+\draw (t2a) -- (t2b);
+\draw (d1a) -- (d1b);
+\draw (d2a) -- (d2b);
+\draw (e1a) -- (e1b);
+\draw (e2a) -- (e2b);
+
+\fill (A) circle (1pt);
+\fill (B) circle (1pt);
+\fill (C) circle (1pt);
+\fill (D) circle (1pt);
+\fill (E) circle (1pt);
+\fill (P) circle (1pt);
+
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[left] at (D) {$D$};
+\node[right] at (E) {$E$};
+\node[below] at (P) {$P$};
+
+\node[left] at (L1) {$BE=2x+3$};
+\node[right] at (L2) {$CD=4x-5$};
+\end{tikzpicture}

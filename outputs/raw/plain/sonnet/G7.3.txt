@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=0.6]
+\coordinate (O) at (0,0);
+\coordinate (A) at (-4,-3);
+\coordinate (B) at (4,-3);
+\coordinate (M) at (0,-3);
+\coordinate (T1a) at (-2,-2.8);
+\coordinate (T1b) at (-2,-3.2);
+\coordinate (T2a) at (2,-2.8);
+\coordinate (T2b) at (2,-3.2);
+
+\draw (O) circle (5);
+\draw (A) -- (B);
+\draw (O) -- (A);
+\draw (O) -- (M);
+\draw (T1a) -- (T1b);
+\draw (T2a) -- (T2b);
+
+\fill (O) circle (2pt);
+\fill (A) circle (2pt);
+\fill (B) circle (2pt);
+\fill (M) circle (2pt);
+
+\node[above right] at (O) {$O$};
+\node[below left] at (A) {$A$};
+\node[below right] at (B) {$B$};
+\node[below] at (0,-3.3) {$M$};
+
+\node[above left] at (-2,-1.5) {$5$};
+\node[below] at (2,-3.4) {$8$};
+\node[right] at (0,-1.5) {$?$};
+\end{tikzpicture}

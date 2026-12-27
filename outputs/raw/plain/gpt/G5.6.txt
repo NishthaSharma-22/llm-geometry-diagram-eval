@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+\coordinate (W) at (0,3);
+\coordinate (C) at (0,0);
+\coordinate (A) at (8.24,0);
+\coordinate (B) at (4.28,0);
+\coordinate (H) at (8.6,3);
+\coordinate (P) at (2.2,3);
+\coordinate (Q) at (1,3);
+\coordinate (L20) at (2.65,2.54);
+\coordinate (L35) at (1.3,2.41);
+\coordinate (R1) at (0,0.2);
+\coordinate (R2) at (0.2,0.2);
+\coordinate (R3) at (0.2,0);
+\coordinate (DB) at (4.28,-0.7);
+\coordinate (DA) at (8.24,-0.7);
+
+\draw (W) -- node[midway,left] {$60\,\mathrm{m}$} (C) -- (A);
+\draw (W) -- (A) (W) -- (B);
+\draw[dashed] (W) -- (H);
+\draw (R1) -- (R2) -- (R3);
+
+\draw (P) arc[start angle=0,end angle=-20,radius=2.2];
+\draw (Q) arc[start angle=0,end angle=-35,radius=1];
+\node at (L20) {$20^\circ$};
+\node at (L35) {$35^\circ$};
+
+\fill (W) circle (1.5pt) node[above left] {$W$};
+\fill (C) circle (1.5pt) node[below left] {$C$};
+\fill (B) circle (1.5pt) node[below left] {$B$};
+\fill (A) circle (1.5pt) node[below right] {$A$};
+
+\draw[gray,densely dotted] (B) -- (DB) (A) -- (DA);
+\draw[<->] (DB) -- node[midway,below] {?} (DA);
+\end{tikzpicture}

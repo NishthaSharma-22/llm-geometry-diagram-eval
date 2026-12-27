@@ -1,0 +1,32 @@
+\begin{tikzpicture}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-2.5981,1.5000);
+  \coordinate (B) at (0.5209,2.9544);
+  \coordinate (C) at (2.5981,-1.5000);
+  \coordinate (D) at (-2.2981,-1.9284);
+  \coordinate (P) at (-0.8886,0.5130);
+  \coordinate (PAngleStart) at (-0.6736,0.8854);
+  \coordinate (DAngleStart) at (-2.0081,-1.4261);
+  \coordinate (PQuestion) at (-1.09,1.26);
+  \coordinate (DQuestion) at (-2.06,-0.97);
+  \coordinate (ABLabel) at (-1.44,3.09);
+  \coordinate (CDLabel) at (0.30,-3.42);
+
+  \draw (O) circle (3);
+  \draw[very thick] (B) arc[start angle=80,end angle=150,radius=3];
+  \draw[very thick] (D) arc[start angle=220,end angle=330,radius=3];
+  \draw (A)--(C) (B)--(D) (A)--(D);
+
+  \draw (PAngleStart) arc[start angle=60,end angle=150,radius=0.43];
+  \draw (DAngleStart) arc[start angle=60,end angle=95,radius=0.58];
+  \node at (PQuestion) {$?$};
+  \node at (DQuestion) {$?$};
+  \node at (ABLabel) {$70^\circ$};
+  \node at (CDLabel) {$110^\circ$};
+
+  \fill (A) circle (1.3pt) node[above left] {$A$};
+  \fill (B) circle (1.3pt) node[above] {$B$};
+  \fill (C) circle (1.3pt) node[right] {$C$};
+  \fill (D) circle (1.3pt) node[below left] {$D$};
+  \fill (P) circle (1.3pt) node[below] {$P$};
+\end{tikzpicture}

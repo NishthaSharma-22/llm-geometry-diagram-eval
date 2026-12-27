@@ -1,0 +1,45 @@
+```latex
+\begin{tikzpicture}[scale=1.0, line cap=round, font=\small]
+  % Points
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-3,0);
+  \coordinate (B) at (3,0);
+  \coordinate (C) at (1.2,2.4);
+  \coordinate (D) at (-1.2,-2.4);
+  \coordinate (E) at (2.5,1.6);
+
+  % Lines AB and CD
+  \draw (A) -- (B);
+  \draw (C) -- (D);
+
+  % Ray OE
+  \draw[->] (O) -- (E);
+
+  % Points and labels
+  \fill (O) circle (1.2pt);
+  \node[below left] at (O) {$O$};
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \node[right] at (E) {$E$};
+
+  % Angle BOC arc (radius 0.8), from 0 to about 63.4 degrees
+  \draw (0.8,0) arc[start angle=0, end angle=63.4, radius=0.8];
+  % Equal tick marks showing OE bisects angle BOC
+  \draw (0.55,0.12) -- (0.67,0.22);
+  \draw (0.52,0.45) -- (0.66,0.46);
+  \node at (1.5,0.5) {$(3x+40)^\circ$};
+
+  % Angle AOC arc (radius 0.6), from 63.4 to 180 degrees
+  \draw (-0.6,0) arc[start angle=180, end angle=63.4, radius=0.6];
+  \node at (-0.52,0.74) {$(5x-20)^\circ$};
+
+  % Angle AOE arc (radius 1.3), from 32 to 180 degrees, unknown
+  \draw[dashed] (1.1,0.68) arc[start angle=32, end angle=180, radius=1.3];
+  \node at (-0.7,1.75) {$\angle AOE = ?$};
+
+  % Unknown x
+  \node at (-2.4,-2.4) {$x=?$};
+\end{tikzpicture}
+```

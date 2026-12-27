@@ -1,0 +1,28 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (A) at (-2.5, 2.5);
+  \coordinate (B) at (2.5, 2.5);
+  \coordinate (C) at (2.5, -2.5);
+  \coordinate (D) at (-2.5, -2.5);
+  \coordinate (O) at (0, 0);
+  \coordinate (M) at (0, 2.5);
+  \coordinate (Q) at (-1.8, 1.8);
+
+  \fill[gray!30, even odd rule] (D) rectangle (B) (O) circle (2.5);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (O) circle (2.5);
+
+  \draw[dashed, thick] (O) -- (M) node[midway, right] {$4$};
+
+  \fill (O) circle (1.5pt) node[below left] {$O$};
+  \fill (M) circle (1.5pt) node[above] {$M$};
+
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+
+  \node at (Q) {$?$};
+\end{tikzpicture}
+```

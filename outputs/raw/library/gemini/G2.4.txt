@@ -1,0 +1,25 @@
+```tikz
+\begin{tikzpicture}
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (5.09, 0);
+  \coordinate (D) at (2.29, 0);
+  \coordinate (A) at (1.54, 4.23);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (D);
+
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  \pic["$(3x - 5)^\circ$", draw, angle radius=10mm, angle eccentricity=1.6] {angle=C--B--A};
+  \pic["$(x + 25)^\circ$", draw, angle radius=11mm, angle eccentricity=1.6] {angle=A--C--B};
+  \pic["$(2x + 10)^\circ$", draw, angle radius=13mm, angle eccentricity=1.45] {angle=B--A--C};
+
+  \pic[draw, angle radius=6mm] {angle=B--A--D};
+  \pic[draw, angle radius=6mm] {angle=D--A--C};
+
+  \pic["$?$", draw, angle radius=6mm, angle eccentricity=1.6] {angle=A--D--B};
+\end{tikzpicture}
+```

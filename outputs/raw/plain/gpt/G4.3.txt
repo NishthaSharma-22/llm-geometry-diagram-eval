@@ -1,0 +1,37 @@
+\begin{tikzpicture}
+  \coordinate (P) at (0,2.1);
+  \coordinate (Q) at (0,0);
+  \coordinate (R) at (1.4,0);
+  \coordinate (S) at (3,4.5);
+  \coordinate (T) at (3,0);
+  \coordinate (U) at (6,0);
+  \coordinate (Qa) at (0,0.18);
+  \coordinate (Qb) at (0.18,0.18);
+  \coordinate (Qc) at (0.18,0);
+  \coordinate (Ta) at (3,0.18);
+  \coordinate (Tb) at (3.18,0.18);
+  \coordinate (Tc) at (3.18,0);
+  \coordinate (Ra) at (0.57,1.09);
+  \coordinate (Rb) at (0.7,1.05);
+  \coordinate (Rc) at (0.713,1.185);
+  \coordinate (Ua) at (4.37,2.29);
+  \coordinate (Ub) at (4.5,2.25);
+  \coordinate (Uc) at (4.513,2.385);
+  \coordinate (Note) at (3,-0.8);
+
+  \draw (Q) -- node[below] {$4\,\mathrm{ft}$} (R)
+        -- (T) -- node[below] {$20\,\mathrm{ft}$} (U);
+  \draw[thick] (Q) -- node[left] {$6\,\mathrm{ft}$} (P);
+  \draw[thick] (T) -- node[left] {?} (S);
+  \draw (P) -- (R) (S) -- (U);
+  \draw (Qa) -- (Qb) -- (Qc) (Ta) -- (Tb) -- (Tc);
+  \draw (Ra) -- (Rb) -- (Rc) (Ua) -- (Ub) -- (Uc);
+
+  \node[above] at (P) {$P$};
+  \node[below left] at (Q) {$Q$};
+  \node[above right] at (R) {$R$};
+  \node[above] at (S) {$S$};
+  \node[below left] at (T) {$T$};
+  \node[above right] at (U) {$U$};
+  \node[font=\footnotesize] at (Note) {Not to scale};
+\end{tikzpicture}

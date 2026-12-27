@@ -1,0 +1,40 @@
+\begin{tikzpicture}
+  \coordinate (C) at (0, 0);
+  \coordinate (A) at (0, 4.33);
+  \coordinate (B) at (2.5, 0);
+  \coordinate (Wtop) at (0, 5.2);
+  \coordinate (Wbot) at (0, -0.5);
+  \coordinate (Gleft) at (-1.2, 0);
+  \coordinate (Gright) at (3.8, 0);
+  \coordinate (R1) at (0, 0.35);
+  \coordinate (R2) at (0.35, 0.35);
+  \coordinate (R3) at (0.35, 0);
+  \coordinate (D1) at (-0.6, 0);
+  \coordinate (D2) at (-0.6, 4.33);
+  \coordinate (H1) at (-0.8, 4.33);
+  \coordinate (H2) at (-0.8, 0);
+
+  % Wall and Ground
+  \draw[line width=1.5pt] (Wbot) -- (Wtop) node[above] {Wall};
+  \draw[line width=1.5pt] (Gleft) -- (Gright) node[right] {Ground};
+
+  % Right angle mark at C
+  \draw (R1) -- (R2) -- (R3);
+
+  % Ladder AB
+  \draw[line width=2pt, brown!70!black] (A) -- (B) node[midway, above right, black] {10 ft};
+
+  % Vertices labels
+  \filldraw[black] (A) circle (2pt) node[right] {$A$};
+  \filldraw[black] (B) circle (2pt) node[below] {$B$};
+  \node[below left] at (C) {$C$};
+
+  % Angle at B
+  \draw (1.8, 0) arc[start angle=180, end angle=120, radius=0.7];
+  \node at (1.6, 0.45) {$60^\circ$};
+
+  % Dimension line for unknown height AC
+  \draw[dashed] (A) -- (H1);
+  \draw[dashed] (C) -- (H2);
+  \draw[<->, thick] (D1) -- (D2) node[midway, left] {$?$};
+\end{tikzpicture}

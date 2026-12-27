@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+\coordinate (O) at (0,0);
+\coordinate (A) at (3.2,0);
+\coordinate (B) at (1.6,2.77);
+\coordinate (C) at (-3.09,0.83);
+\coordinate (D) at (-1.35,-2.9);
+\coordinate (ArcAB) at (0.8,0);
+\coordinate (ArcBC) at (0.4,0.6928);
+\coordinate (ArcCD) at (-0.7727,0.2071);
+\coordinate (ArcDA) at (-0.3381,-0.7250);
+\coordinate (LabelAB) at (1.52,0.82);
+\coordinate (LabelBC) at (-0.68,1.65);
+\coordinate (LabelCD) at (-1.85,-0.90);
+\coordinate (LabelDA) at (1.11,-1.68);
+\coordinate (Unknown) at (0,-3.45);
+
+\draw[->] (O) -- (A) node[right] {$A$};
+\draw[->] (O) -- (B) node[above right] {$B$};
+\draw[->] (O) -- (C) node[left] {$C$};
+\draw[->] (O) -- (D) node[below left] {$D$};
+\fill (O) circle[radius=1.2pt] node[above left] {$O$};
+
+\draw (ArcAB) arc[start angle=0,end angle=60,radius=0.8cm];
+\draw (ArcBC) arc[start angle=60,end angle=165,radius=0.8cm];
+\draw (ArcCD) arc[start angle=165,end angle=245,radius=0.8cm];
+\draw (ArcDA) arc[start angle=245,end angle=360,radius=0.8cm];
+
+\node at (LabelAB) {$(2x)^\circ$};
+\node at (LabelBC) {$(3x+10)^\circ$};
+\node at (LabelCD) {$(x+50)^\circ$};
+\node at (LabelDA) {$(4x-20)^\circ$};
+\node at (Unknown) {$x={?}$};
+\end{tikzpicture}

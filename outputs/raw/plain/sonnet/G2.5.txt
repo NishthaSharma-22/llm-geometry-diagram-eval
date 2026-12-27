@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1]
+\coordinate (B) at (0,0);
+\coordinate (C) at (6,0);
+\coordinate (D) at (9,0);
+\coordinate (A) at (1.69,3.62);
+
+\draw (B) -- (A) -- (C);
+\draw (B) -- (C);
+\draw (C) -- (D);
+
+\node[left] at (A) {A};
+\node[below left] at (B) {B};
+\node[below] at (C) {C};
+\node[below] at (D) {D};
+
+% angle at B
+\draw (0.8,0) arc (0:65:0.8);
+\node[anchor=west] at (1.0,0.45) {\small $(x+35)^\circ$};
+
+% angle at A
+\draw ([shift={(245:0.7)}]A) arc (245:320:0.7);
+\node[below] at (2.0,2.75) {\small $(2x+15)^\circ$};
+
+% angle ACB
+\draw ([shift={(140:0.6)}]C) arc (140:180:0.6);
+\node at (5.1,0.3) {\small ?};
+
+% angle ACD
+\draw ([shift={(0:0.9)}]C) arc (0:140:0.9);
+\node[anchor=west] at (7.0,1.0) {\small $(5x-10)^\circ$};
+
+\end{tikzpicture}

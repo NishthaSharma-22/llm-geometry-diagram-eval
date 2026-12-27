@@ -1,0 +1,48 @@
+```latex
+\begin{tikzpicture}
+  % Triangle ABC
+  \coordinate (A) at (3.83,3.21);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (7,0);
+  % Triangle DEF
+  \coordinate (D) at (14.83,3.21);
+  \coordinate (E) at (11,0);
+  \coordinate (F) at (18,0);
+
+  % Triangle sides
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (D) -- (E) -- (F) -- cycle;
+
+  % Angle marks at B and E
+  \draw (B) ++(0.8,0) arc (0:40:0.8);
+  \draw (E) ++(0.8,0) arc (0:40:0.8);
+
+  % Tick marks for equal sides AB = DE and BC = EF
+  \draw (1.75,1.49) -- (2.09,1.73);
+  \draw (12.75,1.49) -- (13.09,1.73);
+  \draw (3.4,-0.2) -- (3.4,0.2);
+  \draw (3.6,-0.2) -- (3.6,0.2);
+  \draw (14.4,-0.2) -- (14.4,0.2);
+  \draw (14.6,-0.2) -- (14.6,0.2);
+
+  % Vertex labels
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below] at (E) {$E$};
+  \node[below] at (F) {$F$};
+
+  % Side labels
+  \node at (1.5,2.0) {$5$};
+  \node at (3.5,-0.5) {$7$};
+  \node at (5.9,1.9) {$?$};
+  \node at (12.5,2.0) {$5$};
+  \node at (14.5,-0.5) {$7$};
+  \node at (16.9,2.0) {$?$};
+
+  % Angle labels
+  \node at (1.2,0.4) {$40^\circ$};
+  \node at (12.2,0.4) {$40^\circ$};
+\end{tikzpicture}
+```

@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (2.5, 0);
+  \coordinate (C) at (3.27, 2.38);
+  \coordinate (D) at (1.25, 3.85);
+  \coordinate (E) at (-0.77, 2.38);
+  \coordinate (F) at (4.2, 0);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- cycle;
+  \draw[dashed, thick] (B) -- (F);
+
+  \draw (2.67, 0.52) arc (72:180:0.55);
+  \node at (2.05, 0.5) {?};
+
+  \draw (3.1, 0) arc (0:72:0.6);
+  \node at (3.2, 0.45) {?};
+
+  \node[below left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[above left] at (E) {$E$};
+  \node[below] at (F) {$F$};
+
+  \fill (F) circle (1.5pt);
+\end{tikzpicture}
